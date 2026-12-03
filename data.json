@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-02T10:05:00.576380+00:00",
+  "generated_at": "2026-12-03T10:05:00.592103+00:00",
   "stats": {
-    "total_items": 112,
+    "total_items": 115,
     "channels_count": 19,
-    "avg_score": 0.5775,
-    "max_score": 2.4707,
+    "avg_score": 0.6283,
+    "max_score": 2.6988,
     "min_score": 0.0941
   },
   "thresholds": {
-    "tertile_top_min": 0.4121,
-    "tertile_mid_min": 0.2968
+    "tertile_top_min": 0.4375,
+    "tertile_mid_min": 0.2974
   },
   "weights": {
     "Q": 0.4,
@@ -18,6 +18,40 @@
     "V": 0.1
   },
   "items": [
+    {
+      "id": "infa_vikusya_10560",
+      "channel": "infa_vikusya",
+      "post_id": 10560,
+      "score": 2.6988,
+      "tertile": "top",
+      "components": {
+        "Q": {
+          "raw": 0.43,
+          "norm": 0.6324,
+          "weighted": 0.2529
+        },
+        "F": {
+          "raw": 25,
+          "norm": 0.3165,
+          "weighted": 0.0949
+        },
+        "R": {
+          "raw_days_ago": 1,
+          "norm": 0.6667,
+          "weighted": 0.1333
+        },
+        "V": {
+          "raw": 4383,
+          "norm": 0.7322,
+          "weighted": 0.0732
+        }
+      },
+      "text": "**СЛИВЫ ИС 2026**\n\n📺 [Смотреть на YouTube](https://youtu.be/2-bb6fvitcE) \n📺 [Смотреть в VK-видео](https://vk.com/video-137331585_456292983)\n\nвсю ночь наш легендарка [**Саша Долгих (король егэ русский)**](https://t.me/+f7npkWX2LJM4MDYy) будет разбирать в прямом эфире и еще даст все самые нужные аргументы\n\nв его канале можно будет найти **ВСЕ ШПОРЫ, БАНКИ АРГУМЕНТОВ + разборы ТЕМ в текстовом режиме**\n\n**🔗****  **[**перейти в канал и забрать все для ИС 2026**](https://t.me/+f7npkWX2LJM4MDYy)",
+      "link": "https://t.me/infa_vikusya/10560",
+      "date": "2026-12-01T12:32:03+00:00",
+      "reason": "Очень свежий пост (сегодня/вчера) | Высокая вовлечённость (много репостов) | Много просмотров | Активно репостят",
+      "keyword": "ЕГЭ"
+    },
     {
       "id": "sofaavibe_7820",
       "channel": "sofaavibe",
@@ -53,6 +87,40 @@
       "keyword": "код"
     },
     {
+      "id": "infa_vikusya_10544",
+      "channel": "infa_vikusya",
+      "post_id": 10544,
+      "score": 2.4553,
+      "tertile": "top",
+      "components": {
+        "Q": {
+          "raw": 0.2,
+          "norm": 0.2941,
+          "weighted": 0.1176
+        },
+        "F": {
+          "raw": 14,
+          "norm": 0.1772,
+          "weighted": 0.0532
+        },
+        "R": {
+          "raw_days_ago": 3,
+          "norm": 0.0,
+          "weighted": 0.0
+        },
+        "V": {
+          "raw": 3637,
+          "norm": 0.6076,
+          "weighted": 0.0608
+        }
+      },
+      "text": "**поразрядные логические операции**\n\nв ЕГЭ можно встретить в №15 на  поразрядную конъюнкцию. но могут дать и дизъюнкцию к примеру\n\nвыше на примере расписала как эти операции работают на конкретных числах. попрактиковаться в [решении №15 можете в мое боте-тренажере](https://t.me/kegeinf_bot?start=zakrep-tr)",
+      "link": "https://t.me/infa_vikusya/10544",
+      "date": "2026-11-29T15:52:01+00:00",
+      "reason": "Свежий пост (недавно опубликован) | Хорошая вовлечённость | Много просмотров | Активно репостят",
+      "keyword": "ЕГЭ"
+    },
+    {
       "id": "informatik_bu_7943",
       "channel": "informatik_bu",
       "post_id": 7943,
@@ -85,6 +153,40 @@
       "date": "2026-11-28T15:10:28+00:00",
       "reason": "Очень свежий пост (сегодня/вчера) | Хорошая вовлечённость | Много просмотров",
       "keyword": "код"
+    },
+    {
+      "id": "infa_vikusya_10568",
+      "channel": "infa_vikusya",
+      "post_id": 10568,
+      "score": 2.4139,
+      "tertile": "top",
+      "components": {
+        "Q": {
+          "raw": 0.13,
+          "norm": 0.1912,
+          "weighted": 0.0765
+        },
+        "F": {
+          "raw": 8,
+          "norm": 0.1013,
+          "weighted": 0.0304
+        },
+        "R": {
+          "raw_days_ago": 0,
+          "norm": 1.0,
+          "weighted": 0.2
+        },
+        "V": {
+          "raw": 3295,
+          "norm": 0.5505,
+          "weighted": 0.055
+        }
+      },
+      "text": "**что такое апробация??**\n\nэто что-то типо всеобщего пробного по всей стране. там все как на реальном егэ \n\nпроходка в аудиторию, момент передачи вам КИМов, инструктаж.. самое главное там  - это опробовать все программы на ПК и привыкнуть к СТАНЦИИ КЕГЭ (приложение, в которой вы будете писать экзамен)",
+      "link": "https://t.me/infa_vikusya/10568",
+      "date": "2026-12-02T14:31:22+00:00",
+      "reason": "Очень свежий пост (сегодня/вчера) | Хорошая вовлечённость | Много просмотров",
+      "keyword": "ЕГЭ"
     },
     {
       "id": "profimatika_Inf_6019",
@@ -1213,7 +1315,7 @@
       "channel": "sofaavibe",
       "post_id": 7647,
       "score": 0.4149,
-      "tertile": "top",
+      "tertile": "mid",
       "components": {
         "Q": {
           "raw": 0.3,
@@ -1247,7 +1349,7 @@
       "channel": "infa_vikusya",
       "post_id": 10348,
       "score": 0.4121,
-      "tertile": "top",
+      "tertile": "mid",
       "components": {
         "Q": {
           "raw": 0.25,
@@ -2505,7 +2607,7 @@
       "channel": "sofaavibe",
       "post_id": 7721,
       "score": 0.2968,
-      "tertile": "mid",
+      "tertile": "bot",
       "components": {
         "Q": {
           "raw": 0.32,
