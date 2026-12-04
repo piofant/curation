@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-03T10:05:00.592103+00:00",
+  "generated_at": "2026-12-04T10:05:00.644418+00:00",
   "stats": {
-    "total_items": 115,
+    "total_items": 114,
     "channels_count": 19,
-    "avg_score": 0.6283,
-    "max_score": 2.6988,
+    "avg_score": 0.6101,
+    "max_score": 2.4707,
     "min_score": 0.0941
   },
   "thresholds": {
-    "tertile_top_min": 0.4375,
-    "tertile_mid_min": 0.2974
+    "tertile_top_min": 0.4149,
+    "tertile_mid_min": 0.2968
   },
   "weights": {
     "Q": 0.4,
@@ -18,40 +18,6 @@
     "V": 0.1
   },
   "items": [
-    {
-      "id": "infa_vikusya_10560",
-      "channel": "infa_vikusya",
-      "post_id": 10560,
-      "score": 2.6988,
-      "tertile": "top",
-      "components": {
-        "Q": {
-          "raw": 0.43,
-          "norm": 0.6324,
-          "weighted": 0.2529
-        },
-        "F": {
-          "raw": 25,
-          "norm": 0.3165,
-          "weighted": 0.0949
-        },
-        "R": {
-          "raw_days_ago": 1,
-          "norm": 0.6667,
-          "weighted": 0.1333
-        },
-        "V": {
-          "raw": 4383,
-          "norm": 0.7322,
-          "weighted": 0.0732
-        }
-      },
-      "text": "**СЛИВЫ ИС 2026**\n\n📺 [Смотреть на YouTube](https://youtu.be/2-bb6fvitcE) \n📺 [Смотреть в VK-видео](https://vk.com/video-137331585_456292983)\n\nвсю ночь наш легендарка [**Саша Долгих (король егэ русский)**](https://t.me/+f7npkWX2LJM4MDYy) будет разбирать в прямом эфире и еще даст все самые нужные аргументы\n\nв его канале можно будет найти **ВСЕ ШПОРЫ, БАНКИ АРГУМЕНТОВ + разборы ТЕМ в текстовом режиме**\n\n**🔗****  **[**перейти в канал и забрать все для ИС 2026**](https://t.me/+f7npkWX2LJM4MDYy)",
-      "link": "https://t.me/infa_vikusya/10560",
-      "date": "2026-12-01T12:32:03+00:00",
-      "reason": "Очень свежий пост (сегодня/вчера) | Высокая вовлечённость (много репостов) | Много просмотров | Активно репостят",
-      "keyword": "ЕГЭ"
-    },
     {
       "id": "sofaavibe_7820",
       "channel": "sofaavibe",
@@ -1315,7 +1281,7 @@
       "channel": "sofaavibe",
       "post_id": 7647,
       "score": 0.4149,
-      "tertile": "mid",
+      "tertile": "top",
       "components": {
         "Q": {
           "raw": 0.3,
@@ -2607,7 +2573,7 @@
       "channel": "sofaavibe",
       "post_id": 7721,
       "score": 0.2968,
-      "tertile": "bot",
+      "tertile": "mid",
       "components": {
         "Q": {
           "raw": 0.32,
