@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-04T10:05:00.644418+00:00",
+  "generated_at": "2026-12-05T10:05:14.048369+00:00",
   "stats": {
-    "total_items": 114,
+    "total_items": 115,
     "channels_count": 19,
-    "avg_score": 0.6101,
+    "avg_score": 0.6238,
     "max_score": 2.4707,
     "min_score": 0.0941
   },
   "thresholds": {
-    "tertile_top_min": 0.4149,
-    "tertile_mid_min": 0.2968
+    "tertile_top_min": 0.4375,
+    "tertile_mid_min": 0.2974
   },
   "weights": {
     "Q": 0.4,
@@ -527,6 +527,40 @@
       "date": "2026-11-28T07:02:56+00:00",
       "reason": "Свежий пост (недавно опубликован) | Высокая вовлечённость (много репостов) | Много просмотров",
       "keyword": "разбор"
+    },
+    {
+      "id": "kdrshov_4982",
+      "channel": "kdrshov",
+      "post_id": 4982,
+      "score": 2.1813,
+      "tertile": "top",
+      "components": {
+        "Q": {
+          "raw": 0.05,
+          "norm": 0.0735,
+          "weighted": 0.0294
+        },
+        "F": {
+          "raw": 5,
+          "norm": 0.0633,
+          "weighted": 0.019
+        },
+        "R": {
+          "raw_days_ago": 3,
+          "norm": 0.0,
+          "weighted": 0.0
+        },
+        "V": {
+          "raw": 966,
+          "norm": 0.1614,
+          "weighted": 0.0161
+        }
+      },
+      "text": "антитревожное смс для информатиков\n\nкаждый год ИС сдают 99% учеников, а 1% просто не приходят…",
+      "link": "https://t.me/kdrshov/4982",
+      "date": "2026-12-01T11:07:58+00:00",
+      "reason": "Свежий пост (недавно опубликован) | Высокая вовлечённость (много репостов) | Много просмотров",
+      "keyword": "информати"
     },
     {
       "id": "profimatika_Inf_5834",
@@ -1281,7 +1315,7 @@
       "channel": "sofaavibe",
       "post_id": 7647,
       "score": 0.4149,
-      "tertile": "top",
+      "tertile": "mid",
       "components": {
         "Q": {
           "raw": 0.3,
@@ -2573,7 +2607,7 @@
       "channel": "sofaavibe",
       "post_id": 7721,
       "score": 0.2968,
-      "tertile": "mid",
+      "tertile": "bot",
       "components": {
         "Q": {
           "raw": 0.32,
