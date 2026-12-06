@@ -118,3 +118,25 @@ tr.dd-row td.drilldown { background: #fff; padding: 16px 24px; }
 .tg-embed-wrap { max-width: 540px; margin: 0 auto; }
 .tg-embed-note { font-size: 12px; color: #888; margin: 10px 0 0; text-align: center; }
 .tg-embed-note a { color: #3a7c3a; }
+
+/* Плашка канала в шапке: справа на десктопе, под заголовком на телефоне */
+.page-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; flex-wrap: wrap; }
+.page-header .ph-main { flex: 1 1 420px; min-width: 0; }
+.channel-badge { flex: 0 0 auto; display: flex; align-items: center; gap: 12px; padding: 10px 14px; background: #fff; border: 1px solid var(--border); border-radius: 14px; text-decoration: none; color: var(--fg); box-shadow: 0 1px 3px rgba(0,0,0,.05); transition: box-shadow .15s, border-color .15s; }
+.channel-badge:hover { border-color: #bbb; box-shadow: 0 4px 12px rgba(0,0,0,.08); }
+.channel-badge .cb-avatar { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; flex: 0 0 auto; }
+.channel-badge .cb-text { display: flex; flex-direction: column; gap: 2px; }
+.channel-badge .cb-title { font-weight: 700; font-size: 15px; white-space: nowrap; }
+.channel-badge .cb-subs { font-size: 13px; color: var(--muted); white-space: nowrap; }
+.channel-badge .cb-subs b { font-size: 18px; color: var(--fg); font-weight: 800; }
+.channel-badge .cb-btn { margin-left: 4px; padding: 7px 12px; border-radius: 999px; background: #2aabee; color: #fff; font-size: 12px; font-weight: 600; white-space: nowrap; }
+.channel-badge:hover .cb-btn { background: #229ed9; }
+.channel-badge .cb-short { display: none; }
+.channel-badge .cb-text { min-width: 0; }
+@media (max-width: 640px) {
+  .page-header { padding: 18px 16px; gap: 14px; }
+  .channel-badge { width: 100%; }
+  .channel-badge .cb-btn { margin-left: auto; }
+  .channel-badge .cb-long { display: none; }
+  .channel-badge .cb-short { display: inline; }
+}
