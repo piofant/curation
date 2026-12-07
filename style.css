@@ -111,32 +111,37 @@ tr.dd-row td.drilldown { background: #fff; padding: 16px 24px; }
   #queue-table td.text-cell { color: #222; margin-top: 4px; }
 }
 
-/* Live last Telegram post embed (S19) */
-.live-post { padding: 18px 32px; border-bottom: 1px solid var(--border); background: #fff; }
-.live-post h2 { font-size: 18px; margin: 0 0 8px; }
-.live-post .algo-intro { margin: 0 0 14px; font-size: 14px; max-width: 860px; line-height: 1.5; color: #444; }
-.tg-embed-wrap { max-width: 540px; margin: 0 auto; }
-.tg-embed-note { font-size: 12px; color: #888; margin: 10px 0 0; text-align: center; }
-.tg-embed-note a { color: #3a7c3a; }
+/* Первый экран: слева шапка + «Как устроен отбор», справа карточка канала с последним постом */
+.top-grid { background: #fff; display: grid; grid-template-columns: minmax(0, 1fr) 372px; grid-template-areas: "head card" "algo card"; align-items: start; border-bottom: 1px solid var(--border); }
+.top-grid .page-header { grid-area: head; }
+.top-grid .algorithm-section { grid-area: algo; border-bottom: none; }
+.page-header .ph-main { min-width: 0; }
 
-/* Плашка канала в шапке: справа на десктопе, под заголовком на телефоне */
-.page-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; flex-wrap: wrap; }
-.page-header .ph-main { flex: 1 1 420px; min-width: 0; }
-.channel-badge { flex: 0 0 auto; display: flex; align-items: center; gap: 12px; padding: 10px 14px; background: #fff; border: 1px solid var(--border); border-radius: 14px; text-decoration: none; color: var(--fg); box-shadow: 0 1px 3px rgba(0,0,0,.05); transition: box-shadow .15s, border-color .15s; }
-.channel-badge:hover { border-color: #bbb; box-shadow: 0 4px 12px rgba(0,0,0,.08); }
-.channel-badge .cb-avatar { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; flex: 0 0 auto; }
-.channel-badge .cb-text { display: flex; flex-direction: column; gap: 2px; }
-.channel-badge .cb-title { font-weight: 700; font-size: 15px; white-space: nowrap; }
-.channel-badge .cb-subs { font-size: 13px; color: var(--muted); white-space: nowrap; }
-.channel-badge .cb-subs b { font-size: 18px; color: var(--fg); font-weight: 800; }
-.channel-badge .cb-btn { margin-left: 4px; padding: 7px 12px; border-radius: 999px; background: #2aabee; color: #fff; font-size: 12px; font-weight: 600; white-space: nowrap; }
-.channel-badge:hover .cb-btn { background: #229ed9; }
-.channel-badge .cb-short { display: none; }
-.channel-badge .cb-text { min-width: 0; }
+.channel-card { grid-area: card; margin: 20px 24px 20px 0; padding: 14px; background: #fff; border: 1px solid var(--border); border-radius: 14px; box-shadow: 0 1px 3px rgba(0,0,0,.05); }
+.cc-head { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--fg); }
+.cc-head .cb-avatar { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; flex: 0 0 auto; }
+.cc-head .cb-text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.cc-head .cb-title { font-weight: 700; font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cc-head .cb-subs { font-size: 13px; color: var(--muted); white-space: nowrap; }
+.cc-head .cb-subs b { font-size: 17px; color: var(--fg); font-weight: 800; }
+.cc-head .cb-btn { margin-left: auto; padding: 7px 11px; border-radius: 999px; background: #2aabee; color: #fff; font-size: 12px; font-weight: 600; white-space: nowrap; }
+.cc-head:hover .cb-btn { background: #229ed9; }
+.cc-head .cb-long { display: none; }
+.cc-head .cb-short { display: inline; }
+.cc-label { margin: 12px 0 6px; font-size: 12px; color: var(--muted); }
+/* Виджет Telegram — iframe другого домена: высоту медиа внутри не задать, поэтому обрезаем
+   контейнер и мягко гасим низ; целиком пост — по ссылке. */
+.cc-post { position: relative; max-height: 380px; overflow: hidden; border-radius: 10px; }
+.cc-post::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 56px; background: linear-gradient(rgba(255,255,255,0), #fff); pointer-events: none; }
+.cc-post iframe { display: block; }
+.cc-more { display: inline-block; margin-top: 8px; font-size: 13px; color: #3a7c3a; text-decoration: none; }
+.cc-more:hover { text-decoration: underline; }
+
+@media (max-width: 960px) {
+  .top-grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "head" "card" "algo"; }
+  .channel-card { margin: 0 12px 12px; padding: 12px; }
+  .cc-post { max-height: 300px; }
+}
 @media (max-width: 640px) {
-  .page-header { padding: 18px 16px; gap: 14px; }
-  .channel-badge { width: 100%; }
-  .channel-badge .cb-btn { margin-left: auto; }
-  .channel-badge .cb-long { display: none; }
-  .channel-badge .cb-short { display: inline; }
+  .page-header { padding: 16px 12px 12px; }
 }

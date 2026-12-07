@@ -219,4 +219,25 @@ async function init() {
   render();
 }
 
+// Последний пост канала: ID кладёт ежедневная выгрузка в live.json; без файла — ID из разметки.
+async function initLivePost() {
+  try {
+    const r = await fetch('./live.json', { cache: 'no-store' });
+    if (!r.ok) return;
+    const { post } = await r.json();
+    if (!/^kompege\/\d+$/.test(post || '')) return;
+    const box = document.getElementById('cc-post');
+    const cur = box.querySelector('script[data-telegram-post], iframe');
+    if (cur && (cur.dataset.telegramPost === post || (cur.src || '').includes(post))) return;
+    box.innerHTML = '';
+    const sc = document.createElement('script');
+    sc.async = true;
+    sc.src = 'https://telegram.org/js/telegram-widget.js?22';
+    Object.assign(sc.dataset, { telegramPost: post, width: '100%', userpic: 'false', color: '3a7c3a' });
+    box.appendChild(sc);
+    document.getElementById('cc-more').href = `https://t.me/${post}`;
+  } catch (e) { /* остаётся пост из разметки */ }
+}
+
+initLivePost();
 init();
