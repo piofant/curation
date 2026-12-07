@@ -1,5 +1,6 @@
 /* piofant.github.io/curation/style.css */
 :root {
+  color-scheme: light;
   --bg: #fafafa;
   --fg: #1a1a1a;
   --muted: #666;
@@ -112,7 +113,7 @@ tr.dd-row td.drilldown { background: #fff; padding: 16px 24px; }
 }
 
 /* Первый экран: слева шапка + «Как устроен отбор», справа карточка канала с последним постом */
-.top-grid { background: #fff; display: grid; grid-template-columns: minmax(0, 1fr) 372px; grid-template-areas: "head card" "algo card"; align-items: start; border-bottom: 1px solid var(--border); }
+.top-grid { background: #fff; display: grid; grid-template-columns: minmax(0, 1fr) 480px; grid-template-areas: "head card" "algo card"; align-items: start; border-bottom: 1px solid var(--border); }
 .top-grid .page-header { grid-area: head; }
 .top-grid .algorithm-section { grid-area: algo; border-bottom: none; }
 .page-header .ph-main { min-width: 0; }
@@ -131,16 +132,19 @@ tr.dd-row td.drilldown { background: #fff; padding: 16px 24px; }
 .cc-label { margin: 12px 0 6px; font-size: 12px; color: var(--muted); }
 /* Виджет Telegram — iframe другого домена: высоту медиа внутри не задать, поэтому обрезаем
    контейнер и мягко гасим низ; целиком пост — по ссылке. */
-.cc-post { position: relative; max-height: 380px; overflow: hidden; border-radius: 10px; }
+.cc-post { position: relative; max-height: 640px; overflow: hidden; border-radius: 16px; }
 .cc-post::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 56px; background: linear-gradient(rgba(255,255,255,0), #fff); pointer-events: none; }
-.cc-post iframe { display: block; }
+.cc-post iframe { display: block; color-scheme: light; background: #fff; }
+/* Слева у пузыря виджета прозрачный «хвостик»: в тёмной теме ОС он рисуется чёрной полосой.
+   Сдвигаем iframe влево и обрезаем эту зону контейнером. */
+.cc-post iframe { margin-left: -12px !important; width: calc(100% + 12px) !important; min-width: 0 !important; }
 .cc-more { display: inline-block; margin-top: 8px; font-size: 13px; color: #3a7c3a; text-decoration: none; }
 .cc-more:hover { text-decoration: underline; }
 
 @media (max-width: 960px) {
   .top-grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "head" "card" "algo"; }
   .channel-card { margin: 0 12px 12px; padding: 12px; }
-  .cc-post { max-height: 300px; }
+  .cc-post { max-height: 480px; }
 }
 @media (max-width: 640px) {
   .page-header { padding: 16px 12px 12px; }
