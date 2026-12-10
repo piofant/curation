@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-09T10:05:01.990855+00:00",
+  "generated_at": "2026-12-10T10:05:00.556489+00:00",
   "stats": {
-    "total_items": 120,
+    "total_items": 121,
     "channels_count": 19,
-    "avg_score": 0.6432,
+    "avg_score": 0.6584,
     "max_score": 2.64,
     "min_score": 0.0941
   },
   "thresholds": {
-    "tertile_top_min": 0.4375,
-    "tertile_mid_min": 0.2959
+    "tertile_top_min": 0.4437,
+    "tertile_mid_min": 0.2968
   },
   "weights": {
     "Q": 0.4,
@@ -84,6 +84,40 @@
       "link": "https://t.me/senya_infa/4488",
       "date": "2026-12-08T07:47:55+00:00",
       "reason": "Очень свежий пост (сегодня/вчера) | Высокая вовлечённость (много репостов) | Много просмотров | Активно репостят",
+      "keyword": "ЕГЭ"
+    },
+    {
+      "id": "infa_vikusya_10594",
+      "channel": "infa_vikusya",
+      "post_id": 10594,
+      "score": 2.4794,
+      "tertile": "top",
+      "components": {
+        "Q": {
+          "raw": 0.32,
+          "norm": 0.4706,
+          "weighted": 0.1882
+        },
+        "F": {
+          "raw": 11,
+          "norm": 0.1392,
+          "weighted": 0.0418
+        },
+        "R": {
+          "raw_days_ago": 0,
+          "norm": 1.0,
+          "weighted": 0.2
+        },
+        "V": {
+          "raw": 2933,
+          "norm": 0.49,
+          "weighted": 0.049
+        }
+      },
+      "text": "**ТАБЛИЦЫ НАЧАЛИИИ ****❗️**\n\n📺  [ютуб](https://youtu.be/jq68ztlSUms)\n💙  [вк видео](https://vk.com/video-137331920_456253191)\n\n[записаться на курс ЕГЭ 2027 выгодно](http://t.me/lanskayaumsch_bot?start=telegramlanskayapost91220260ab_gk27)",
+      "link": "https://t.me/infa_vikusya/10594",
+      "date": "2026-12-09T15:03:49+00:00",
+      "reason": "Очень свежий пост (сегодня/вчера) | Хорошая вовлечённость | Много просмотров | Активно репостят",
       "keyword": "ЕГЭ"
     },
     {
@@ -1349,7 +1383,7 @@
       "channel": "imleenas",
       "post_id": 7531,
       "score": 0.4375,
-      "tertile": "top",
+      "tertile": "mid",
       "components": {
         "Q": {
           "raw": 0.25,
@@ -2709,7 +2743,7 @@
       "channel": "flash_ege",
       "post_id": 15855,
       "score": 0.2959,
-      "tertile": "mid",
+      "tertile": "bot",
       "components": {
         "Q": {
           "raw": 0.1,
