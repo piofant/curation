@@ -1,161 +1,161 @@
 {
-  "generated_at": "2026-12-15T10:05:01.259420+00:00",
-  "total_posts": 388,
-  "total_posts_all": 1605,
+  "generated_at": "2026-12-16T06:23:46.810887+00:00",
+  "total_posts": 1079,
+  "total_posts_all": 2714,
   "date_range": {
     "min": "2026-02-12",
-    "max": "2026-05-19"
+    "max": "2026-12-15"
   },
   "date_range_all": {
-    "min": "2025-02-04",
-    "max": "2026-05-19"
+    "min": "2024-10-07",
+    "max": "2026-12-15"
   },
   "curation_start": "2026-02-12",
   "top_channels": [
     {
-      "channel": "flash_ege",
-      "posts": 11,
-      "mean_err": 26.46,
-      "median_err": 18.43,
-      "mean_forwards": 44.82,
-      "platform": "telegram"
-    },
-    {
-      "channel": "infa_vikusya",
-      "posts": 24,
-      "mean_err": 23.99,
-      "median_err": 21.03,
-      "mean_forwards": 33.54,
-      "platform": "telegram"
-    },
-    {
-      "channel": "kdrshov",
+      "channel": "vk_142628541",
       "posts": 5,
-      "mean_err": 20.87,
-      "median_err": 18.56,
-      "mean_forwards": 30.6,
-      "platform": "telegram"
-    },
-    {
-      "channel": "sofaavibe",
-      "posts": 4,
-      "mean_err": 17.39,
-      "median_err": 13.06,
-      "mean_forwards": 17.5,
-      "platform": "telegram"
-    },
-    {
-      "channel": "vk_205865487",
-      "posts": 3,
-      "mean_err": 14.64,
-      "median_err": 17.26,
-      "mean_forwards": 23.0,
+      "mean_err": 17.75,
+      "median_err": 18.4,
+      "mean_forwards": 23.4,
       "platform": "vk"
     },
     {
-      "channel": "korshunov_school",
-      "posts": 12,
-      "mean_err": 13.96,
-      "median_err": 15.02,
-      "mean_forwards": 21.33,
-      "platform": "telegram"
-    },
-    {
-      "channel": "infkege",
-      "posts": 13,
-      "mean_err": 12.96,
-      "median_err": 12.6,
+      "channel": "kaspersky_ege",
+      "posts": 3,
+      "mean_err": 17.58,
+      "median_err": 17.54,
       "mean_forwards": 19.0,
       "platform": "telegram"
     },
     {
-      "channel": "vk_205997912",
-      "posts": 42,
-      "mean_err": 11.53,
-      "median_err": 10.23,
-      "mean_forwards": 15.67,
-      "platform": "vk"
-    },
-    {
-      "channel": "informatik_bu",
-      "posts": 3,
-      "mean_err": 10.24,
-      "median_err": 6.47,
-      "mean_forwards": 13.67,
+      "channel": "flash_ege",
+      "posts": 48,
+      "mean_err": 16.8,
+      "median_err": 13.29,
+      "mean_forwards": 22.9,
       "platform": "telegram"
     },
     {
-      "channel": "vk_121199610",
-      "posts": 19,
-      "mean_err": 9.84,
-      "median_err": 9.55,
-      "mean_forwards": 13.11,
+      "channel": "kdrshov",
+      "posts": 13,
+      "mean_err": 16.66,
+      "median_err": 15.11,
+      "mean_forwards": 18.69,
+      "platform": "telegram"
+    },
+    {
+      "channel": "profimatika_Inf",
+      "posts": 16,
+      "mean_err": 15.9,
+      "median_err": 12.36,
+      "mean_forwards": 17.19,
+      "platform": "telegram"
+    },
+    {
+      "channel": "infa_vikusya",
+      "posts": 57,
+      "mean_err": 15.56,
+      "median_err": 12.54,
+      "mean_forwards": 23.65,
+      "platform": "telegram"
+    },
+    {
+      "channel": "iliiasagalov_100points",
+      "posts": 4,
+      "mean_err": 14.1,
+      "median_err": 12.82,
+      "mean_forwards": 12.0,
+      "platform": "telegram"
+    },
+    {
+      "channel": "korshunov_school",
+      "posts": 13,
+      "mean_err": 12.66,
+      "median_err": 14.2,
+      "mean_forwards": 20.31,
+      "platform": "telegram"
+    },
+    {
+      "channel": "algo_easy",
+      "posts": 3,
+      "mean_err": 11.55,
+      "median_err": 13.16,
+      "mean_forwards": 13.33,
+      "platform": "telegram"
+    },
+    {
+      "channel": "infkege",
+      "posts": 33,
+      "mean_err": 10.74,
+      "median_err": 10.87,
+      "mean_forwards": 13.39,
+      "platform": "telegram"
+    },
+    {
+      "channel": "vk_205865487",
+      "posts": 43,
+      "mean_err": 10.71,
+      "median_err": 8.13,
+      "mean_forwards": 11.86,
       "platform": "vk"
     },
     {
-      "channel": "vk_184870282",
-      "posts": 45,
-      "mean_err": 8.29,
-      "median_err": 6.85,
-      "mean_forwards": 11.09,
-      "platform": "vk"
-    },
-    {
-      "channel": "vk_4968",
-      "posts": 19,
-      "mean_err": 3.52,
-      "median_err": 3.09,
-      "mean_forwards": 4.79,
-      "platform": "vk"
+      "channel": "pro100ege68",
+      "posts": 4,
+      "mean_err": 10.19,
+      "median_err": 10.54,
+      "mean_forwards": 12.25,
+      "platform": "telegram"
     }
   ],
   "by_day_of_week": [
     {
       "day": "Пн",
-      "mean_err": 12.27,
-      "n": 37
+      "mean_err": 10.34,
+      "n": 148
     },
     {
       "day": "Вт",
-      "mean_err": 19.49,
-      "n": 53
+      "mean_err": 11.34,
+      "n": 155
     },
     {
       "day": "Ср",
-      "mean_err": 7.82,
-      "n": 83
+      "mean_err": 8.0,
+      "n": 186
     },
     {
       "day": "Чт",
-      "mean_err": 12.21,
-      "n": 47
+      "mean_err": 9.58,
+      "n": 134
     },
     {
       "day": "Пт",
-      "mean_err": 10.87,
-      "n": 96
+      "mean_err": 9.7,
+      "n": 217
     },
     {
       "day": "Сб",
-      "mean_err": 13.89,
-      "n": 43
+      "mean_err": 10.06,
+      "n": 130
     },
     {
       "day": "Вс",
-      "mean_err": 10.32,
-      "n": 29
+      "mean_err": 13.86,
+      "n": 109
     }
   ],
   "by_hour": [
     {
       "hour": 0,
       "mean_err": 0.0,
-      "n": 0
+      "n": 1
     },
     {
       "hour": 1,
-      "mean_err": 0.0,
-      "n": 0
+      "mean_err": 5.28,
+      "n": 1
     },
     {
       "hour": 2,
@@ -164,103 +164,103 @@
     },
     {
       "hour": 3,
-      "mean_err": 0.0,
-      "n": 0
-    },
-    {
-      "hour": 4,
-      "mean_err": 6.72,
-      "n": 2
-    },
-    {
-      "hour": 5,
-      "mean_err": 11.4,
-      "n": 3
-    },
-    {
-      "hour": 6,
-      "mean_err": 0.0,
-      "n": 0
-    },
-    {
-      "hour": 7,
-      "mean_err": 4.22,
-      "n": 6
-    },
-    {
-      "hour": 8,
-      "mean_err": 4.45,
-      "n": 6
-    },
-    {
-      "hour": 9,
-      "mean_err": 5.83,
-      "n": 28
-    },
-    {
-      "hour": 10,
-      "mean_err": 13.35,
-      "n": 43
-    },
-    {
-      "hour": 11,
-      "mean_err": 15.12,
-      "n": 30
-    },
-    {
-      "hour": 12,
-      "mean_err": 10.91,
-      "n": 59
-    },
-    {
-      "hour": 13,
-      "mean_err": 15.61,
-      "n": 107
-    },
-    {
-      "hour": 14,
-      "mean_err": 13.32,
-      "n": 46
-    },
-    {
-      "hour": 15,
-      "mean_err": 7.3,
-      "n": 23
-    },
-    {
-      "hour": 16,
-      "mean_err": 5.66,
-      "n": 21
-    },
-    {
-      "hour": 17,
-      "mean_err": 8.76,
-      "n": 11
-    },
-    {
-      "hour": 18,
-      "mean_err": 0.0,
-      "n": 0
-    },
-    {
-      "hour": 19,
-      "mean_err": 18.84,
-      "n": 2
-    },
-    {
-      "hour": 20,
-      "mean_err": 11.82,
+      "mean_err": 16.7,
       "n": 1
     },
     {
+      "hour": 4,
+      "mean_err": 4.31,
+      "n": 8
+    },
+    {
+      "hour": 5,
+      "mean_err": 3.49,
+      "n": 23
+    },
+    {
+      "hour": 6,
+      "mean_err": 8.66,
+      "n": 25
+    },
+    {
+      "hour": 7,
+      "mean_err": 7.57,
+      "n": 31
+    },
+    {
+      "hour": 8,
+      "mean_err": 7.63,
+      "n": 22
+    },
+    {
+      "hour": 9,
+      "mean_err": 6.52,
+      "n": 56
+    },
+    {
+      "hour": 10,
+      "mean_err": 11.69,
+      "n": 133
+    },
+    {
+      "hour": 11,
+      "mean_err": 14.51,
+      "n": 138
+    },
+    {
+      "hour": 12,
+      "mean_err": 9.07,
+      "n": 162
+    },
+    {
+      "hour": 13,
+      "mean_err": 12.21,
+      "n": 203
+    },
+    {
+      "hour": 14,
+      "mean_err": 9.6,
+      "n": 90
+    },
+    {
+      "hour": 15,
+      "mean_err": 8.05,
+      "n": 60
+    },
+    {
+      "hour": 16,
+      "mean_err": 5.34,
+      "n": 50
+    },
+    {
+      "hour": 17,
+      "mean_err": 9.72,
+      "n": 34
+    },
+    {
+      "hour": 18,
+      "mean_err": 8.33,
+      "n": 19
+    },
+    {
+      "hour": 19,
+      "mean_err": 10.44,
+      "n": 9
+    },
+    {
+      "hour": 20,
+      "mean_err": 13.31,
+      "n": 11
+    },
+    {
       "hour": 21,
-      "mean_err": 0.0,
-      "n": 0
+      "mean_err": 2.77,
+      "n": 1
     },
     {
       "hour": 22,
-      "mean_err": 0.0,
-      "n": 0
+      "mean_err": 9.46,
+      "n": 1
     },
     {
       "hour": 23,
@@ -271,140 +271,140 @@
   "by_platform": [
     {
       "platform": "telegram",
-      "posts": 255,
-      "mean_err": 13.34,
-      "median_err": 9.5
+      "posts": 675,
+      "mean_err": 11.4,
+      "median_err": 8.0
     },
     {
       "platform": "vk",
-      "posts": 133,
-      "mean_err": 9.39,
-      "median_err": 8.36
+      "posts": 404,
+      "mean_err": 8.13,
+      "median_err": 6.69
     }
   ],
   "by_text_length": [
     {
       "length": "short",
-      "posts": 176,
-      "mean_err": 10.59
+      "posts": 433,
+      "mean_err": 10.19
     },
     {
       "length": "medium",
-      "posts": 93,
-      "mean_err": 12.97
+      "posts": 289,
+      "mean_err": 10.68
     },
     {
       "length": "long",
-      "posts": 119,
-      "mean_err": 13.27
+      "posts": 357,
+      "mean_err": 9.77
     }
   ],
   "err_histogram": [
     {
       "bin": "0–2",
-      "n": 47
+      "n": 154
     },
     {
       "bin": "2–5",
-      "n": 60
+      "n": 206
     },
     {
       "bin": "5–8",
-      "n": 60
+      "n": 211
     },
     {
       "bin": "8–12",
-      "n": 78
+      "n": 194
     },
     {
       "bin": "12–18",
-      "n": 67
+      "n": 159
     },
     {
       "bin": "18–25",
-      "n": 39
+      "n": 85
     },
     {
       "bin": "25–40",
-      "n": 24
+      "n": 46
     },
     {
       "bin": "40–100",
-      "n": 13
+      "n": 24
     }
   ],
   "top_forwarded": [
     {
+      "date": "2026-06-11",
+      "source": null,
+      "views": 2242,
+      "forwards": 149,
+      "err": 66.46,
+      "text": "[Медиа без текста]",
+      "link": "https://t.me/kompege/8574"
+    },
+    {
+      "date": "2026-06-11",
+      "source": "infa_vikusya",
+      "views": 2176,
+      "forwards": 133,
+      "err": 61.12,
+      "text": "ПРОГНОЗ ВАРИАНТА ЕГЭ по Информатике 2026  небольшое виденье того, что может вас ожидать. в целом надеюсь будет не сложно, не гроб. а так каждый год почти на экз",
+      "link": "https://t.me/kompege/8573"
+    },
+    {
       "date": "2026-02-28",
       "source": "flash_ege",
-      "views": 2436,
-      "forwards": 107,
-      "err": 43.92,
+      "views": 2869,
+      "forwards": 114,
+      "err": 39.74,
       "text": "⚡⚡⚡ ВНИМАНИЕ! Собрал для вас большую подборку вебов и видео по заданиям №1–№23 из ЕГЭ по информатике!  [1) Разбор всех типов заданий Реального ЕГЭ 2025](https:/",
       "link": "https://t.me/kompege/8102"
     },
     {
       "date": "2026-05-02",
       "source": "infa_vikusya",
-      "views": 1788,
-      "forwards": 94,
-      "err": 52.57,
+      "views": 2284,
+      "forwards": 110,
+      "err": 48.16,
       "text": "ШПАРГАЛКА для ЕГЭ по инфе  собрала для вас все самое необходимое для повторения. как и обещаю дропаю в честь праздника!! забирайте себе, как минимум самые основ",
       "link": "https://t.me/kompege/8421"
     },
     {
       "date": "2026-03-31",
       "source": "flash_ege",
-      "views": 1281,
-      "forwards": 93,
-      "err": 72.6,
+      "views": 1485,
+      "forwards": 95,
+      "err": 63.97,
       "text": "ОГРОМНАЯ ПОРЦИЯ ПОЛЕЗНЫХ ФАЙЛИКОВ   Если проблемы со скачиванием - [забирайте в группе ВК](https://vk.com/im/channels/-233905944?cmid=93)  Самый первый файлик -",
       "link": "https://t.me/kompege/8229"
     },
     {
       "date": "2026-03-31",
       "source": null,
-      "views": 1751,
-      "forwards": 87,
-      "err": 49.69,
-      "text": "[Медиа без текста]",
-      "link": "https://t.me/kompege/8237"
-    },
-    {
-      "date": "2026-03-31",
-      "source": null,
-      "views": 1550,
-      "forwards": 87,
-      "err": 56.13,
+      "views": 1756,
+      "forwards": 90,
+      "err": 51.25,
       "text": "[Медиа без текста]",
       "link": "https://t.me/kompege/8235"
     },
     {
       "date": "2026-03-31",
       "source": null,
-      "views": 1442,
-      "forwards": 87,
-      "err": 60.33,
-      "text": "[Медиа без текста]",
-      "link": "https://t.me/kompege/8233"
-    },
-    {
-      "date": "2026-03-31",
-      "source": null,
-      "views": 1492,
-      "forwards": 86,
-      "err": 57.64,
+      "views": 1699,
+      "forwards": 90,
+      "err": 52.97,
       "text": "[Медиа без текста]",
       "link": "https://t.me/kompege/8234"
     },
     {
       "date": "2026-03-31",
       "source": null,
-      "views": 1381,
-      "forwards": 86,
-      "err": 62.27,
+      "views": 1639,
+      "forwards": 90,
+      "err": 54.91,
       "text": "[Медиа без текста]",
-      "link": "https://t.me/kompege/8232"
+      "link": "https://t.me/kompege/8233"
     }
   ],
   "by_month_yoy": {
@@ -421,13 +421,49 @@
         "role": "treatment",
         "timeline": [
           {
+            "year": 2024,
+            "month_num": 10,
+            "label": "Окт 24",
+            "phase": "pre",
+            "n": 31,
+            "mean": 7.68,
+            "median": 5.65
+          },
+          {
+            "year": 2024,
+            "month_num": 11,
+            "label": "Ноя 24",
+            "phase": "pre",
+            "n": 23,
+            "mean": 6.94,
+            "median": 7.06
+          },
+          {
+            "year": 2024,
+            "month_num": 12,
+            "label": "Дек 24",
+            "phase": "pre",
+            "n": 39,
+            "mean": 5.84,
+            "median": 3.58
+          },
+          {
+            "year": 2025,
+            "month_num": 1,
+            "label": "Янв 25",
+            "phase": "pre",
+            "n": 59,
+            "mean": 9.51,
+            "median": 8.28
+          },
+          {
             "year": 2025,
             "month_num": 2,
             "label": "Фев 25",
             "phase": "pre",
-            "n": 25,
-            "mean": 6.32,
-            "median": 4.69
+            "n": 27,
+            "mean": 6.29,
+            "median": 5.17
           },
           {
             "year": 2025,
@@ -435,8 +471,8 @@
             "label": "Мар 25",
             "phase": "pre",
             "n": 21,
-            "mean": 8.11,
-            "median": 6.8
+            "mean": 8.1,
+            "median": 6.79
           },
           {
             "year": 2025,
@@ -444,8 +480,8 @@
             "label": "Апр 25",
             "phase": "pre",
             "n": 58,
-            "mean": 9.34,
-            "median": 9.63
+            "mean": 9.35,
+            "median": 9.62
           },
           {
             "year": 2025,
@@ -453,8 +489,8 @@
             "label": "Май 25",
             "phase": "pre",
             "n": 67,
-            "mean": 7.6,
-            "median": 5.63
+            "mean": 7.57,
+            "median": 5.62
           },
           {
             "year": 2025,
@@ -462,8 +498,8 @@
             "label": "Июн 25",
             "phase": "pre",
             "n": 60,
-            "mean": 9.4,
-            "median": 5.97
+            "mean": 9.34,
+            "median": 5.96
           },
           {
             "year": 2025,
@@ -472,7 +508,7 @@
             "phase": "pre",
             "n": 27,
             "mean": 4.36,
-            "median": 2.84
+            "median": 2.94
           },
           {
             "year": 2025,
@@ -480,8 +516,8 @@
             "label": "Авг 25",
             "phase": "pre",
             "n": 58,
-            "mean": 4.85,
-            "median": 3.86
+            "mean": 4.81,
+            "median": 3.85
           },
           {
             "year": 2025,
@@ -489,8 +525,8 @@
             "label": "Сен 25",
             "phase": "pre",
             "n": 40,
-            "mean": 8.81,
-            "median": 8.69
+            "mean": 8.72,
+            "median": 8.67
           },
           {
             "year": 2025,
@@ -498,8 +534,8 @@
             "label": "Окт 25",
             "phase": "pre",
             "n": 47,
-            "mean": 6.27,
-            "median": 6.2
+            "mean": 6.22,
+            "median": 6.1
           },
           {
             "year": 2025,
@@ -507,8 +543,8 @@
             "label": "Ноя 25",
             "phase": "pre",
             "n": 23,
-            "mean": 10.54,
-            "median": 11.74
+            "mean": 10.43,
+            "median": 11.58
           },
           {
             "year": 2025,
@@ -516,8 +552,8 @@
             "label": "Дек 25",
             "phase": "pre",
             "n": 36,
-            "mean": 8.58,
-            "median": 2.77
+            "mean": 8.43,
+            "median": 2.71
           },
           {
             "year": 2026,
@@ -525,8 +561,8 @@
             "label": "Янв 26",
             "phase": "pre",
             "n": 24,
-            "mean": 13.22,
-            "median": 12.7
+            "mean": 13.21,
+            "median": 12.99
           },
           {
             "year": 2026,
@@ -534,8 +570,8 @@
             "label": "Фев 26",
             "phase": "curation",
             "n": 78,
-            "mean": 10.1,
-            "median": 8.39
+            "mean": 9.82,
+            "median": 8.23
           },
           {
             "year": 2026,
@@ -543,8 +579,8 @@
             "label": "Мар 26",
             "phase": "curation",
             "n": 70,
-            "mean": 16.99,
-            "median": 8.78
+            "mean": 15.86,
+            "median": 8.89
           },
           {
             "year": 2026,
@@ -552,20 +588,159 @@
             "label": "Апр 26",
             "phase": "curation",
             "n": 91,
-            "mean": 11.89,
-            "median": 9.71
+            "mean": 11.3,
+            "median": 9.29
           },
           {
             "year": 2026,
             "month_num": 5,
             "label": "Май 26",
             "phase": "curation",
-            "n": 38,
-            "mean": 13.74,
-            "median": 11.53
+            "n": 57,
+            "mean": 10.83,
+            "median": 7.54
+          },
+          {
+            "year": 2026,
+            "month_num": 6,
+            "label": "Июн 26",
+            "phase": "curation",
+            "n": 73,
+            "mean": 9.75,
+            "median": 6.18
+          },
+          {
+            "year": 2026,
+            "month_num": 7,
+            "label": "Июл 26",
+            "phase": "curation",
+            "n": 58,
+            "mean": 7.76,
+            "median": 4.72
+          },
+          {
+            "year": 2026,
+            "month_num": 8,
+            "label": "Авг 26",
+            "phase": "curation",
+            "n": 47,
+            "mean": 7.94,
+            "median": 6.67
+          },
+          {
+            "year": 2026,
+            "month_num": 9,
+            "label": "Сен 26",
+            "phase": "curation",
+            "n": 87,
+            "mean": 10.22,
+            "median": 8.76
+          },
+          {
+            "year": 2026,
+            "month_num": 10,
+            "label": "Окт 26",
+            "phase": "curation",
+            "n": 44,
+            "mean": 10.86,
+            "median": 9.99
+          },
+          {
+            "year": 2026,
+            "month_num": 11,
+            "label": "Ноя 26",
+            "phase": "curation",
+            "n": 67,
+            "mean": 17.38,
+            "median": 7.8
+          },
+          {
+            "year": 2026,
+            "month_num": 12,
+            "label": "Дек 26",
+            "phase": "curation",
+            "n": 25,
+            "mean": 11.35,
+            "median": 5.45
           }
         ],
         "pairs": [
+          {
+            "month_num": 10,
+            "label": "Окт",
+            "year_pre": 2024,
+            "year_cur": 2025,
+            "partial": false,
+            "pre": {
+              "n": 31,
+              "mean": 7.68,
+              "median": 5.65
+            },
+            "cur": {
+              "n": 47,
+              "mean": 6.22,
+              "median": 6.1
+            },
+            "ratio": 0.81,
+            "delta_pct": -19.0
+          },
+          {
+            "month_num": 11,
+            "label": "Ноя",
+            "year_pre": 2024,
+            "year_cur": 2025,
+            "partial": false,
+            "pre": {
+              "n": 23,
+              "mean": 6.94,
+              "median": 7.06
+            },
+            "cur": {
+              "n": 23,
+              "mean": 10.43,
+              "median": 11.58
+            },
+            "ratio": 1.5,
+            "delta_pct": 50.3
+          },
+          {
+            "month_num": 12,
+            "label": "Дек",
+            "year_pre": 2024,
+            "year_cur": 2025,
+            "partial": false,
+            "pre": {
+              "n": 39,
+              "mean": 5.84,
+              "median": 3.58
+            },
+            "cur": {
+              "n": 36,
+              "mean": 8.43,
+              "median": 2.71
+            },
+            "ratio": 1.44,
+            "delta_pct": 44.3
+          },
+          {
+            "month_num": 1,
+            "label": "Янв",
+            "year_pre": 2025,
+            "year_cur": 2026,
+            "partial": false,
+            "pre": {
+              "n": 59,
+              "mean": 9.51,
+              "median": 8.28
+            },
+            "cur": {
+              "n": 24,
+              "mean": 13.21,
+              "median": 12.99
+            },
+            "ratio": 1.39,
+            "delta_pct": 38.9
+          },
           {
             "month_num": 2,
             "label": "Фев",
@@ -573,17 +748,17 @@
             "year_cur": 2026,
             "partial": false,
             "pre": {
-              "n": 25,
-              "mean": 6.32,
-              "median": 4.69
+              "n": 27,
+              "mean": 6.29,
+              "median": 5.17
             },
             "cur": {
               "n": 78,
-              "mean": 10.1,
-              "median": 8.39
+              "mean": 9.82,
+              "median": 8.23
             },
-            "ratio": 1.6,
-            "delta_pct": 59.8
+            "ratio": 1.56,
+            "delta_pct": 56.1
           },
           {
             "month_num": 3,
@@ -593,16 +768,16 @@
             "partial": false,
             "pre": {
               "n": 21,
-              "mean": 8.11,
-              "median": 6.8
+              "mean": 8.1,
+              "median": 6.79
             },
             "cur": {
               "n": 70,
-              "mean": 16.99,
-              "median": 8.78
+              "mean": 15.86,
+              "median": 8.89
             },
-            "ratio": 2.09,
-            "delta_pct": 109.5
+            "ratio": 1.96,
+            "delta_pct": 95.8
           },
           {
             "month_num": 4,
@@ -612,16 +787,16 @@
             "partial": false,
             "pre": {
               "n": 58,
-              "mean": 9.34,
-              "median": 9.63
+              "mean": 9.35,
+              "median": 9.62
             },
             "cur": {
               "n": 91,
-              "mean": 11.89,
-              "median": 9.71
+              "mean": 11.3,
+              "median": 9.29
             },
-            "ratio": 1.27,
-            "delta_pct": 27.3
+            "ratio": 1.21,
+            "delta_pct": 20.9
           },
           {
             "month_num": 5,
@@ -631,35 +806,204 @@
             "partial": false,
             "pre": {
               "n": 67,
-              "mean": 7.6,
-              "median": 5.63
+              "mean": 7.57,
+              "median": 5.62
             },
             "cur": {
-              "n": 38,
-              "mean": 13.74,
-              "median": 11.53
+              "n": 57,
+              "mean": 10.83,
+              "median": 7.54
             },
-            "ratio": 1.81,
-            "delta_pct": 80.8
+            "ratio": 1.43,
+            "delta_pct": 43.1
+          },
+          {
+            "month_num": 6,
+            "label": "Июн",
+            "year_pre": 2025,
+            "year_cur": 2026,
+            "partial": false,
+            "pre": {
+              "n": 60,
+              "mean": 9.34,
+              "median": 5.96
+            },
+            "cur": {
+              "n": 73,
+              "mean": 9.75,
+              "median": 6.18
+            },
+            "ratio": 1.04,
+            "delta_pct": 4.4
+          },
+          {
+            "month_num": 7,
+            "label": "Июл",
+            "year_pre": 2025,
+            "year_cur": 2026,
+            "partial": false,
+            "pre": {
+              "n": 27,
+              "mean": 4.36,
+              "median": 2.94
+            },
+            "cur": {
+              "n": 58,
+              "mean": 7.76,
+              "median": 4.72
+            },
+            "ratio": 1.78,
+            "delta_pct": 78.0
+          },
+          {
+            "month_num": 8,
+            "label": "Авг",
+            "year_pre": 2025,
+            "year_cur": 2026,
+            "partial": false,
+            "pre": {
+              "n": 58,
+              "mean": 4.81,
+              "median": 3.85
+            },
+            "cur": {
+              "n": 47,
+              "mean": 7.94,
+              "median": 6.67
+            },
+            "ratio": 1.65,
+            "delta_pct": 65.1
+          },
+          {
+            "month_num": 9,
+            "label": "Сен",
+            "year_pre": 2025,
+            "year_cur": 2026,
+            "partial": false,
+            "pre": {
+              "n": 40,
+              "mean": 8.72,
+              "median": 8.67
+            },
+            "cur": {
+              "n": 87,
+              "mean": 10.22,
+              "median": 8.76
+            },
+            "ratio": 1.17,
+            "delta_pct": 17.2
+          },
+          {
+            "month_num": 10,
+            "label": "Окт",
+            "year_pre": 2025,
+            "year_cur": 2026,
+            "partial": false,
+            "pre": {
+              "n": 47,
+              "mean": 6.22,
+              "median": 6.1
+            },
+            "cur": {
+              "n": 44,
+              "mean": 10.86,
+              "median": 9.99
+            },
+            "ratio": 1.75,
+            "delta_pct": 74.6
+          },
+          {
+            "month_num": 11,
+            "label": "Ноя",
+            "year_pre": 2025,
+            "year_cur": 2026,
+            "partial": false,
+            "pre": {
+              "n": 23,
+              "mean": 10.43,
+              "median": 11.58
+            },
+            "cur": {
+              "n": 67,
+              "mean": 17.38,
+              "median": 7.8
+            },
+            "ratio": 1.67,
+            "delta_pct": 66.6
+          },
+          {
+            "month_num": 12,
+            "label": "Дек",
+            "year_pre": 2025,
+            "year_cur": 2026,
+            "partial": true,
+            "pre": {
+              "n": 12,
+              "mean": 8.12,
+              "median": 2.18
+            },
+            "cur": {
+              "n": 25,
+              "mean": 11.35,
+              "median": 5.45
+            },
+            "ratio": 1.4,
+            "delta_pct": 39.8
           }
         ],
-        "mean_ratio": 1.69,
-        "median_ratio": 1.53,
-        "pre_n": 171,
-        "cur_n": 277
+        "mean_ratio": 1.45,
+        "median_ratio": 1.36,
+        "pre_n": 592,
+        "cur_n": 827
       },
       "vk": {
         "label": "VK-репосты (natural control)",
         "role": "control",
         "timeline": [
           {
+            "year": 2024,
+            "month_num": 10,
+            "label": "Окт 24",
+            "phase": "pre",
+            "n": 55,
+            "mean": 7.64,
+            "median": 6.04
+          },
+          {
+            "year": 2024,
+            "month_num": 11,
+            "label": "Ноя 24",
+            "phase": "pre",
+            "n": 74,
+            "mean": 7.59,
+            "median": 6.4
+          },
+          {
+            "year": 2024,
+            "month_num": 12,
+            "label": "Дек 24",
+            "phase": "pre",
+            "n": 76,
+            "mean": 5.7,
+            "median": 4.35
+          },
+          {
+            "year": 2025,
+            "month_num": 1,
+            "label": "Янв 25",
+            "phase": "pre",
+            "n": 53,
+            "mean": 7.83,
+            "median": 5.37
+          },
+          {
             "year": 2025,
             "month_num": 2,
             "label": "Фев 25",
             "phase": "pre",
-            "n": 54,
-            "mean": 4.91,
-            "median": 4.36
+            "n": 60,
+            "mean": 4.85,
+            "median": 4.35
           },
           {
             "year": 2025,
@@ -667,7 +1011,7 @@
             "label": "Мар 25",
             "phase": "pre",
             "n": 59,
-            "mean": 7.61,
+            "mean": 7.59,
             "median": 4.9
           },
           {
@@ -676,7 +1020,7 @@
             "label": "Апр 25",
             "phase": "pre",
             "n": 79,
-            "mean": 8.75,
+            "mean": 8.76,
             "median": 5.92
           },
           {
@@ -685,8 +1029,8 @@
             "label": "Май 25",
             "phase": "pre",
             "n": 110,
-            "mean": 7.48,
-            "median": 5.46
+            "mean": 7.47,
+            "median": 5.45
           },
           {
             "year": 2025,
@@ -694,8 +1038,8 @@
             "label": "Июн 25",
             "phase": "pre",
             "n": 56,
-            "mean": 9.07,
-            "median": 5.82
+            "mean": 9.01,
+            "median": 5.8
           },
           {
             "year": 2025,
@@ -703,8 +1047,8 @@
             "label": "Июл 25",
             "phase": "pre",
             "n": 21,
-            "mean": 7.17,
-            "median": 4.1
+            "mean": 7.16,
+            "median": 4.08
           },
           {
             "year": 2025,
@@ -712,8 +1056,8 @@
             "label": "Авг 25",
             "phase": "pre",
             "n": 56,
-            "mean": 8.63,
-            "median": 6.82
+            "mean": 8.53,
+            "median": 6.75
           },
           {
             "year": 2025,
@@ -721,8 +1065,8 @@
             "label": "Сен 25",
             "phase": "pre",
             "n": 74,
-            "mean": 8.65,
-            "median": 6.71
+            "mean": 8.56,
+            "median": 6.63
           },
           {
             "year": 2025,
@@ -730,8 +1074,8 @@
             "label": "Окт 25",
             "phase": "pre",
             "n": 60,
-            "mean": 6.59,
-            "median": 4.91
+            "mean": 6.51,
+            "median": 4.87
           },
           {
             "year": 2025,
@@ -739,8 +1083,8 @@
             "label": "Ноя 25",
             "phase": "pre",
             "n": 51,
-            "mean": 9.73,
-            "median": 9.5
+            "mean": 9.66,
+            "median": 9.44
           },
           {
             "year": 2025,
@@ -748,8 +1092,8 @@
             "label": "Дек 25",
             "phase": "pre",
             "n": 47,
-            "mean": 10.92,
-            "median": 8.57
+            "mean": 10.71,
+            "median": 8.45
           },
           {
             "year": 2026,
@@ -757,8 +1101,8 @@
             "label": "Янв 26",
             "phase": "pre",
             "n": 30,
-            "mean": 9.54,
-            "median": 7.62
+            "mean": 9.37,
+            "median": 7.49
           },
           {
             "year": 2026,
@@ -766,8 +1110,8 @@
             "label": "Фев 26",
             "phase": "curation",
             "n": 33,
-            "mean": 10.52,
-            "median": 9.0
+            "mean": 10.39,
+            "median": 8.76
           },
           {
             "year": 2026,
@@ -775,8 +1119,8 @@
             "label": "Мар 26",
             "phase": "curation",
             "n": 39,
-            "mean": 6.81,
-            "median": 6.19
+            "mean": 6.61,
+            "median": 6.02
           },
           {
             "year": 2026,
@@ -784,20 +1128,159 @@
             "label": "Апр 26",
             "phase": "curation",
             "n": 51,
-            "mean": 9.73,
-            "median": 9.55
+            "mean": 9.19,
+            "median": 8.82
           },
           {
             "year": 2026,
             "month_num": 5,
             "label": "Май 26",
             "phase": "curation",
-            "n": 22,
-            "mean": 10.96,
-            "median": 8.73
+            "n": 31,
+            "mean": 8.57,
+            "median": 6.32
+          },
+          {
+            "year": 2026,
+            "month_num": 6,
+            "label": "Июн 26",
+            "phase": "curation",
+            "n": 69,
+            "mean": 8.46,
+            "median": 6.75
+          },
+          {
+            "year": 2026,
+            "month_num": 7,
+            "label": "Июл 26",
+            "phase": "curation",
+            "n": 18,
+            "mean": 5.75,
+            "median": 3.95
+          },
+          {
+            "year": 2026,
+            "month_num": 8,
+            "label": "Авг 26",
+            "phase": "curation",
+            "n": 27,
+            "mean": 6.76,
+            "median": 3.94
+          },
+          {
+            "year": 2026,
+            "month_num": 9,
+            "label": "Сен 26",
+            "phase": "curation",
+            "n": 41,
+            "mean": 9.35,
+            "median": 7.07
+          },
+          {
+            "year": 2026,
+            "month_num": 10,
+            "label": "Окт 26",
+            "phase": "curation",
+            "n": 37,
+            "mean": 6.4,
+            "median": 6.15
+          },
+          {
+            "year": 2026,
+            "month_num": 11,
+            "label": "Ноя 26",
+            "phase": "curation",
+            "n": 45,
+            "mean": 8.17,
+            "median": 6.36
+          },
+          {
+            "year": 2026,
+            "month_num": 12,
+            "label": "Дек 26",
+            "phase": "curation",
+            "n": 25,
+            "mean": 7.77,
+            "median": 5.0
           }
         ],
         "pairs": [
+          {
+            "month_num": 10,
+            "label": "Окт",
+            "year_pre": 2024,
+            "year_cur": 2025,
+            "partial": false,
+            "pre": {
+              "n": 55,
+              "mean": 7.64,
+              "median": 6.04
+            },
+            "cur": {
+              "n": 60,
+              "mean": 6.51,
+              "median": 4.87
+            },
+            "ratio": 0.85,
+            "delta_pct": -14.8
+          },
+          {
+            "month_num": 11,
+            "label": "Ноя",
+            "year_pre": 2024,
+            "year_cur": 2025,
+            "partial": false,
+            "pre": {
+              "n": 74,
+              "mean": 7.59,
+              "median": 6.4
+            },
+            "cur": {
+              "n": 51,
+              "mean": 9.66,
+              "median": 9.44
+            },
+            "ratio": 1.27,
+            "delta_pct": 27.3
+          },
+          {
+            "month_num": 12,
+            "label": "Дек",
+            "year_pre": 2024,
+            "year_cur": 2025,
+            "partial": false,
+            "pre": {
+              "n": 76,
+              "mean": 5.7,
+              "median": 4.35
+            },
+            "cur": {
+              "n": 47,
+              "mean": 10.71,
+              "median": 8.45
+            },
+            "ratio": 1.88,
+            "delta_pct": 87.9
+          },
+          {
+            "month_num": 1,
+            "label": "Янв",
+            "year_pre": 2025,
+            "year_cur": 2026,
+            "partial": false,
+            "pre": {
+              "n": 53,
+              "mean": 7.83,
+              "median": 5.37
+            },
+            "cur": {
+              "n": 30,
+              "mean": 9.37,
+              "median": 7.49
+            },
+            "ratio": 1.2,
+            "delta_pct": 19.7
+          },
           {
             "month_num": 2,
             "label": "Фев",
@@ -805,17 +1288,17 @@
             "year_cur": 2026,
             "partial": false,
             "pre": {
-              "n": 54,
-              "mean": 4.91,
-              "median": 4.36
+              "n": 60,
+              "mean": 4.85,
+              "median": 4.35
             },
             "cur": {
               "n": 33,
-              "mean": 10.52,
-              "median": 9.0
+              "mean": 10.39,
+              "median": 8.76
             },
             "ratio": 2.14,
-            "delta_pct": 114.3
+            "delta_pct": 114.2
           },
           {
             "month_num": 3,
@@ -825,16 +1308,16 @@
             "partial": false,
             "pre": {
               "n": 59,
-              "mean": 7.61,
+              "mean": 7.59,
               "median": 4.9
             },
             "cur": {
               "n": 39,
-              "mean": 6.81,
-              "median": 6.19
+              "mean": 6.61,
+              "median": 6.02
             },
-            "ratio": 0.89,
-            "delta_pct": -10.5
+            "ratio": 0.87,
+            "delta_pct": -12.9
           },
           {
             "month_num": 4,
@@ -844,16 +1327,16 @@
             "partial": false,
             "pre": {
               "n": 79,
-              "mean": 8.75,
+              "mean": 8.76,
               "median": 5.92
             },
             "cur": {
               "n": 51,
-              "mean": 9.73,
-              "median": 9.55
+              "mean": 9.19,
+              "median": 8.82
             },
-            "ratio": 1.11,
-            "delta_pct": 11.2
+            "ratio": 1.05,
+            "delta_pct": 4.9
           },
           {
             "month_num": 5,
@@ -863,32 +1346,165 @@
             "partial": false,
             "pre": {
               "n": 110,
-              "mean": 7.48,
-              "median": 5.46
+              "mean": 7.47,
+              "median": 5.45
             },
             "cur": {
-              "n": 22,
-              "mean": 10.96,
-              "median": 8.73
+              "n": 31,
+              "mean": 8.57,
+              "median": 6.32
             },
-            "ratio": 1.47,
-            "delta_pct": 46.5
+            "ratio": 1.15,
+            "delta_pct": 14.7
+          },
+          {
+            "month_num": 6,
+            "label": "Июн",
+            "year_pre": 2025,
+            "year_cur": 2026,
+            "partial": false,
+            "pre": {
+              "n": 56,
+              "mean": 9.01,
+              "median": 5.8
+            },
+            "cur": {
+              "n": 69,
+              "mean": 8.46,
+              "median": 6.75
+            },
+            "ratio": 0.94,
+            "delta_pct": -6.1
+          },
+          {
+            "month_num": 7,
+            "label": "Июл",
+            "year_pre": 2025,
+            "year_cur": 2026,
+            "partial": false,
+            "pre": {
+              "n": 21,
+              "mean": 7.16,
+              "median": 4.08
+            },
+            "cur": {
+              "n": 18,
+              "mean": 5.75,
+              "median": 3.95
+            },
+            "ratio": 0.8,
+            "delta_pct": -19.7
+          },
+          {
+            "month_num": 8,
+            "label": "Авг",
+            "year_pre": 2025,
+            "year_cur": 2026,
+            "partial": false,
+            "pre": {
+              "n": 56,
+              "mean": 8.53,
+              "median": 6.75
+            },
+            "cur": {
+              "n": 27,
+              "mean": 6.76,
+              "median": 3.94
+            },
+            "ratio": 0.79,
+            "delta_pct": -20.8
+          },
+          {
+            "month_num": 9,
+            "label": "Сен",
+            "year_pre": 2025,
+            "year_cur": 2026,
+            "partial": false,
+            "pre": {
+              "n": 74,
+              "mean": 8.56,
+              "median": 6.63
+            },
+            "cur": {
+              "n": 41,
+              "mean": 9.35,
+              "median": 7.07
+            },
+            "ratio": 1.09,
+            "delta_pct": 9.2
+          },
+          {
+            "month_num": 10,
+            "label": "Окт",
+            "year_pre": 2025,
+            "year_cur": 2026,
+            "partial": false,
+            "pre": {
+              "n": 60,
+              "mean": 6.51,
+              "median": 4.87
+            },
+            "cur": {
+              "n": 37,
+              "mean": 6.4,
+              "median": 6.15
+            },
+            "ratio": 0.98,
+            "delta_pct": -1.7
+          },
+          {
+            "month_num": 11,
+            "label": "Ноя",
+            "year_pre": 2025,
+            "year_cur": 2026,
+            "partial": false,
+            "pre": {
+              "n": 51,
+              "mean": 9.66,
+              "median": 9.44
+            },
+            "cur": {
+              "n": 45,
+              "mean": 8.17,
+              "median": 6.36
+            },
+            "ratio": 0.85,
+            "delta_pct": -15.4
+          },
+          {
+            "month_num": 12,
+            "label": "Дек",
+            "year_pre": 2025,
+            "year_cur": 2026,
+            "partial": true,
+            "pre": {
+              "n": 21,
+              "mean": 12.54,
+              "median": 11.79
+            },
+            "cur": {
+              "n": 25,
+              "mean": 7.77,
+              "median": 5.0
+            },
+            "ratio": 0.62,
+            "delta_pct": -38.0
           }
         ],
-        "mean_ratio": 1.4,
-        "median_ratio": 1.63,
-        "pre_n": 302,
-        "cur_n": 145
+        "mean_ratio": 1.1,
+        "median_ratio": 1.18,
+        "pre_n": 905,
+        "cur_n": 604
       }
     },
     "headline": {
-      "months_matched": 4,
-      "ratio_tg": 1.69,
-      "ratio_vk": 1.4,
-      "clean_lift_pct": 20.7,
-      "median_ratio_tg": 1.53,
-      "median_ratio_vk": 1.63,
-      "clean_lift_pct_median": -6.1
+      "months_matched": 15,
+      "ratio_tg": 1.45,
+      "ratio_vk": 1.1,
+      "clean_lift_pct": 31.8,
+      "median_ratio_tg": 1.36,
+      "median_ratio_vk": 1.18,
+      "clean_lift_pct_median": 15.3
     }
   },
   "by_month_yoy_forwards": {
@@ -905,12 +1521,48 @@
         "role": "treatment",
         "timeline": [
           {
+            "year": 2024,
+            "month_num": 10,
+            "label": "Окт 24",
+            "phase": "pre",
+            "n": 31,
+            "mean": 11.9,
+            "median": 8
+          },
+          {
+            "year": 2024,
+            "month_num": 11,
+            "label": "Ноя 24",
+            "phase": "pre",
+            "n": 23,
+            "mean": 10.74,
+            "median": 10
+          },
+          {
+            "year": 2024,
+            "month_num": 12,
+            "label": "Дек 24",
+            "phase": "pre",
+            "n": 39,
+            "mean": 11.46,
+            "median": 5
+          },
+          {
+            "year": 2025,
+            "month_num": 1,
+            "label": "Янв 25",
+            "phase": "pre",
+            "n": 59,
+            "mean": 17.9,
+            "median": 15
+          },
+          {
             "year": 2025,
             "month_num": 2,
             "label": "Фев 25",
             "phase": "pre",
-            "n": 25,
-            "mean": 11.2,
+            "n": 27,
+            "mean": 11.52,
             "median": 9
           },
           {
@@ -928,7 +1580,7 @@
             "label": "Апр 25",
             "phase": "pre",
             "n": 58,
-            "mean": 19.97,
+            "mean": 20.1,
             "median": 21.0
           },
           {
@@ -946,7 +1598,7 @@
             "label": "Июн 25",
             "phase": "pre",
             "n": 60,
-            "mean": 26.57,
+            "mean": 26.6,
             "median": 17.0
           },
           {
@@ -955,7 +1607,7 @@
             "label": "Июл 25",
             "phase": "pre",
             "n": 27,
-            "mean": 10.41,
+            "mean": 10.48,
             "median": 7
           },
           {
@@ -982,7 +1634,7 @@
             "label": "Окт 25",
             "phase": "pre",
             "n": 47,
-            "mean": 8.6,
+            "mean": 8.62,
             "median": 9
           },
           {
@@ -1009,8 +1661,8 @@
             "label": "Янв 26",
             "phase": "pre",
             "n": 24,
-            "mean": 23.12,
-            "median": 28.0
+            "mean": 23.58,
+            "median": 29.0
           },
           {
             "year": 2026,
@@ -1018,7 +1670,7 @@
             "label": "Фев 26",
             "phase": "curation",
             "n": 78,
-            "mean": 15.29,
+            "mean": 15.49,
             "median": 10.5
           },
           {
@@ -1027,7 +1679,7 @@
             "label": "Мар 26",
             "phase": "curation",
             "n": 70,
-            "mean": 25.97,
+            "mean": 26.47,
             "median": 14.0
           },
           {
@@ -1036,7 +1688,7 @@
             "label": "Апр 26",
             "phase": "curation",
             "n": 91,
-            "mean": 16.45,
+            "mean": 16.91,
             "median": 15
           },
           {
@@ -1044,12 +1696,151 @@
             "month_num": 5,
             "label": "Май 26",
             "phase": "curation",
-            "n": 38,
-            "mean": 19.03,
-            "median": 14.5
+            "n": 57,
+            "mean": 18.7,
+            "median": 13
+          },
+          {
+            "year": 2026,
+            "month_num": 6,
+            "label": "Июн 26",
+            "phase": "curation",
+            "n": 73,
+            "mean": 17.52,
+            "median": 9
+          },
+          {
+            "year": 2026,
+            "month_num": 7,
+            "label": "Июл 26",
+            "phase": "curation",
+            "n": 58,
+            "mean": 10.12,
+            "median": 6.5
+          },
+          {
+            "year": 2026,
+            "month_num": 8,
+            "label": "Авг 26",
+            "phase": "curation",
+            "n": 47,
+            "mean": 6.53,
+            "median": 6
+          },
+          {
+            "year": 2026,
+            "month_num": 9,
+            "label": "Сен 26",
+            "phase": "curation",
+            "n": 87,
+            "mean": 8.7,
+            "median": 6
+          },
+          {
+            "year": 2026,
+            "month_num": 10,
+            "label": "Окт 26",
+            "phase": "curation",
+            "n": 44,
+            "mean": 9.27,
+            "median": 8.5
+          },
+          {
+            "year": 2026,
+            "month_num": 11,
+            "label": "Ноя 26",
+            "phase": "curation",
+            "n": 67,
+            "mean": 16.48,
+            "median": 6
+          },
+          {
+            "year": 2026,
+            "month_num": 12,
+            "label": "Дек 26",
+            "phase": "curation",
+            "n": 25,
+            "mean": 7.16,
+            "median": 4
           }
         ],
         "pairs": [
+          {
+            "month_num": 10,
+            "label": "Окт",
+            "year_pre": 2024,
+            "year_cur": 2025,
+            "partial": false,
+            "pre": {
+              "n": 31,
+              "mean": 11.9,
+              "median": 8
+            },
+            "cur": {
+              "n": 47,
+              "mean": 8.62,
+              "median": 9
+            },
+            "ratio": 0.72,
+            "delta_pct": -27.6
+          },
+          {
+            "month_num": 11,
+            "label": "Ноя",
+            "year_pre": 2024,
+            "year_cur": 2025,
+            "partial": false,
+            "pre": {
+              "n": 23,
+              "mean": 10.74,
+              "median": 10
+            },
+            "cur": {
+              "n": 23,
+              "mean": 16.83,
+              "median": 18
+            },
+            "ratio": 1.57,
+            "delta_pct": 56.7
+          },
+          {
+            "month_num": 12,
+            "label": "Дек",
+            "year_pre": 2024,
+            "year_cur": 2025,
+            "partial": false,
+            "pre": {
+              "n": 39,
+              "mean": 11.46,
+              "median": 5
+            },
+            "cur": {
+              "n": 36,
+              "mean": 13.97,
+              "median": 5.0
+            },
+            "ratio": 1.22,
+            "delta_pct": 21.9
+          },
+          {
+            "month_num": 1,
+            "label": "Янв",
+            "year_pre": 2025,
+            "year_cur": 2026,
+            "partial": false,
+            "pre": {
+              "n": 59,
+              "mean": 17.9,
+              "median": 15
+            },
+            "cur": {
+              "n": 24,
+              "mean": 23.58,
+              "median": 29.0
+            },
+            "ratio": 1.32,
+            "delta_pct": 31.7
+          },
           {
             "month_num": 2,
             "label": "Фев",
@@ -1057,17 +1848,17 @@
             "year_cur": 2026,
             "partial": false,
             "pre": {
-              "n": 25,
-              "mean": 11.2,
+              "n": 27,
+              "mean": 11.52,
               "median": 9
             },
             "cur": {
               "n": 78,
-              "mean": 15.29,
+              "mean": 15.49,
               "median": 10.5
             },
-            "ratio": 1.37,
-            "delta_pct": 36.5
+            "ratio": 1.34,
+            "delta_pct": 34.5
           },
           {
             "month_num": 3,
@@ -1082,11 +1873,11 @@
             },
             "cur": {
               "n": 70,
-              "mean": 25.97,
+              "mean": 26.47,
               "median": 14.0
             },
-            "ratio": 1.48,
-            "delta_pct": 48.2
+            "ratio": 1.51,
+            "delta_pct": 51.1
           },
           {
             "month_num": 4,
@@ -1096,16 +1887,16 @@
             "partial": false,
             "pre": {
               "n": 58,
-              "mean": 19.97,
+              "mean": 20.1,
               "median": 21.0
             },
             "cur": {
               "n": 91,
-              "mean": 16.45,
+              "mean": 16.91,
               "median": 15
             },
-            "ratio": 0.82,
-            "delta_pct": -17.6
+            "ratio": 0.84,
+            "delta_pct": -15.9
           },
           {
             "month_num": 5,
@@ -1119,30 +1910,199 @@
               "median": 10
             },
             "cur": {
-              "n": 38,
-              "mean": 19.03,
-              "median": 14.5
+              "n": 57,
+              "mean": 18.7,
+              "median": 13
             },
-            "ratio": 1.27,
-            "delta_pct": 27.2
+            "ratio": 1.25,
+            "delta_pct": 25.0
+          },
+          {
+            "month_num": 6,
+            "label": "Июн",
+            "year_pre": 2025,
+            "year_cur": 2026,
+            "partial": false,
+            "pre": {
+              "n": 60,
+              "mean": 26.6,
+              "median": 17.0
+            },
+            "cur": {
+              "n": 73,
+              "mean": 17.52,
+              "median": 9
+            },
+            "ratio": 0.66,
+            "delta_pct": -34.1
+          },
+          {
+            "month_num": 7,
+            "label": "Июл",
+            "year_pre": 2025,
+            "year_cur": 2026,
+            "partial": false,
+            "pre": {
+              "n": 27,
+              "mean": 10.48,
+              "median": 7
+            },
+            "cur": {
+              "n": 58,
+              "mean": 10.12,
+              "median": 6.5
+            },
+            "ratio": 0.97,
+            "delta_pct": -3.4
+          },
+          {
+            "month_num": 8,
+            "label": "Авг",
+            "year_pre": 2025,
+            "year_cur": 2026,
+            "partial": false,
+            "pre": {
+              "n": 58,
+              "mean": 6.21,
+              "median": 5.0
+            },
+            "cur": {
+              "n": 47,
+              "mean": 6.53,
+              "median": 6
+            },
+            "ratio": 1.05,
+            "delta_pct": 5.2
+          },
+          {
+            "month_num": 9,
+            "label": "Сен",
+            "year_pre": 2025,
+            "year_cur": 2026,
+            "partial": false,
+            "pre": {
+              "n": 40,
+              "mean": 11.53,
+              "median": 12.0
+            },
+            "cur": {
+              "n": 87,
+              "mean": 8.7,
+              "median": 6
+            },
+            "ratio": 0.75,
+            "delta_pct": -24.5
+          },
+          {
+            "month_num": 10,
+            "label": "Окт",
+            "year_pre": 2025,
+            "year_cur": 2026,
+            "partial": false,
+            "pre": {
+              "n": 47,
+              "mean": 8.62,
+              "median": 9
+            },
+            "cur": {
+              "n": 44,
+              "mean": 9.27,
+              "median": 8.5
+            },
+            "ratio": 1.08,
+            "delta_pct": 7.5
+          },
+          {
+            "month_num": 11,
+            "label": "Ноя",
+            "year_pre": 2025,
+            "year_cur": 2026,
+            "partial": false,
+            "pre": {
+              "n": 23,
+              "mean": 16.83,
+              "median": 18
+            },
+            "cur": {
+              "n": 67,
+              "mean": 16.48,
+              "median": 6
+            },
+            "ratio": 0.98,
+            "delta_pct": -2.1
+          },
+          {
+            "month_num": 12,
+            "label": "Дек",
+            "year_pre": 2025,
+            "year_cur": 2026,
+            "partial": true,
+            "pre": {
+              "n": 12,
+              "mean": 14.42,
+              "median": 3.5
+            },
+            "cur": {
+              "n": 25,
+              "mean": 7.16,
+              "median": 4
+            },
+            "ratio": 0.5,
+            "delta_pct": -50.3
           }
         ],
-        "mean_ratio": 1.24,
-        "median_ratio": 1.1,
-        "pre_n": 171,
-        "cur_n": 277
+        "mean_ratio": 1.05,
+        "median_ratio": 1.05,
+        "pre_n": 592,
+        "cur_n": 827
       },
       "vk": {
         "label": "VK-репосты (natural control)",
         "role": "control",
         "timeline": [
           {
+            "year": 2024,
+            "month_num": 10,
+            "label": "Окт 24",
+            "phase": "pre",
+            "n": 55,
+            "mean": 12.09,
+            "median": 8
+          },
+          {
+            "year": 2024,
+            "month_num": 11,
+            "label": "Ноя 24",
+            "phase": "pre",
+            "n": 74,
+            "mean": 12.5,
+            "median": 10.0
+          },
+          {
+            "year": 2024,
+            "month_num": 12,
+            "label": "Дек 24",
+            "phase": "pre",
+            "n": 76,
+            "mean": 11.2,
+            "median": 7.0
+          },
+          {
+            "year": 2025,
+            "month_num": 1,
+            "label": "Янв 25",
+            "phase": "pre",
+            "n": 53,
+            "mean": 15.53,
+            "median": 10
+          },
+          {
             "year": 2025,
             "month_num": 2,
             "label": "Фев 25",
             "phase": "pre",
-            "n": 54,
-            "mean": 8.69,
+            "n": 60,
+            "mean": 8.77,
             "median": 7.0
           },
           {
@@ -1160,7 +2120,7 @@
             "label": "Апр 25",
             "phase": "pre",
             "n": 79,
-            "mean": 19.77,
+            "mean": 19.86,
             "median": 12
           },
           {
@@ -1178,8 +2138,8 @@
             "label": "Июн 25",
             "phase": "pre",
             "n": 56,
-            "mean": 25.66,
-            "median": 16.5
+            "mean": 25.73,
+            "median": 17.0
           },
           {
             "year": 2025,
@@ -1187,7 +2147,7 @@
             "label": "Июл 25",
             "phase": "pre",
             "n": 21,
-            "mean": 17.62,
+            "mean": 17.76,
             "median": 7
           },
           {
@@ -1205,7 +2165,7 @@
             "label": "Сен 25",
             "phase": "pre",
             "n": 74,
-            "mean": 11.04,
+            "mean": 11.07,
             "median": 9.0
           },
           {
@@ -1223,7 +2183,7 @@
             "label": "Ноя 25",
             "phase": "pre",
             "n": 51,
-            "mean": 14.57,
+            "mean": 14.59,
             "median": 14
           },
           {
@@ -1232,7 +2192,7 @@
             "label": "Дек 25",
             "phase": "pre",
             "n": 47,
-            "mean": 18.15,
+            "mean": 18.19,
             "median": 15
           },
           {
@@ -1241,7 +2201,7 @@
             "label": "Янв 26",
             "phase": "pre",
             "n": 30,
-            "mean": 18.2,
+            "mean": 18.4,
             "median": 14.0
           },
           {
@@ -1250,7 +2210,7 @@
             "label": "Фев 26",
             "phase": "curation",
             "n": 33,
-            "mean": 14.91,
+            "mean": 15.12,
             "median": 12
           },
           {
@@ -1259,7 +2219,7 @@
             "label": "Мар 26",
             "phase": "curation",
             "n": 39,
-            "mean": 9.56,
+            "mean": 9.67,
             "median": 9
           },
           {
@@ -1268,20 +2228,159 @@
             "label": "Апр 26",
             "phase": "curation",
             "n": 51,
-            "mean": 13.49,
-            "median": 12
+            "mean": 13.73,
+            "median": 13
           },
           {
             "year": 2026,
             "month_num": 5,
             "label": "Май 26",
             "phase": "curation",
-            "n": 22,
-            "mean": 13.86,
-            "median": 9.5
+            "n": 31,
+            "mean": 14.13,
+            "median": 9
+          },
+          {
+            "year": 2026,
+            "month_num": 6,
+            "label": "Июн 26",
+            "phase": "curation",
+            "n": 69,
+            "mean": 14.94,
+            "median": 10
+          },
+          {
+            "year": 2026,
+            "month_num": 7,
+            "label": "Июл 26",
+            "phase": "curation",
+            "n": 18,
+            "mean": 7.06,
+            "median": 5.0
+          },
+          {
+            "year": 2026,
+            "month_num": 8,
+            "label": "Авг 26",
+            "phase": "curation",
+            "n": 27,
+            "mean": 5.67,
+            "median": 3
+          },
+          {
+            "year": 2026,
+            "month_num": 9,
+            "label": "Сен 26",
+            "phase": "curation",
+            "n": 41,
+            "mean": 7.66,
+            "median": 6
+          },
+          {
+            "year": 2026,
+            "month_num": 10,
+            "label": "Окт 26",
+            "phase": "curation",
+            "n": 37,
+            "mean": 5.22,
+            "median": 5
+          },
+          {
+            "year": 2026,
+            "month_num": 11,
+            "label": "Ноя 26",
+            "phase": "curation",
+            "n": 45,
+            "mean": 6.27,
+            "median": 5
+          },
+          {
+            "year": 2026,
+            "month_num": 12,
+            "label": "Дек 26",
+            "phase": "curation",
+            "n": 25,
+            "mean": 4.64,
+            "median": 4
           }
         ],
         "pairs": [
+          {
+            "month_num": 10,
+            "label": "Окт",
+            "year_pre": 2024,
+            "year_cur": 2025,
+            "partial": false,
+            "pre": {
+              "n": 55,
+              "mean": 12.09,
+              "median": 8
+            },
+            "cur": {
+              "n": 60,
+              "mean": 9.53,
+              "median": 6.5
+            },
+            "ratio": 0.79,
+            "delta_pct": -21.2
+          },
+          {
+            "month_num": 11,
+            "label": "Ноя",
+            "year_pre": 2024,
+            "year_cur": 2025,
+            "partial": false,
+            "pre": {
+              "n": 74,
+              "mean": 12.5,
+              "median": 10.0
+            },
+            "cur": {
+              "n": 51,
+              "mean": 14.59,
+              "median": 14
+            },
+            "ratio": 1.17,
+            "delta_pct": 16.7
+          },
+          {
+            "month_num": 12,
+            "label": "Дек",
+            "year_pre": 2024,
+            "year_cur": 2025,
+            "partial": false,
+            "pre": {
+              "n": 76,
+              "mean": 11.2,
+              "median": 7.0
+            },
+            "cur": {
+              "n": 47,
+              "mean": 18.19,
+              "median": 15
+            },
+            "ratio": 1.62,
+            "delta_pct": 62.4
+          },
+          {
+            "month_num": 1,
+            "label": "Янв",
+            "year_pre": 2025,
+            "year_cur": 2026,
+            "partial": false,
+            "pre": {
+              "n": 53,
+              "mean": 15.53,
+              "median": 10
+            },
+            "cur": {
+              "n": 30,
+              "mean": 18.4,
+              "median": 14.0
+            },
+            "ratio": 1.18,
+            "delta_pct": 18.5
+          },
           {
             "month_num": 2,
             "label": "Фев",
@@ -1289,17 +2388,17 @@
             "year_cur": 2026,
             "partial": false,
             "pre": {
-              "n": 54,
-              "mean": 8.69,
+              "n": 60,
+              "mean": 8.77,
               "median": 7.0
             },
             "cur": {
               "n": 33,
-              "mean": 14.91,
+              "mean": 15.12,
               "median": 12
             },
             "ratio": 1.72,
-            "delta_pct": 71.6
+            "delta_pct": 72.4
           },
           {
             "month_num": 3,
@@ -1314,11 +2413,11 @@
             },
             "cur": {
               "n": 39,
-              "mean": 9.56,
+              "mean": 9.67,
               "median": 9
             },
-            "ratio": 0.57,
-            "delta_pct": -43.1
+            "ratio": 0.58,
+            "delta_pct": -42.5
           },
           {
             "month_num": 4,
@@ -1328,16 +2427,16 @@
             "partial": false,
             "pre": {
               "n": 79,
-              "mean": 19.77,
+              "mean": 19.86,
               "median": 12
             },
             "cur": {
               "n": 51,
-              "mean": 13.49,
-              "median": 12
+              "mean": 13.73,
+              "median": 13
             },
-            "ratio": 0.68,
-            "delta_pct": -31.8
+            "ratio": 0.69,
+            "delta_pct": -30.9
           },
           {
             "month_num": 5,
@@ -1351,34 +2450,167 @@
               "median": 10.0
             },
             "cur": {
-              "n": 22,
-              "mean": 13.86,
-              "median": 9.5
+              "n": 31,
+              "mean": 14.13,
+              "median": 9
             },
-            "ratio": 0.91,
-            "delta_pct": -8.5
+            "ratio": 0.93,
+            "delta_pct": -6.7
+          },
+          {
+            "month_num": 6,
+            "label": "Июн",
+            "year_pre": 2025,
+            "year_cur": 2026,
+            "partial": false,
+            "pre": {
+              "n": 56,
+              "mean": 25.73,
+              "median": 17.0
+            },
+            "cur": {
+              "n": 69,
+              "mean": 14.94,
+              "median": 10
+            },
+            "ratio": 0.58,
+            "delta_pct": -41.9
+          },
+          {
+            "month_num": 7,
+            "label": "Июл",
+            "year_pre": 2025,
+            "year_cur": 2026,
+            "partial": false,
+            "pre": {
+              "n": 21,
+              "mean": 17.76,
+              "median": 7
+            },
+            "cur": {
+              "n": 18,
+              "mean": 7.06,
+              "median": 5.0
+            },
+            "ratio": 0.4,
+            "delta_pct": -60.2
+          },
+          {
+            "month_num": 8,
+            "label": "Авг",
+            "year_pre": 2025,
+            "year_cur": 2026,
+            "partial": false,
+            "pre": {
+              "n": 56,
+              "mean": 11.34,
+              "median": 8.5
+            },
+            "cur": {
+              "n": 27,
+              "mean": 5.67,
+              "median": 3
+            },
+            "ratio": 0.5,
+            "delta_pct": -50.0
+          },
+          {
+            "month_num": 9,
+            "label": "Сен",
+            "year_pre": 2025,
+            "year_cur": 2026,
+            "partial": false,
+            "pre": {
+              "n": 74,
+              "mean": 11.07,
+              "median": 9.0
+            },
+            "cur": {
+              "n": 41,
+              "mean": 7.66,
+              "median": 6
+            },
+            "ratio": 0.69,
+            "delta_pct": -30.8
+          },
+          {
+            "month_num": 10,
+            "label": "Окт",
+            "year_pre": 2025,
+            "year_cur": 2026,
+            "partial": false,
+            "pre": {
+              "n": 60,
+              "mean": 9.53,
+              "median": 6.5
+            },
+            "cur": {
+              "n": 37,
+              "mean": 5.22,
+              "median": 5
+            },
+            "ratio": 0.55,
+            "delta_pct": -45.2
+          },
+          {
+            "month_num": 11,
+            "label": "Ноя",
+            "year_pre": 2025,
+            "year_cur": 2026,
+            "partial": false,
+            "pre": {
+              "n": 51,
+              "mean": 14.59,
+              "median": 14
+            },
+            "cur": {
+              "n": 45,
+              "mean": 6.27,
+              "median": 5
+            },
+            "ratio": 0.43,
+            "delta_pct": -57.0
+          },
+          {
+            "month_num": 12,
+            "label": "Дек",
+            "year_pre": 2025,
+            "year_cur": 2026,
+            "partial": true,
+            "pre": {
+              "n": 21,
+              "mean": 21.1,
+              "median": 19
+            },
+            "cur": {
+              "n": 25,
+              "mean": 4.64,
+              "median": 4
+            },
+            "ratio": 0.22,
+            "delta_pct": -78.0
           }
         ],
-        "mean_ratio": 0.97,
-        "median_ratio": 1.17,
-        "pre_n": 302,
-        "cur_n": 145
+        "mean_ratio": 0.8,
+        "median_ratio": 0.94,
+        "pre_n": 905,
+        "cur_n": 604
       }
     },
     "headline": {
-      "months_matched": 4,
-      "ratio_tg": 1.24,
-      "ratio_vk": 0.97,
-      "clean_lift_pct": 27.8,
-      "median_ratio_tg": 1.1,
-      "median_ratio_vk": 1.17,
-      "clean_lift_pct_median": -6.0
+      "months_matched": 15,
+      "ratio_tg": 1.05,
+      "ratio_vk": 0.8,
+      "clean_lift_pct": 31.2,
+      "median_ratio_tg": 1.05,
+      "median_ratio_vk": 0.94,
+      "clean_lift_pct_median": 11.7
     }
   },
   "overall": {
-    "mean_err": 11.98,
-    "median_err": 8.83,
-    "mean_views": 1389.09,
-    "mean_forwards": 17.08
+    "mean_err": 10.18,
+    "median_err": 7.41,
+    "mean_views": 1226.29,
+    "mean_forwards": 13.02
   }
 }
