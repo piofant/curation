@@ -441,3 +441,23 @@
 .hint-list strong,
 .insight-list strong { color: #1a1a1a; font-weight: 600; }
 .insight-list small { color: #555; font-family: ui-monospace, monospace; font-size: 11px; }
+
+/* Три группы: курация / без источника / VK */
+.yoy-headline.yoy-headline-3 { grid-template-columns: repeat(3, 1fr); }
+.yoy-h-cell-cur  { border-left: 3px solid #6b4ea3; }
+.yoy-h-cell-none { border-left: 3px solid #e0a030; }
+.yoy-tl-none .yoy-tl-bar.cur .yoy-tl-fill { background: #e0a030; }
+.yoy-tl-none .yoy-tl-bar.pre .yoy-tl-fill { background: #f0d6a8; }
+.yoy-pair .yoy-bar.cur.none { background: #e0a030; }
+.yoy-tl-bar.weak .yoy-tl-fill { opacity: 0.45; }
+.sm-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 10px; }
+.sm-grid .yoy-pair .yoy-bar { width: 32px; }
+/* 23 месяца не влезают в телефон — прокрутка внутри графика, а не всей страницы */
+.yoy-tl-scroll { overflow-x: auto; overflow-y: visible; padding-top: 22px; margin-top: -22px; }
+@media (max-width: 768px) {
+  .yoy-headline.yoy-headline-3 { grid-template-columns: 1fr; }
+  .yoy-tl-scroll .yoy-tl-bars { min-width: calc(var(--yoy-cols) * 26px); }
+}
+
+/* карточка в сетке не должна раздвигаться по ширине содержимого */
+.dashboard > .card { min-width: 0; }

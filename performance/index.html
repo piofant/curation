@@ -25,44 +25,61 @@
 
 <main class="dashboard">
 
-    <section class="card yoy-card">
-    <h2>Год к году по ERR — чистый эффект курации</h2>
+  <section class="card yoy-card">
+    <h2>Тот же месяц: курация против остальных постов</h2>
     <details class="collapsible">
-      <summary>Методика: TG-серия (treatment) vs VK-серия (natural control)</summary>
+      <summary>Методика: сравнение внутри месяца</summary>
       <ul class="hint-list">
-        <li><strong>TG-источники (treatment).</strong> Система курирует автоматически с 12 фев 2026; до этого отбирались вручную из тех же каналов.</li>
-        <li><strong>VK-репосты (natural control).</strong> Публикуются вручную и в 2025, и в 2026; курация их не касается.</li>
-        <li><strong>Зачем VK как контроль.</strong> Та же аудитория, тот же канал, те же месяцы — VK-репосты подвергались тем же макрофакторам (ЕГЭ-сезон, рост аудитории, замедление TG в РФ), но без курации.</li>
-        <li><strong>Что считаем.</strong> Разница YoY-роста между TG-серией и VK-серией = чистый эффект самой курации, отделённый от общего тренда канала.</li>
+        <li><strong>Курация.</strong> Посты, взятые системой из Telegram-каналов-источников (с 12 фев 2026).</li>
+        <li><strong>Остальные.</strong> Посты того же месяца без распознанного источника и репосты из ВКонтакте.</li>
+        <li><strong>Что считаем.</strong> Медиану ERR — пересылок на 1000 просмотров — для каждой группы в каждом месяце и их отношение. Медиана не даёт одному виральному посту перекосить месяц.</li>
       </ul>
     </details>
-    <div id="yoy-headline" class="yoy-headline"></div>
-    <div id="chart-yoy-timeline" class="yoy-timeline-split"></div>
-    <h3 class="yoy-sub">YoY по парам месяцев — TG (курация) vs VK (контроль)</h3>
-    <div id="chart-yoy-pairs" class="yoy-pairs-split"></div>
+    <div id="same-month-headline" class="yoy-headline"></div>
+    <div id="chart-same-month"></div>
     <details class="collapsible insight-collapse">
-      <summary>Развёрнутая интерпретация и медианная проверка</summary>
-      <p class="insight" id="insight-yoy">…</p>
+      <summary>Интерпретация и ограничения</summary>
+      <div class="insight" id="insight-same-month">…</div>
     </details>
   </section>
 
   <section class="card yoy-card">
-    <h2>Год к году по пересылкам (forwards) — виральность не упала</h2>
+    <h2>Год к году по ERR — общий тренд канала</h2>
     <details class="collapsible">
-      <summary>Методика: проверка claim «пересылки стабильны»</summary>
+      <summary>Методика: три группы постов</summary>
+      <ul class="hint-list">
+        <li><strong>Курация (TG-источник).</strong> Система курирует автоматически с 12 фев 2026. В 2025 году таких постов почти не было, поэтому база для «года к году» у курации отсутствует.</li>
+        <li><strong>Без источника.</strong> Посты, у которых источник не распознан. Раньше они ошибочно попадали в серию курации.</li>
+        <li><strong>VK-репосты.</strong> Публикуются вручную и в 2025, и в 2026; курация их не касается.</li>
+        <li><strong>Что считаем.</strong> Тот же месяц 2026 против того же месяца 2025, по группам. Пары, где в группе меньше 10 постов, не учитываются.</li>
+      </ul>
+    </details>
+    <div id="yoy-headline" class="yoy-headline"></div>
+    <div id="chart-yoy-timeline" class="yoy-timeline-split"></div>
+    <h3 class="yoy-sub">Год к году по парам месяцев</h3>
+    <div id="chart-yoy-pairs" class="yoy-pairs-split"></div>
+    <details class="collapsible insight-collapse">
+      <summary>Интерпретация</summary>
+      <div class="insight" id="insight-yoy">…</div>
+    </details>
+  </section>
+
+  <section class="card yoy-card">
+    <h2>Год к году по пересылкам на пост</h2>
+    <details class="collapsible">
+      <summary>Методика</summary>
       <ul class="hint-list">
         <li><strong>Метрика.</strong> Среднее число пересылок (forwards) на пост — индикатор виральности.</li>
-        <li><strong>Дизайн.</strong> Тот же natural-control: TG-источники (treatment) vs VK-репосты (control).</li>
-        <li><strong>Что проверяем.</strong> Claim ВКР «рост ERR не за счёт потери виральности» — здесь подтверждается эмпирически.</li>
+        <li><strong>Группы.</strong> Те же три: курация, без источника, VK-репосты.</li>
       </ul>
     </details>
     <div id="yoy-fwd-headline" class="yoy-headline"></div>
     <div id="chart-yoy-fwd-timeline" class="yoy-timeline-split"></div>
-    <h3 class="yoy-sub">YoY пересылок по парам месяцев — TG (курация) vs VK (контроль)</h3>
+    <h3 class="yoy-sub">Пересылки год к году по парам месяцев</h3>
     <div id="chart-yoy-fwd-pairs" class="yoy-pairs-split"></div>
     <details class="collapsible insight-collapse">
-      <summary>Развёрнутая интерпретация и медианная проверка</summary>
-      <p class="insight" id="insight-yoy-fwd">…</p>
+      <summary>Интерпретация</summary>
+      <div class="insight" id="insight-yoy-fwd">…</div>
     </details>
   </section>
 
@@ -88,8 +105,8 @@
   </section>
 
   <section class="card half">
-    <h2>Платформа канала-источника</h2>
-    <p class="hint">Сравнение Telegram-курации и репостов из ВКонтакте; соответствует результатам Главы 3 ВКР.</p>
+    <h2>Тип поста</h2>
+    <p class="hint">Средний ERR с 12 фев 2026: курация из Telegram-источников, посты без распознанного источника и репосты из ВКонтакте.</p>
     <div id="chart-platform"></div>
     <p class="insight" id="insight-platform">…</p>
   </section>

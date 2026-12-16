@@ -16,7 +16,7 @@ function renderStats(d) {
   const dt = new Date(d.generated_at);
   const when = dt.toLocaleString('ru-RU', { dateStyle: 'short', timeStyle: 'short', timeZone: 'Europe/Moscow' });
   document.getElementById('stats-text').textContent =
-    `${d.total_posts} опубликованных постов · средний ERR ${d.overall.mean_err}% · медиана ${d.overall.median_err}% · обновлено ${when} МСК`;
+    `${d.total_posts} опубликованных постов · средний ERR ${d.overall.mean_err}‰ · медиана ${d.overall.median_err}‰ (пересылок на 1000 просмотров) · обновлено ${when} МСК`;
   document.getElementById('date-range').textContent = `${d.date_range.min} – ${d.date_range.max}`;
 }
 
@@ -28,7 +28,7 @@ function renderChannels(rows) {
     return `<div class="hbar-row">
       <div class="hbar-label">@${escapeHtml(r.channel)}</div>
       <div class="hbar-track"><div class="hbar-fill ${platCls}" style="width:${pct}%"></div></div>
-      <div class="hbar-value">${r.mean_err}%</div>
+      <div class="hbar-value">${r.mean_err}‰</div>
       <div class="hbar-meta">n=${r.posts}</div>
     </div>`;
   }).join('');
@@ -63,7 +63,7 @@ function renderCompare(rows, mountId, opts) {
     return `<div class="compare-row">
       <div class="lbl">${escapeHtml(String(r[labelKey]))} <small style="color:#888">(n=${r.posts})</small></div>
       <div class="bar"><div style="width:${pct}%"></div></div>
-      <div class="val">${r.mean_err}%</div>
+      <div class="val">${r.mean_err}‰</div>
     </div>`;
   }).join('') + `</div>`;
   document.getElementById(mountId).innerHTML = html;
@@ -75,7 +75,7 @@ function renderTopForwarded(rows) {
       <div class="tf-date">${escapeHtml(r.date)}</div>
       <div class="tf-source">@${escapeHtml(r.source)}</div>
       <div class="tf-num">${r.forwards}↗</div>
-      <div class="tf-num">${r.err}%</div>
+      <div class="tf-num">${r.err}‰</div>
       <div class="tf-text">${escapeHtml(r.text)}…</div>
       <a href="${escapeHtml(r.link)}" target="_blank" rel="noopener" aria-label="Открыть пост">↗</a>
     </div>`).join('');
@@ -85,16 +85,14 @@ function renderTopForwarded(rows) {
 function renderInsights(d) {
   // Channels insight
   const tc = d.top_channels;
-  if (tc && tc.length >= 3) {
-    const tgChannels = tc.filter(c => c.platform === 'telegram').slice(0, 3);
-    const top3names = tgChannels.length >= 3
-      ? tgChannels.map(c => '@' + c.channel).join(', ')
-      : tc.slice(0, 3).map(c => '@' + c.channel).join(', ');
-    const top3err = tc.slice(0, 3).reduce((s, c) => s + c.mean_err, 0) / 3;
+  const tgTop = (tc || []).filter(c => c.platform === 'telegram').slice(0, 3);
+  if (tgTop.length >= 3) {
+    const names = tgTop.map(c => '@' + escapeHtml(c.channel)).join(', ');
+    const top3err = tgTop.reduce((s, c) => s + c.mean_err, 0) / tgTop.length;
     const avg = d.overall.mean_err;
     const ratio = (top3err / avg).toFixed(1);
     setInsight('insight-channels',
-      `Топ-3 источника (${top3names}) дают средний ERR <strong>${top3err.toFixed(1)}%</strong> — это в ${ratio} раза выше среднего по каналу (${avg}%). Курация концентрирует трафик на узком пуле каналов с высоким резонансом для аудитории.`);
+      `Три лучших Telegram-источника (${names}) дают средний ERR <strong>${top3err.toFixed(1)}‰</strong> — в ${ratio} раза выше среднего по каналу (${avg}‰).`);
   }
 
   // Day-of-week insight
@@ -104,7 +102,7 @@ function renderInsights(d) {
     const best = sorted[0], worst = sorted[6];
     const ratio = (best.mean_err / worst.mean_err).toFixed(1);
     setInsight('insight-dow',
-      `Самый эффективный день — <strong>${best.day} (${best.mean_err}%)</strong>, наименее эффективный — <strong>${worst.day} (${worst.mean_err}%)</strong>: разрыв в ${ratio} раза. Это указывает на сезонный паттерн внимания аудитории: рабочие дни школьника отличаются от выходных, и публикация в правильный день поднимает ERR без увеличения объёма контента.`);
+      `Самый эффективный день — <strong>${best.day} (${best.mean_err}‰)</strong>, наименее эффективный — <strong>${worst.day} (${worst.mean_err}‰)</strong>: разрыв в ${ratio} раза. Это указывает на сезонный паттерн внимания аудитории: рабочие дни школьника отличаются от выходных, и публикация в правильный день поднимает ERR без увеличения объёма контента.`);
   }
 
   // Hour insight
@@ -115,19 +113,20 @@ function renderInsights(d) {
     if (sorted.length >= 2) {
       const peak1 = sorted[0], peak2 = sorted[1];
       setInsight('insight-hour',
-        `Часы максимальной вовлечённости — <strong>${peak1.hour}:00 (${peak1.mean_err}%)</strong> и <strong>${peak2.hour}:00 (${peak2.mean_err}%)</strong>. Они задают окно публикации, в которое имеет смысл выпускать материалы с наибольшим резонансным потенциалом. На этих данных и построен временной слот публикаций 13:00–17:00 МСК в текущей конфигурации системы.`);
+        `Часы максимальной вовлечённости — <strong>${peak1.hour}:00 (${peak1.mean_err}‰)</strong> и <strong>${peak2.hour}:00 (${peak2.mean_err}‰)</strong>. Они задают окно публикации, в которое имеет смысл выпускать материалы с наибольшим резонансным потенциалом. На этих данных и построен временной слот публикаций 13:00–17:00 МСК в текущей конфигурации системы.`);
     }
   }
 
   // Platform insight
   const plat = d.by_platform;
   if (plat && plat.length >= 2) {
-    const tg = plat.find(p => p.platform === 'telegram');
-    const vk = plat.find(p => p.platform === 'vk');
-    if (tg && vk) {
-      const diff = ((tg.mean_err / vk.mean_err - 1) * 100).toFixed(0);
+    const cur = plat.find(p => p.group === 'cur');
+    const vk = plat.find(p => p.group === 'vk');
+    const none = plat.find(p => p.group === 'none');
+    if (cur && vk) {
+      const diff = ((cur.mean_err / vk.mean_err - 1) * 100).toFixed(0);
       setInsight('insight-platform',
-        `Курация постов из Telegram-источников даёт ERR на <strong>${diff}%</strong> выше, чем репост из ВКонтакте (${tg.mean_err}% против ${vk.mean_err}%). Это эмпирически подтверждает выбор приоритета Telegram-каналов в качестве источников — нативный контент платформы лучше отвечает ожиданиям аудитории.`);
+        `Посты курации из Telegram-источников дают средний ERR на <strong>${diff}%</strong> выше, чем репосты из ВКонтакте (${cur.mean_err}‰ против ${vk.mean_err}‰)${none ? `; посты без распознанного источника — ${none.mean_err}‰` : ''}.`);
     }
   }
 
@@ -137,7 +136,7 @@ function renderInsights(d) {
     const best = [...len].sort((a, b) => b.mean_err - a.mean_err)[0];
     const map = { short: 'короткий', medium: 'средний', long: 'длинный' };
     setInsight('insight-length',
-      `Наилучшие показатели у публикаций <strong>${map[best.length] || best.length}</strong> длины (${best.mean_err}%). Слишком короткие посты не дают подписчику повода реагировать, слишком длинные — превышают порог внимания. Эта закономерность учтена в промпте генерации AI-дайджестов.`);
+      `Наилучшие показатели у публикаций <strong>${map[best.length] || best.length}</strong> длины (${best.mean_err}‰). Слишком короткие посты не дают подписчику повода реагировать, слишком длинные — превышают порог внимания. Эта закономерность учтена в промпте генерации AI-дайджестов.`);
   }
 
   // Histogram insight
@@ -147,7 +146,7 @@ function renderInsights(d) {
     const tail = hist.slice(-3).reduce((s, h) => s + h.n, 0);
     const tailPct = (tail / total * 100).toFixed(0);
     setInsight('insight-histogram',
-      `Около <strong>${tailPct}%</strong> публикаций попадают в правый хвост распределения (ERR ≥ 18%) — это сравнительно небольшая, но непропорционально влиятельная группа постов, на которой держится бо́льшая часть охвата канала. Задача алгоритма скоринга — увеличить долю таких публикаций в потоке.`);
+      `Около <strong>${tailPct}%</strong> публикаций попадают в правый хвост распределения (ERR ≥ 18‰) — это сравнительно небольшая, но непропорционально влиятельная группа постов, на которой держится бо́льшая часть охвата канала. Задача алгоритма скоринга — увеличить долю таких публикаций в потоке.`);
   }
 
   // Top forwarded insight
@@ -156,7 +155,7 @@ function renderInsights(d) {
     const channels = [...new Set(fwd.map(f => f.source).filter(Boolean))];
     const fwdSum = fwd.reduce((s, f) => s + f.forwards, 0);
     setInsight('insight-forwarded',
-      `Наиболее виральные публикации сосредоточены в ${channels.length} источника${channels.length > 1 ? 'х' : ''} (${channels.slice(0, 3).map(c => '@' + c).join(', ')}). Восемь топ-постов суммарно дали <strong>${fwdSum}</strong> пересылок — это указывает на воспроизводимость виральности при правильно отобранном контенте, а не на случайные всплески.`);
+      `Наиболее виральные публикации сосредоточены в ${channels.length} источника${channels.length > 1 ? 'х' : ''} (${channels.slice(0, 3).map(c => '@' + escapeHtml(c)).join(', ')}). Восемь топ-постов суммарно дали <strong>${fwdSum}</strong> пересылок — это указывает на воспроизводимость виральности при правильно отобранном контенте, а не на случайные всплески.`);
   }
 }
 
@@ -166,44 +165,42 @@ function setInsight(id, html) {
 }
 
 function fmtMetric(v, unit) {
-  // ERR: percent-like (one decimal); forwards: integer-ish
-  if (unit === '%') return v.toFixed ? v.toFixed(1) : String(v);
+  if (v == null) return '—';
+  if (unit === '%' || unit === '‰') return v.toFixed ? v.toFixed(1) : String(v);
   if (unit === '/post') return Math.round(v * 10) / 10;
   return v;
 }
 
+const GROUP_ORDER = ['cur', 'none', 'vk'];
+const GROUP_ROLE = { cur: 'treatment', none: 'none', vk: 'control' };
+
 function renderYoY(yoy, mounts) {
-  if (!yoy || !yoy.series || !yoy.series.tg || !yoy.series.vk) {
+  if (!yoy || !yoy.series || !GROUP_ORDER.every(k => yoy.series[k])) {
     const tl = document.getElementById(mounts.timeline);
     if (tl) tl.textContent = 'нет данных';
     return;
   }
-  const h = yoy.headline;
   const unit = yoy.unit || '';
   const metricShort = yoy.metric_label_short || yoy.metric_label || 'метрика';
+  const S = yoy.series;
+  const by = yoy.baseline_year, cy = yoy.curation_year;
 
-  // Headline strip
-  document.getElementById(mounts.headline).innerHTML = `
-    <div class="yoy-h-cell yoy-h-cell-tg">
-      <div class="yoy-h-lbl">TG-курация · 2025→2026</div>
-      <div class="yoy-h-val">×${h.ratio_tg}</div>
-      <div class="yoy-h-sub">treatment, n=${yoy.series.tg.pre_n}→${yoy.series.tg.cur_n}</div>
-    </div>
-    <div class="yoy-h-arrow">−</div>
-    <div class="yoy-h-cell yoy-h-cell-vk">
-      <div class="yoy-h-lbl">VK-репосты · 2025→2026</div>
-      <div class="yoy-h-val">×${h.ratio_vk}</div>
-      <div class="yoy-h-sub">natural control, n=${yoy.series.vk.pre_n}→${yoy.series.vk.cur_n}</div>
-    </div>
-    <div class="yoy-h-arrow">=</div>
-    <div class="yoy-h-cell yoy-h-cell-clean">
-      <div class="yoy-h-lbl">чистый эффект курации</div>
-      <div class="yoy-h-val">+${h.clean_lift_pct}%</div>
-      <div class="yoy-h-sub">поверх общего тренда канала</div>
-    </div>
-  `;
+  // Headline: по ячейке на группу
+  document.getElementById(mounts.headline).classList.add('yoy-headline-3');
+  document.getElementById(mounts.headline).innerHTML = GROUP_ORDER.map(k => {
+    const s = S[k];
+    const val = s.mean_ratio != null ? `×${s.mean_ratio}` : 'нет базы';
+    const sub = s.mean_ratio != null
+      ? `${s.pairs.length} пар месяцев, n=${s.pre_n}→${s.cur_n}`
+      : `до 12 фев 2026 таких постов было ${s.baseline_n} — сравнивать не с чем`;
+    return `<div class="yoy-h-cell yoy-h-cell-${k}">
+      <div class="yoy-h-lbl">${escapeHtml(s.label)} · ${by}→${cy}</div>
+      <div class="yoy-h-val">${val}</div>
+      <div class="yoy-h-sub">${escapeHtml(sub)}</div>
+    </div>`;
+  }).join('');
 
-  // Stacked timelines (treatment first, then control)
+  // Timelines
   const tlMount = document.getElementById(mounts.timeline);
   function tlBlock(series, role) {
     const tl = series.timeline;
@@ -211,29 +208,30 @@ function renderYoY(yoy, mounts) {
     const maxV = Math.max(...tl.map(m => m.mean));
     const firstCurIdx = tl.findIndex(m => m.phase === 'curation');
     const cols = tl.length;
-    const markerLeftPct = firstCurIdx >= 0 ? (firstCurIdx / cols * 100) : -1;
+    const markerLeftPct = firstCurIdx > 0 ? (firstCurIdx / cols * 100) : -1;
     const markerHtml = markerLeftPct >= 0
       ? `<div class="yoy-tl-marker" style="left:${markerLeftPct}%;"><div class="yoy-tl-marker-line"></div><div class="yoy-tl-marker-label">старт курации<br><small>12 фев 2026</small></div></div>`
       : '';
     const bars = tl.map(m => {
       const hpct = maxV > 0 ? Math.max((m.mean / maxV * 100), 2) : 2;
       const cls = m.phase === 'curation' ? 'cur' : 'pre';
-      return `<div class="yoy-tl-bar ${cls}" title="${escapeHtml(m.label)}: ${m.mean}${unit==='%'?'%':''} (n=${m.n})">
+      return `<div class="yoy-tl-bar ${cls}${m.n < 5 ? ' weak' : ''}" title="${escapeHtml(m.label)}: ${m.mean}${unit === '/post' ? '' : unit} (n=${m.n})">
         <div class="yoy-tl-val">${fmtMetric(m.mean, unit)}</div>
         <div class="yoy-tl-fill" style="height:${hpct}%"></div>
         <div class="yoy-tl-lbl">${escapeHtml(m.label)}</div>
       </div>`;
     }).join('');
+    const tail = series.mean_ratio != null ? ` — год к году ×${series.mean_ratio}` : ' — с февраля 2026, базы за прошлый год нет';
     return `<div class="yoy-tl-block yoy-tl-${role}">
-      <div class="yoy-tl-title">${escapeHtml(series.label)} — YoY ×${series.mean_ratio}</div>
-      <div class="yoy-tl-bars" style="--yoy-cols:${cols};">${bars}${markerHtml}</div>
+      <div class="yoy-tl-title">${escapeHtml(series.label)}${tail}</div>
+      <div class="yoy-tl-scroll"><div class="yoy-tl-bars" style="--yoy-cols:${cols};">${bars}${markerHtml}</div></div>
     </div>`;
   }
-  const yLabel = unit === '%' ? `среднемесячный ${metricShort}, %` : `${metricShort} на пост`;
-  tlMount.innerHTML = tlBlock(yoy.series.tg, 'treatment') + tlBlock(yoy.series.vk, 'control')
-    + `<div class="yoy-tl-axis"><span class="yoy-legend"><span class="sw pre"></span>до 12 фев 2026 (ручная курация)</span><span class="yoy-legend"><span class="sw cur"></span>после 12 фев 2026 (автоматизированная)</span><span class="yoy-axis-y">ось Y — ${yLabel}</span></div>`;
+  const yLabel = unit === '/post' ? `${metricShort} на пост, среднее` : `${metricShort}, среднее за месяц`;
+  tlMount.innerHTML = GROUP_ORDER.map(k => tlBlock(S[k], GROUP_ROLE[k])).join('')
+    + `<div class="yoy-tl-axis"><span class="yoy-legend"><span class="sw pre"></span>до 12 фев 2026</span><span class="yoy-legend"><span class="sw cur"></span>после 12 фев 2026</span><span class="yoy-axis-y">ось Y — ${yLabel}</span></div>`;
 
-  // Pair rows
+  // Pairs
   function pairsBlock(series, role) {
     const pr = series.pairs;
     if (!pr.length) return '';
@@ -260,48 +258,80 @@ function renderYoY(yoy, mounts) {
         </div>
       </div>`;
     }).join('');
-    const footnote = pr.some(p => p.partial) ? '<div class="yoy-pair-footnote">* неполный месяц — 2025-й обрезан до того же числа</div>' : '';
+    const footnote = pr.some(p => p.partial) ? `<div class="yoy-pair-footnote">* неполный месяц — ${by}-й обрезан до того же числа</div>` : '';
     return `<div class="yoy-pairs-row yoy-pairs-${role}">
       <div class="yoy-pairs-row-title">${escapeHtml(series.label)} — средний ×${series.mean_ratio}</div>
       <div class="yoy-pairs-grid">${rows}</div>
       ${footnote}
     </div>`;
   }
-  document.getElementById(mounts.pairs).innerHTML =
-    pairsBlock(yoy.series.tg, 'treatment') + pairsBlock(yoy.series.vk, 'control');
+  document.getElementById(mounts.pairs).innerHTML = GROUP_ORDER.map(k => pairsBlock(S[k], GROUP_ROLE[k])).join('');
 
-  // Insight — structured bullet list, metric-aware
-  const tgRatios = yoy.series.tg.pairs.map(p => `${p.label} ×${p.ratio}`).join(' · ');
-  const vkRatios = yoy.series.vk.pairs.map(p => `${p.label} ×${p.ratio}`).join(' · ');
-  let bullets;
-  if (yoy.metric_key === 'engagement_rate') {
-    bullets = [
-      `<li><strong>TG-курация (treatment): ×${h.ratio_tg}</strong><br><small>${tgRatios}</small></li>`,
-      `<li><strong>VK-репосты (control): ×${h.ratio_vk}</strong><br><small>${vkRatios}</small></li>`,
-      `<li><strong>Чистый эффект курации: +${h.clean_lift_pct}%</strong> поверх общего тренда канала.</li>`,
-      `<li><strong>Почему контроль работает.</strong> TG и VK публикуются в один канал, на одну аудиторию, в одни и те же месяцы — курация меняла процесс только для TG-источников.</li>`,
-      `<li><strong>Медианная проверка.</strong> TG ×${h.median_ratio_tg}, VK ×${h.median_ratio_vk} → +${h.clean_lift_pct_median}% чистого. Селекционная курация работает на правом хвосте распределения (виральные хиты); медианный пост сдвигается слабо. Для контентного канала важнее mean — виральные хиты дают непропорциональный охват.</li>`,
-    ];
-  } else {
-    bullets = [
-      `<li><strong>TG-курация: ×${h.ratio_tg}</strong><br><small>${tgRatios}</small></li>`,
-      `<li><strong>VK-репосты (control): ×${h.ratio_vk}</strong><br><small>${vkRatios}</small> — даже просели в среднем.</li>`,
-      `<li><strong>Чистый эффект курации на виральности: +${h.clean_lift_pct}%</strong> поверх общего тренда.</li>`,
-      `<li><strong>Подтверждение claim ВКР.</strong> «Рост ERR не за счёт потери виральности» — пересылки TG-серии стабильны или растут, тогда как VK-серия (без курации) просела. Природный тренд канала на виральность отрицательный, курация его перебивает.</li>`,
-      `<li><strong>Медианная проверка.</strong> TG ×${h.median_ratio_tg}, VK ×${h.median_ratio_vk} — обе серии прирастают одинаково. Эффект курации виден по mean: система селектирует кандидатов с высоким score, увеличивая частоту попадания в виральный хвост распределения.</li>`,
-    ];
-  }
+  // Insight
+  const ratios = k => S[k].pairs.map(p => `${p.label} ×${p.ratio}`).join(' · ');
+  const bullets = [
+    `<li><strong>Курация: базы за ${by} нет.</strong> До 12 фев 2026 постов с распознанным TG-источником было ${S.cur.baseline_n}, поэтому «год к году» для курации не считается. Её эффект — в карточке «Тот же месяц» выше.</li>`,
+    S.none.mean_ratio != null ? `<li><strong>Без источника: ×${S.none.mean_ratio}</strong> (по медианам ×${S.none.median_ratio})<br><small>${ratios('none')}</small></li>` : '',
+    S.vk.mean_ratio != null ? `<li><strong>VK-репосты: ×${S.vk.mean_ratio}</strong> (по медианам ×${S.vk.median_ratio})<br><small>${ratios('vk')}</small></li>` : '',
+    `<li><strong>Что это значит.</strong> Две группы без курации показывают общий тренд канала год к году. Пары месяцев, где в одной из групп меньше ${yoy.min_pair_n} постов, не учитываются.</li>`,
+  ];
   setInsight(mounts.insight, `<ul class="insight-list">${bullets.join('')}</ul>`);
+}
+
+function renderSameMonth(sm) {
+  const mount = document.getElementById('chart-same-month');
+  if (!sm || !sm.err || !sm.err.months.length) { if (mount) mount.textContent = 'нет данных'; return; }
+  const e = sm.err, f = sm.forwards || { median_ratio: null, months_cur_better: 0, months_matched: 0 };
+  const x = v => v == null ? '—' : `×${v}`;
+  document.getElementById('same-month-headline').classList.add('yoy-headline-3');
+  document.getElementById('same-month-headline').innerHTML = `
+    <div class="yoy-h-cell yoy-h-cell-cur">
+      <div class="yoy-h-lbl">ERR: курация лучше остальных</div>
+      <div class="yoy-h-val">${e.months_cur_better} из ${e.months_matched}</div>
+      <div class="yoy-h-sub">месяцев с февраля 2026</div>
+    </div>
+    <div class="yoy-h-cell yoy-h-cell-cur">
+      <div class="yoy-h-lbl">ERR, медиана по месяцам</div>
+      <div class="yoy-h-val">${x(e.median_ratio)}</div>
+      <div class="yoy-h-sub">курация к остальным постам</div>
+    </div>
+    <div class="yoy-h-cell yoy-h-cell-cur">
+      <div class="yoy-h-lbl">Пересылки на пост</div>
+      <div class="yoy-h-val">${x(f.median_ratio)}</div>
+      <div class="yoy-h-sub">лучше в ${f.months_cur_better} из ${f.months_matched} месяцев</div>
+    </div>`;
+  const maxV = Math.max(...e.months.flatMap(m => [m.cur.median, m.rest.median])) || 1;
+  mount.innerHTML = `<div class="sm-grid">` + e.months.map(m => {
+    const hc = (m.cur.median / maxV * 100).toFixed(1), hr = (m.rest.median / maxV * 100).toFixed(1);
+    const up = m.ratio == null || m.ratio >= 1;
+    return `<div class="yoy-pair">
+      <div class="yoy-pair-bars">
+        <div class="yoy-bar cur treatment" style="height:${hc}%" title="Курация: медиана ${m.cur.median} (n=${m.cur.n})"><div class="yoy-bar-val">${fmtMetric(m.cur.median, '‰')}</div></div>
+        <div class="yoy-bar pre" style="height:${hr}%" title="Остальные: медиана ${m.rest.median} (n=${m.rest.n})"><div class="yoy-bar-val">${fmtMetric(m.rest.median, '‰')}</div></div>
+      </div>
+      <div class="yoy-pair-label">${escapeHtml(m.label)}${m.partial ? '*' : ''}</div>
+      <div class="yoy-pair-delta ${up ? 'up' : 'down'}"><span class="ratio">${x(m.ratio)}</span><span class="pct">n ${m.cur.n} / ${m.rest.n}</span></div>
+    </div>`;
+  }).join('') + `</div>
+  <div class="yoy-tl-axis"><span class="yoy-legend"><span class="sw cur"></span>курация (TG-источник)</span><span class="yoy-legend"><span class="sw pre"></span>остальные посты: без источника и VK</span><span class="yoy-axis-y">медиана ERR за месяц, пересылок на 1000 просмотров</span></div>
+  ${e.months.some(m => m.partial) ? '<div class="yoy-pair-footnote">* месяц ещё идёт</div>' : ''}`;
+  const worse = e.months.filter(m => m.ratio != null && m.ratio < 1).map(m => m.label).join(', ');
+  setInsight('insight-same-month', `<ul class="insight-list">
+    <li><strong>Почему это сравнение честнее «года к году».</strong> Внутри одного месяца у постов одна аудитория, одно число подписчиков и один сезон ЕГЭ — разница между группами не объясняется общим трендом канала.</li>
+    <li><strong>Итог.</strong> Посты курации пересылают в ${e.median_ratio ?? '—'} раза чаще на 1000 просмотров, чем остальные посты того же месяца (медиана по ${e.months_matched} месяцам)${worse ? `; исключение — ${worse}` : ''}.</li>
+    <li><strong>Ограничение.</strong> Курация берёт посты, которые уже хорошо зашли в канале-источнике. Карточка показывает, что отбор работает, но не доказывает, что курация растит сам канал. Месяцы, где в группе меньше ${e.min_n} постов, не показаны.</li>
+  </ul>`);
 }
 
 async function init() {
   const d = await load();
   renderStats(d);
+  renderSameMonth(d.same_month);
   renderYoY(d.by_month_yoy, { headline:'yoy-headline', timeline:'chart-yoy-timeline', pairs:'chart-yoy-pairs', insight:'insight-yoy' });
   if (d.by_month_yoy_forwards) renderYoY(d.by_month_yoy_forwards, { headline:'yoy-fwd-headline', timeline:'chart-yoy-fwd-timeline', pairs:'chart-yoy-fwd-pairs', insight:'insight-yoy-fwd' });
   renderChannels(d.top_channels);
-  renderVerticalBars(d.by_day_of_week, 'chart-dow', { labelKey: 'day', shortSuffix: '%' });
-  renderVerticalBars(d.by_hour, 'chart-hour', { labelKey: 'hour', shortSuffix: '%', weakThreshold: 3 });
+  renderVerticalBars(d.by_day_of_week, 'chart-dow', { labelKey: 'day', shortSuffix: '‰' });
+  renderVerticalBars(d.by_hour, 'chart-hour', { labelKey: 'hour', shortSuffix: '‰', weakThreshold: 3 });
   renderCompare(d.by_platform, 'chart-platform', { labelKey: 'platform' });
   renderCompare(d.by_text_length, 'chart-length', { labelKey: 'length' });
   renderVerticalBars(d.err_histogram, 'chart-histogram', { labelKey: 'bin', valueKey: 'n', hideValue: false, shortSuffix: '' });
