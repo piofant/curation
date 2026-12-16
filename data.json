@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-16T06:24:15.445066+00:00",
+  "generated_at": "2026-12-16T10:05:01.562190+00:00",
   "stats": {
-    "total_items": 153,
+    "total_items": 157,
     "channels_count": 19,
-    "avg_score": 0.7859,
-    "max_score": 2.6817,
+    "avg_score": 0.8023,
+    "max_score": 2.6866,
     "min_score": 0.0941
   },
   "thresholds": {
-    "tertile_top_min": 0.4578,
+    "tertile_top_min": 0.4615,
     "tertile_mid_min": 0.2959
   },
   "weights": {
@@ -19,6 +19,40 @@
   },
   "items": [
     {
+      "id": "profimatika_Inf_6097",
+      "channel": "profimatika_Inf",
+      "post_id": 6097,
+      "score": 2.6866,
+      "tertile": "top",
+      "components": {
+        "Q": {
+          "raw": 0.81,
+          "norm": 1.0,
+          "weighted": 0.4
+        },
+        "F": {
+          "raw": 42,
+          "norm": 0.4118,
+          "weighted": 0.1235
+        },
+        "R": {
+          "raw_days_ago": 0,
+          "norm": 1.0,
+          "weighted": 0.2
+        },
+        "V": {
+          "raw": 411,
+          "norm": 0.0687,
+          "weighted": 0.0069
+        }
+      },
+      "text": "❤️** ШПАРГАЛКА, КОТОРУЮ Я РАЗРЕШАЮ ОТКРЫТЬ ПРЯМО СЕЙЧАС!**\n\nЗнаю, что многие из вас еще не спят и повторяют материал перед завтрашней Всероссийской апробацией по информатике.\n\n__♥️____ __ __Поэтому достаю из запасов нашу большую шпору, которую мы готовили к ЕГЭ-2026 __\n\nЯ не сторонник шпаргалок на экзамене, но использовать их для повторения — совсем другое дело.\n\n__Освежите в памяти основные алгоритмы, пробегитесь глазами по коду и вспомните знакомые конструкции.__\n\nИ на сегодня хватит ботать, п",
+      "link": "https://t.me/profimatika_Inf/6097",
+      "date": "2026-12-15T21:05:18+00:00",
+      "reason": "Очень свежий пост (сегодня/вчера) | Высокая вовлечённость (много репостов) | Много просмотров | Активно репостят",
+      "keyword": "ЕГЭ"
+    },
+    {
       "id": "flash_ege_16213",
       "channel": "flash_ege",
       "post_id": 16213,
@@ -27,8 +61,8 @@
       "components": {
         "Q": {
           "raw": 0.45,
-          "norm": 0.6618,
-          "weighted": 0.2647
+          "norm": 0.5556,
+          "weighted": 0.2222
         },
         "F": {
           "raw": 42,
@@ -61,8 +95,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2469,
+          "weighted": 0.0988
         },
         "F": {
           "raw": 7,
@@ -95,8 +129,8 @@
       "components": {
         "Q": {
           "raw": 0.48,
-          "norm": 0.7059,
-          "weighted": 0.2824
+          "norm": 0.5926,
+          "weighted": 0.237
         },
         "F": {
           "raw": 67,
@@ -129,8 +163,8 @@
       "components": {
         "Q": {
           "raw": 0.45,
-          "norm": 0.6618,
-          "weighted": 0.2647
+          "norm": 0.5556,
+          "weighted": 0.2222
         },
         "F": {
           "raw": 16,
@@ -163,8 +197,8 @@
       "components": {
         "Q": {
           "raw": 0.25,
-          "norm": 0.3676,
-          "weighted": 0.1471
+          "norm": 0.3086,
+          "weighted": 0.1235
         },
         "F": {
           "raw": 7,
@@ -197,8 +231,8 @@
       "components": {
         "Q": {
           "raw": 0.31,
-          "norm": 0.4559,
-          "weighted": 0.1824
+          "norm": 0.3827,
+          "weighted": 0.1531
         },
         "F": {
           "raw": 7,
@@ -231,8 +265,8 @@
       "components": {
         "Q": {
           "raw": 0.35,
-          "norm": 0.5147,
-          "weighted": 0.2059
+          "norm": 0.4321,
+          "weighted": 0.1728
         },
         "F": {
           "raw": 6,
@@ -265,8 +299,8 @@
       "components": {
         "Q": {
           "raw": 0.25,
-          "norm": 0.3676,
-          "weighted": 0.1471
+          "norm": 0.3086,
+          "weighted": 0.1235
         },
         "F": {
           "raw": 8,
@@ -299,8 +333,8 @@
       "components": {
         "Q": {
           "raw": 0.51,
-          "norm": 0.75,
-          "weighted": 0.3
+          "norm": 0.6296,
+          "weighted": 0.2519
         },
         "F": {
           "raw": 23,
@@ -333,8 +367,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2469,
+          "weighted": 0.0988
         },
         "F": {
           "raw": 7,
@@ -359,6 +393,40 @@
       "keyword": "ЕГЭ"
     },
     {
+      "id": "infa_vikusya_10623",
+      "channel": "infa_vikusya",
+      "post_id": 10623,
+      "score": 2.5478,
+      "tertile": "top",
+      "components": {
+        "Q": {
+          "raw": 0.25,
+          "norm": 0.3086,
+          "weighted": 0.1235
+        },
+        "F": {
+          "raw": 19,
+          "norm": 0.1863,
+          "weighted": 0.0559
+        },
+        "R": {
+          "raw_days_ago": 0,
+          "norm": 1.0,
+          "weighted": 0.2
+        },
+        "V": {
+          "raw": 2659,
+          "norm": 0.4442,
+          "weighted": 0.0444
+        }
+      },
+      "text": "**АПРОБАЦИЯ 16.12.2026 **\n\n№12 - двоичная, без троичной как в ЕГКР\n№16 - обычный факториал\n№23 - поменяй местами вместо изменения цифры\n№26 - тип на серверы\n№27 - звезды, карлики, старый тип но с 1 файлом\n\nбыстрый разбор делаем??\n\n💬 [Виктория Ланская](https://t.me/infa_vikusya)",
+      "link": "https://t.me/infa_vikusya/10623",
+      "date": "2026-12-16T05:21:06+00:00",
+      "reason": "Очень свежий пост (сегодня/вчера) | Высокая вовлечённость (много репостов) | Много просмотров | Активно репостят",
+      "keyword": "разбор"
+    },
+    {
       "id": "senya_infa_4488",
       "channel": "senya_infa",
       "post_id": 4488,
@@ -367,8 +435,8 @@
       "components": {
         "Q": {
           "raw": 0.41,
-          "norm": 0.6029,
-          "weighted": 0.2412
+          "norm": 0.5062,
+          "weighted": 0.2025
         },
         "F": {
           "raw": 29,
@@ -401,8 +469,8 @@
       "components": {
         "Q": {
           "raw": 0.51,
-          "norm": 0.75,
-          "weighted": 0.3
+          "norm": 0.6296,
+          "weighted": 0.2519
         },
         "F": {
           "raw": 59,
@@ -435,8 +503,8 @@
       "components": {
         "Q": {
           "raw": 0.65,
-          "norm": 0.9559,
-          "weighted": 0.3824
+          "norm": 0.8025,
+          "weighted": 0.321
         },
         "F": {
           "raw": 102,
@@ -469,8 +537,8 @@
       "components": {
         "Q": {
           "raw": 0.32,
-          "norm": 0.4706,
-          "weighted": 0.1882
+          "norm": 0.3951,
+          "weighted": 0.158
         },
         "F": {
           "raw": 11,
@@ -503,8 +571,8 @@
       "components": {
         "Q": {
           "raw": 0.22,
-          "norm": 0.3235,
-          "weighted": 0.1294
+          "norm": 0.2716,
+          "weighted": 0.1086
         },
         "F": {
           "raw": 9,
@@ -537,8 +605,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2469,
+          "weighted": 0.0988
         },
         "F": {
           "raw": 14,
@@ -571,8 +639,8 @@
       "components": {
         "Q": {
           "raw": 0.16,
-          "norm": 0.2353,
-          "weighted": 0.0941
+          "norm": 0.1975,
+          "weighted": 0.079
         },
         "F": {
           "raw": 5,
@@ -605,8 +673,8 @@
       "components": {
         "Q": {
           "raw": 0.13,
-          "norm": 0.1912,
-          "weighted": 0.0765
+          "norm": 0.1605,
+          "weighted": 0.0642
         },
         "F": {
           "raw": 8,
@@ -639,8 +707,8 @@
       "components": {
         "Q": {
           "raw": 0.23,
-          "norm": 0.3382,
-          "weighted": 0.1353
+          "norm": 0.284,
+          "weighted": 0.1136
         },
         "F": {
           "raw": 5,
@@ -673,8 +741,8 @@
       "components": {
         "Q": {
           "raw": 0.53,
-          "norm": 0.7794,
-          "weighted": 0.3118
+          "norm": 0.6543,
+          "weighted": 0.2617
         },
         "F": {
           "raw": 11,
@@ -707,8 +775,8 @@
       "components": {
         "Q": {
           "raw": 0.33,
-          "norm": 0.4853,
-          "weighted": 0.1941
+          "norm": 0.4074,
+          "weighted": 0.163
         },
         "F": {
           "raw": 7,
@@ -741,8 +809,8 @@
       "components": {
         "Q": {
           "raw": 0.22,
-          "norm": 0.3235,
-          "weighted": 0.1294
+          "norm": 0.2716,
+          "weighted": 0.1086
         },
         "F": {
           "raw": 15,
@@ -775,8 +843,8 @@
       "components": {
         "Q": {
           "raw": 0.33,
-          "norm": 0.4853,
-          "weighted": 0.1941
+          "norm": 0.4074,
+          "weighted": 0.163
         },
         "F": {
           "raw": 8,
@@ -809,8 +877,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2469,
+          "weighted": 0.0988
         },
         "F": {
           "raw": 5,
@@ -843,8 +911,8 @@
       "components": {
         "Q": {
           "raw": 0.08,
-          "norm": 0.1176,
-          "weighted": 0.0471
+          "norm": 0.0988,
+          "weighted": 0.0395
         },
         "F": {
           "raw": 7,
@@ -877,8 +945,8 @@
       "components": {
         "Q": {
           "raw": 0.16,
-          "norm": 0.2353,
-          "weighted": 0.0941
+          "norm": 0.1975,
+          "weighted": 0.079
         },
         "F": {
           "raw": 6,
@@ -911,8 +979,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1235,
+          "weighted": 0.0494
         },
         "F": {
           "raw": 5,
@@ -945,8 +1013,8 @@
       "components": {
         "Q": {
           "raw": 0.25,
-          "norm": 0.3676,
-          "weighted": 0.1471
+          "norm": 0.3086,
+          "weighted": 0.1235
         },
         "F": {
           "raw": 7,
@@ -979,8 +1047,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2469,
+          "weighted": 0.0988
         },
         "F": {
           "raw": 7,
@@ -1013,8 +1081,8 @@
       "components": {
         "Q": {
           "raw": 0.28,
-          "norm": 0.4118,
-          "weighted": 0.1647
+          "norm": 0.3457,
+          "weighted": 0.1383
         },
         "F": {
           "raw": 32,
@@ -1047,8 +1115,8 @@
       "components": {
         "Q": {
           "raw": 0.31,
-          "norm": 0.4559,
-          "weighted": 0.1824
+          "norm": 0.3827,
+          "weighted": 0.1531
         },
         "F": {
           "raw": 28,
@@ -1081,8 +1149,8 @@
       "components": {
         "Q": {
           "raw": 0.38,
-          "norm": 0.5588,
-          "weighted": 0.2235
+          "norm": 0.4691,
+          "weighted": 0.1877
         },
         "F": {
           "raw": 9,
@@ -1115,8 +1183,8 @@
       "components": {
         "Q": {
           "raw": 0.05,
-          "norm": 0.0735,
-          "weighted": 0.0294
+          "norm": 0.0617,
+          "weighted": 0.0247
         },
         "F": {
           "raw": 5,
@@ -1149,8 +1217,8 @@
       "components": {
         "Q": {
           "raw": 0.68,
-          "norm": 1.0,
-          "weighted": 0.4
+          "norm": 0.8395,
+          "weighted": 0.3358
         },
         "F": {
           "raw": 15,
@@ -1183,8 +1251,8 @@
       "components": {
         "Q": {
           "raw": 0.55,
-          "norm": 0.8088,
-          "weighted": 0.3235
+          "norm": 0.679,
+          "weighted": 0.2716
         },
         "F": {
           "raw": 79,
@@ -1217,8 +1285,8 @@
       "components": {
         "Q": {
           "raw": 0.45,
-          "norm": 0.6618,
-          "weighted": 0.2647
+          "norm": 0.5556,
+          "weighted": 0.2222
         },
         "F": {
           "raw": 6,
@@ -1251,8 +1319,8 @@
       "components": {
         "Q": {
           "raw": 0.45,
-          "norm": 0.6618,
-          "weighted": 0.2647
+          "norm": 0.5556,
+          "weighted": 0.2222
         },
         "F": {
           "raw": 14,
@@ -1285,8 +1353,8 @@
       "components": {
         "Q": {
           "raw": 0.59,
-          "norm": 0.8676,
-          "weighted": 0.3471
+          "norm": 0.7284,
+          "weighted": 0.2914
         },
         "F": {
           "raw": 13,
@@ -1319,8 +1387,8 @@
       "components": {
         "Q": {
           "raw": 0.43,
-          "norm": 0.6324,
-          "weighted": 0.2529
+          "norm": 0.5309,
+          "weighted": 0.2123
         },
         "F": {
           "raw": 32,
@@ -1353,8 +1421,8 @@
       "components": {
         "Q": {
           "raw": 0.65,
-          "norm": 0.9559,
-          "weighted": 0.3824
+          "norm": 0.8025,
+          "weighted": 0.321
         },
         "F": {
           "raw": 26,
@@ -1387,8 +1455,8 @@
       "components": {
         "Q": {
           "raw": 0.28,
-          "norm": 0.4118,
-          "weighted": 0.1647
+          "norm": 0.3457,
+          "weighted": 0.1383
         },
         "F": {
           "raw": 17,
@@ -1421,8 +1489,8 @@
       "components": {
         "Q": {
           "raw": 0.38,
-          "norm": 0.5588,
-          "weighted": 0.2235
+          "norm": 0.4691,
+          "weighted": 0.1877
         },
         "F": {
           "raw": 17,
@@ -1455,8 +1523,8 @@
       "components": {
         "Q": {
           "raw": 0.51,
-          "norm": 0.75,
-          "weighted": 0.3
+          "norm": 0.6296,
+          "weighted": 0.2519
         },
         "F": {
           "raw": 6,
@@ -1489,8 +1557,8 @@
       "components": {
         "Q": {
           "raw": 0.35,
-          "norm": 0.5147,
-          "weighted": 0.2059
+          "norm": 0.4321,
+          "weighted": 0.1728
         },
         "F": {
           "raw": 11,
@@ -1523,8 +1591,8 @@
       "components": {
         "Q": {
           "raw": 0.55,
-          "norm": 0.8088,
-          "weighted": 0.3235
+          "norm": 0.679,
+          "weighted": 0.2716
         },
         "F": {
           "raw": 11,
@@ -1557,8 +1625,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2469,
+          "weighted": 0.0988
         },
         "F": {
           "raw": 12,
@@ -1591,8 +1659,8 @@
       "components": {
         "Q": {
           "raw": 0.36,
-          "norm": 0.5294,
-          "weighted": 0.2118
+          "norm": 0.4444,
+          "weighted": 0.1778
         },
         "F": {
           "raw": 6,
@@ -1625,8 +1693,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2469,
+          "weighted": 0.0988
         },
         "F": {
           "raw": 17,
@@ -1659,8 +1727,8 @@
       "components": {
         "Q": {
           "raw": 0.23,
-          "norm": 0.3382,
-          "weighted": 0.1353
+          "norm": 0.284,
+          "weighted": 0.1136
         },
         "F": {
           "raw": 12,
@@ -1693,8 +1761,8 @@
       "components": {
         "Q": {
           "raw": 0.45,
-          "norm": 0.6618,
-          "weighted": 0.2647
+          "norm": 0.5556,
+          "weighted": 0.2222
         },
         "F": {
           "raw": 15,
@@ -1723,12 +1791,12 @@
       "channel": "infa_vikusya",
       "post_id": 10394,
       "score": 0.4578,
-      "tertile": "top",
+      "tertile": "mid",
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2469,
+          "weighted": 0.0988
         },
         "F": {
           "raw": 16,
@@ -1761,8 +1829,8 @@
       "components": {
         "Q": {
           "raw": 0.33,
-          "norm": 0.4853,
-          "weighted": 0.1941
+          "norm": 0.4074,
+          "weighted": 0.163
         },
         "F": {
           "raw": 48,
@@ -1795,8 +1863,8 @@
       "components": {
         "Q": {
           "raw": 0.35,
-          "norm": 0.5147,
-          "weighted": 0.2059
+          "norm": 0.4321,
+          "weighted": 0.1728
         },
         "F": {
           "raw": 5,
@@ -1829,8 +1897,8 @@
       "components": {
         "Q": {
           "raw": 0.22,
-          "norm": 0.3235,
-          "weighted": 0.1294
+          "norm": 0.2716,
+          "weighted": 0.1086
         },
         "F": {
           "raw": 27,
@@ -1863,8 +1931,8 @@
       "components": {
         "Q": {
           "raw": 0.25,
-          "norm": 0.3676,
-          "weighted": 0.1471
+          "norm": 0.3086,
+          "weighted": 0.1235
         },
         "F": {
           "raw": 18,
@@ -1897,8 +1965,8 @@
       "components": {
         "Q": {
           "raw": 0.3,
-          "norm": 0.4412,
-          "weighted": 0.1765
+          "norm": 0.3704,
+          "weighted": 0.1481
         },
         "F": {
           "raw": 12,
@@ -1931,8 +1999,8 @@
       "components": {
         "Q": {
           "raw": 0.25,
-          "norm": 0.3676,
-          "weighted": 0.1471
+          "norm": 0.3086,
+          "weighted": 0.1235
         },
         "F": {
           "raw": 31,
@@ -1965,8 +2033,8 @@
       "components": {
         "Q": {
           "raw": 0.3,
-          "norm": 0.4412,
-          "weighted": 0.1765
+          "norm": 0.3704,
+          "weighted": 0.1481
         },
         "F": {
           "raw": 7,
@@ -1999,8 +2067,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2469,
+          "weighted": 0.0988
         },
         "F": {
           "raw": 7,
@@ -2033,8 +2101,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1235,
+          "weighted": 0.0494
         },
         "F": {
           "raw": 9,
@@ -2067,8 +2135,8 @@
       "components": {
         "Q": {
           "raw": 0.35,
-          "norm": 0.5147,
-          "weighted": 0.2059
+          "norm": 0.4321,
+          "weighted": 0.1728
         },
         "F": {
           "raw": 9,
@@ -2101,8 +2169,8 @@
       "components": {
         "Q": {
           "raw": 0.16,
-          "norm": 0.2353,
-          "weighted": 0.0941
+          "norm": 0.1975,
+          "weighted": 0.079
         },
         "F": {
           "raw": 9,
@@ -2135,8 +2203,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2469,
+          "weighted": 0.0988
         },
         "F": {
           "raw": 6,
@@ -2169,8 +2237,8 @@
       "components": {
         "Q": {
           "raw": 0.17,
-          "norm": 0.25,
-          "weighted": 0.1
+          "norm": 0.2099,
+          "weighted": 0.084
         },
         "F": {
           "raw": 9,
@@ -2203,8 +2271,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2469,
+          "weighted": 0.0988
         },
         "F": {
           "raw": 6,
@@ -2237,8 +2305,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2469,
+          "weighted": 0.0988
         },
         "F": {
           "raw": 6,
@@ -2271,8 +2339,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2469,
+          "weighted": 0.0988
         },
         "F": {
           "raw": 7,
@@ -2305,8 +2373,8 @@
       "components": {
         "Q": {
           "raw": 0.23,
-          "norm": 0.3382,
-          "weighted": 0.1353
+          "norm": 0.284,
+          "weighted": 0.1136
         },
         "F": {
           "raw": 18,
@@ -2339,8 +2407,8 @@
       "components": {
         "Q": {
           "raw": 0.18,
-          "norm": 0.2647,
-          "weighted": 0.1059
+          "norm": 0.2222,
+          "weighted": 0.0889
         },
         "F": {
           "raw": 13,
@@ -2373,8 +2441,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1235,
+          "weighted": 0.0494
         },
         "F": {
           "raw": 5,
@@ -2407,8 +2475,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2469,
+          "weighted": 0.0988
         },
         "F": {
           "raw": 38,
@@ -2441,8 +2509,8 @@
       "components": {
         "Q": {
           "raw": 0.13,
-          "norm": 0.1912,
-          "weighted": 0.0765
+          "norm": 0.1605,
+          "weighted": 0.0642
         },
         "F": {
           "raw": 6,
@@ -2475,8 +2543,8 @@
       "components": {
         "Q": {
           "raw": 0.15,
-          "norm": 0.2206,
-          "weighted": 0.0882
+          "norm": 0.1852,
+          "weighted": 0.0741
         },
         "F": {
           "raw": 9,
@@ -2509,8 +2577,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2469,
+          "weighted": 0.0988
         },
         "F": {
           "raw": 10,
@@ -2543,8 +2611,8 @@
       "components": {
         "Q": {
           "raw": 0.25,
-          "norm": 0.3676,
-          "weighted": 0.1471
+          "norm": 0.3086,
+          "weighted": 0.1235
         },
         "F": {
           "raw": 9,
@@ -2577,8 +2645,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1235,
+          "weighted": 0.0494
         },
         "F": {
           "raw": 8,
@@ -2611,8 +2679,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2469,
+          "weighted": 0.0988
         },
         "F": {
           "raw": 5,
@@ -2645,8 +2713,8 @@
       "components": {
         "Q": {
           "raw": 0.31,
-          "norm": 0.4559,
-          "weighted": 0.1824
+          "norm": 0.3827,
+          "weighted": 0.1531
         },
         "F": {
           "raw": 8,
@@ -2679,8 +2747,8 @@
       "components": {
         "Q": {
           "raw": 0.3,
-          "norm": 0.4412,
-          "weighted": 0.1765
+          "norm": 0.3704,
+          "weighted": 0.1481
         },
         "F": {
           "raw": 21,
@@ -2713,8 +2781,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1235,
+          "weighted": 0.0494
         },
         "F": {
           "raw": 6,
@@ -2747,8 +2815,8 @@
       "components": {
         "Q": {
           "raw": 0.15,
-          "norm": 0.2206,
-          "weighted": 0.0882
+          "norm": 0.1852,
+          "weighted": 0.0741
         },
         "F": {
           "raw": 5,
@@ -2781,8 +2849,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1235,
+          "weighted": 0.0494
         },
         "F": {
           "raw": 7,
@@ -2815,8 +2883,8 @@
       "components": {
         "Q": {
           "raw": 0.17,
-          "norm": 0.25,
-          "weighted": 0.1
+          "norm": 0.2099,
+          "weighted": 0.084
         },
         "F": {
           "raw": 6,
@@ -2849,8 +2917,8 @@
       "components": {
         "Q": {
           "raw": 0.25,
-          "norm": 0.3676,
-          "weighted": 0.1471
+          "norm": 0.3086,
+          "weighted": 0.1235
         },
         "F": {
           "raw": 5,
@@ -2883,8 +2951,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1235,
+          "weighted": 0.0494
         },
         "F": {
           "raw": 5,
@@ -2917,8 +2985,8 @@
       "components": {
         "Q": {
           "raw": 0.17,
-          "norm": 0.25,
-          "weighted": 0.1
+          "norm": 0.2099,
+          "weighted": 0.084
         },
         "F": {
           "raw": 13,
@@ -2951,8 +3019,8 @@
       "components": {
         "Q": {
           "raw": 0.29,
-          "norm": 0.4265,
-          "weighted": 0.1706
+          "norm": 0.358,
+          "weighted": 0.1432
         },
         "F": {
           "raw": 10,
@@ -2985,8 +3053,8 @@
       "components": {
         "Q": {
           "raw": 0.16,
-          "norm": 0.2353,
-          "weighted": 0.0941
+          "norm": 0.1975,
+          "weighted": 0.079
         },
         "F": {
           "raw": 5,
@@ -3019,8 +3087,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1235,
+          "weighted": 0.0494
         },
         "F": {
           "raw": 8,
@@ -3053,8 +3121,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1235,
+          "weighted": 0.0494
         },
         "F": {
           "raw": 6,
@@ -3087,8 +3155,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2469,
+          "weighted": 0.0988
         },
         "F": {
           "raw": 5,
@@ -3121,8 +3189,8 @@
       "components": {
         "Q": {
           "raw": 0.13,
-          "norm": 0.1912,
-          "weighted": 0.0765
+          "norm": 0.1605,
+          "weighted": 0.0642
         },
         "F": {
           "raw": 5,
@@ -3155,8 +3223,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1235,
+          "weighted": 0.0494
         },
         "F": {
           "raw": 9,
@@ -3189,8 +3257,8 @@
       "components": {
         "Q": {
           "raw": 0.19,
-          "norm": 0.2794,
-          "weighted": 0.1118
+          "norm": 0.2346,
+          "weighted": 0.0938
         },
         "F": {
           "raw": 6,
@@ -3223,8 +3291,8 @@
       "components": {
         "Q": {
           "raw": 0.25,
-          "norm": 0.3676,
-          "weighted": 0.1471
+          "norm": 0.3086,
+          "weighted": 0.1235
         },
         "F": {
           "raw": 5,
@@ -3257,8 +3325,8 @@
       "components": {
         "Q": {
           "raw": 0.29,
-          "norm": 0.4265,
-          "weighted": 0.1706
+          "norm": 0.358,
+          "weighted": 0.1432
         },
         "F": {
           "raw": 13,
@@ -3291,8 +3359,8 @@
       "components": {
         "Q": {
           "raw": 0.16,
-          "norm": 0.2353,
-          "weighted": 0.0941
+          "norm": 0.1975,
+          "weighted": 0.079
         },
         "F": {
           "raw": 5,
@@ -3325,8 +3393,8 @@
       "components": {
         "Q": {
           "raw": 0.25,
-          "norm": 0.3676,
-          "weighted": 0.1471
+          "norm": 0.3086,
+          "weighted": 0.1235
         },
         "F": {
           "raw": 13,
@@ -3359,8 +3427,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2469,
+          "weighted": 0.0988
         },
         "F": {
           "raw": 5,
@@ -3393,8 +3461,8 @@
       "components": {
         "Q": {
           "raw": 0.32,
-          "norm": 0.4706,
-          "weighted": 0.1882
+          "norm": 0.3951,
+          "weighted": 0.158
         },
         "F": {
           "raw": 19,
@@ -3427,8 +3495,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1235,
+          "weighted": 0.0494
         },
         "F": {
           "raw": 8,
@@ -3461,8 +3529,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1235,
+          "weighted": 0.0494
         },
         "F": {
           "raw": 5,
@@ -3495,8 +3563,8 @@
       "components": {
         "Q": {
           "raw": 0.28,
-          "norm": 0.4118,
-          "weighted": 0.1647
+          "norm": 0.3457,
+          "weighted": 0.1383
         },
         "F": {
           "raw": 7,
@@ -3529,8 +3597,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2469,
+          "weighted": 0.0988
         },
         "F": {
           "raw": 6,
@@ -3563,8 +3631,8 @@
       "components": {
         "Q": {
           "raw": 0.13,
-          "norm": 0.1912,
-          "weighted": 0.0765
+          "norm": 0.1605,
+          "weighted": 0.0642
         },
         "F": {
           "raw": 6,
@@ -3597,8 +3665,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1235,
+          "weighted": 0.0494
         },
         "F": {
           "raw": 6,
@@ -3631,8 +3699,8 @@
       "components": {
         "Q": {
           "raw": 0.05,
-          "norm": 0.0735,
-          "weighted": 0.0294
+          "norm": 0.0617,
+          "weighted": 0.0247
         },
         "F": {
           "raw": 8,
@@ -3665,8 +3733,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1235,
+          "weighted": 0.0494
         },
         "F": {
           "raw": 6,
@@ -3699,8 +3767,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2469,
+          "weighted": 0.0988
         },
         "F": {
           "raw": 7,
@@ -3725,6 +3793,40 @@
       "keyword": "python"
     },
     {
+      "id": "informatik_bu_8072",
+      "channel": "informatik_bu",
+      "post_id": 8072,
+      "score": 0.2801,
+      "tertile": "bot",
+      "components": {
+        "Q": {
+          "raw": 0.08,
+          "norm": 0.0988,
+          "weighted": 0.0395
+        },
+        "F": {
+          "raw": 6,
+          "norm": 0.0588,
+          "weighted": 0.0176
+        },
+        "R": {
+          "raw_days_ago": 0,
+          "norm": 1.0,
+          "weighted": 0.2
+        },
+        "V": {
+          "raw": 1270,
+          "norm": 0.2122,
+          "weighted": 0.0212
+        }
+      },
+      "text": "А вы знаете, что значит каждая буква в формуле для кодирования звука? Самое время вспомнить ⬆",
+      "link": "https://t.me/informatik_bu/8072",
+      "date": "2026-12-15T13:03:41+00:00",
+      "reason": "Очень свежий пост (сегодня/вчера) | Хорошая вовлечённость | Много просмотров",
+      "keyword": "код"
+    },
+    {
       "id": "infa_vikusya_10425",
       "channel": "infa_vikusya",
       "post_id": 10425,
@@ -3733,8 +3835,8 @@
       "components": {
         "Q": {
           "raw": 0.05,
-          "norm": 0.0735,
-          "weighted": 0.0294
+          "norm": 0.0617,
+          "weighted": 0.0247
         },
         "F": {
           "raw": 8,
@@ -3767,8 +3869,8 @@
       "components": {
         "Q": {
           "raw": 0.26,
-          "norm": 0.3824,
-          "weighted": 0.1529
+          "norm": 0.321,
+          "weighted": 0.1284
         },
         "F": {
           "raw": 7,
@@ -3801,8 +3903,8 @@
       "components": {
         "Q": {
           "raw": 0.16,
-          "norm": 0.2353,
-          "weighted": 0.0941
+          "norm": 0.1975,
+          "weighted": 0.079
         },
         "F": {
           "raw": 6,
@@ -3835,8 +3937,8 @@
       "components": {
         "Q": {
           "raw": 0.13,
-          "norm": 0.1912,
-          "weighted": 0.0765
+          "norm": 0.1605,
+          "weighted": 0.0642
         },
         "F": {
           "raw": 5,
@@ -3869,8 +3971,8 @@
       "components": {
         "Q": {
           "raw": 0.05,
-          "norm": 0.0735,
-          "weighted": 0.0294
+          "norm": 0.0617,
+          "weighted": 0.0247
         },
         "F": {
           "raw": 5,
@@ -3903,8 +4005,8 @@
       "components": {
         "Q": {
           "raw": 0.08,
-          "norm": 0.1176,
-          "weighted": 0.0471
+          "norm": 0.0988,
+          "weighted": 0.0395
         },
         "F": {
           "raw": 6,
@@ -3937,8 +4039,8 @@
       "components": {
         "Q": {
           "raw": 0.07,
-          "norm": 0.1029,
-          "weighted": 0.0412
+          "norm": 0.0864,
+          "weighted": 0.0346
         },
         "F": {
           "raw": 5,
@@ -3971,8 +4073,8 @@
       "components": {
         "Q": {
           "raw": 0.16,
-          "norm": 0.2353,
-          "weighted": 0.0941
+          "norm": 0.1975,
+          "weighted": 0.079
         },
         "F": {
           "raw": 5,
@@ -4005,8 +4107,8 @@
       "components": {
         "Q": {
           "raw": 0.32,
-          "norm": 0.4706,
-          "weighted": 0.1882
+          "norm": 0.3951,
+          "weighted": 0.158
         },
         "F": {
           "raw": 40,
@@ -4039,8 +4141,8 @@
       "components": {
         "Q": {
           "raw": 0.36,
-          "norm": 0.5294,
-          "weighted": 0.2118
+          "norm": 0.4444,
+          "weighted": 0.1778
         },
         "F": {
           "raw": 10,
@@ -4073,8 +4175,8 @@
       "components": {
         "Q": {
           "raw": 0.05,
-          "norm": 0.0735,
-          "weighted": 0.0294
+          "norm": 0.0617,
+          "weighted": 0.0247
         },
         "F": {
           "raw": 6,
@@ -4107,8 +4209,8 @@
       "components": {
         "Q": {
           "raw": 0.07,
-          "norm": 0.1029,
-          "weighted": 0.0412
+          "norm": 0.0864,
+          "weighted": 0.0346
         },
         "F": {
           "raw": 7,
@@ -4141,8 +4243,8 @@
       "components": {
         "Q": {
           "raw": 0.08,
-          "norm": 0.1176,
-          "weighted": 0.0471
+          "norm": 0.0988,
+          "weighted": 0.0395
         },
         "F": {
           "raw": 9,
@@ -4175,8 +4277,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1235,
+          "weighted": 0.0494
         },
         "F": {
           "raw": 5,
@@ -4209,8 +4311,8 @@
       "components": {
         "Q": {
           "raw": 0.43,
-          "norm": 0.6324,
-          "weighted": 0.2529
+          "norm": 0.5309,
+          "weighted": 0.2123
         },
         "F": {
           "raw": 9,
@@ -4243,8 +4345,8 @@
       "components": {
         "Q": {
           "raw": 0.23,
-          "norm": 0.3382,
-          "weighted": 0.1353
+          "norm": 0.284,
+          "weighted": 0.1136
         },
         "F": {
           "raw": 5,
@@ -4277,8 +4379,8 @@
       "components": {
         "Q": {
           "raw": 0.13,
-          "norm": 0.1912,
-          "weighted": 0.0765
+          "norm": 0.1605,
+          "weighted": 0.0642
         },
         "F": {
           "raw": 9,
@@ -4311,8 +4413,8 @@
       "components": {
         "Q": {
           "raw": 0.08,
-          "norm": 0.1176,
-          "weighted": 0.0471
+          "norm": 0.0988,
+          "weighted": 0.0395
         },
         "F": {
           "raw": 5,
@@ -4345,8 +4447,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1235,
+          "weighted": 0.0494
         },
         "F": {
           "raw": 7,
@@ -4379,8 +4481,8 @@
       "components": {
         "Q": {
           "raw": 0.13,
-          "norm": 0.1912,
-          "weighted": 0.0765
+          "norm": 0.1605,
+          "weighted": 0.0642
         },
         "F": {
           "raw": 5,
@@ -4413,8 +4515,8 @@
       "components": {
         "Q": {
           "raw": 0.07,
-          "norm": 0.1029,
-          "weighted": 0.0412
+          "norm": 0.0864,
+          "weighted": 0.0346
         },
         "F": {
           "raw": 6,
@@ -4447,8 +4549,8 @@
       "components": {
         "Q": {
           "raw": 0.28,
-          "norm": 0.4118,
-          "weighted": 0.1647
+          "norm": 0.3457,
+          "weighted": 0.1383
         },
         "F": {
           "raw": 5,
@@ -4481,8 +4583,8 @@
       "components": {
         "Q": {
           "raw": 0.05,
-          "norm": 0.0735,
-          "weighted": 0.0294
+          "norm": 0.0617,
+          "weighted": 0.0247
         },
         "F": {
           "raw": 5,
@@ -4515,8 +4617,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2469,
+          "weighted": 0.0988
         },
         "F": {
           "raw": 5,
@@ -4549,8 +4651,8 @@
       "components": {
         "Q": {
           "raw": 0.13,
-          "norm": 0.1912,
-          "weighted": 0.0765
+          "norm": 0.1605,
+          "weighted": 0.0642
         },
         "F": {
           "raw": 5,
@@ -4575,6 +4677,40 @@
       "keyword": "ЕГЭ"
     },
     {
+      "id": "kdrshov_5058",
+      "channel": "kdrshov",
+      "post_id": 5058,
+      "score": 0.2124,
+      "tertile": "bot",
+      "components": {
+        "Q": {
+          "raw": 0.1,
+          "norm": 0.1235,
+          "weighted": 0.0494
+        },
+        "F": {
+          "raw": 5,
+          "norm": 0.049,
+          "weighted": 0.0147
+        },
+        "R": {
+          "raw_days_ago": 1,
+          "norm": 0.6667,
+          "weighted": 0.1333
+        },
+        "V": {
+          "raw": 849,
+          "norm": 0.1418,
+          "weighted": 0.0142
+        }
+      },
+      "text": "**дам 0.5 библиотек пайтона - **[**писать в лс **](https://t.me/kdrshov/4665)\n\n**скачать **[**нелегальный**](https://t.me/kdrshov/4691)** пайчарм **\n\nЛадно. Если серьезно, то такое уже было и было «случайно», то есть айпишники попали в бан лист. Недавно сервера линукса тоже банились. Ркн говорит «ошибка» блокировочных инстанций. Скоро разбанят (надеюсь)\n\n❤️ - цирк\n🔥 - ЕГЭ по информатике устно",
+      "link": "https://t.me/kdrshov/5058",
+      "date": "2026-12-14T16:23:21+00:00",
+      "reason": "Очень свежий пост (сегодня/вчера) | Высокая вовлечённость (много репостов) | Много просмотров",
+      "keyword": "ЕГЭ"
+    },
+    {
       "id": "plugar_inf_4554",
       "channel": "plugar_inf",
       "post_id": 4554,
@@ -4583,8 +4719,8 @@
       "components": {
         "Q": {
           "raw": 0.22,
-          "norm": 0.3235,
-          "weighted": 0.1294
+          "norm": 0.2716,
+          "weighted": 0.1086
         },
         "F": {
           "raw": 5,
@@ -4617,8 +4753,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1235,
+          "weighted": 0.0494
         },
         "F": {
           "raw": 5,
@@ -4651,8 +4787,8 @@
       "components": {
         "Q": {
           "raw": 0.25,
-          "norm": 0.3676,
-          "weighted": 0.1471
+          "norm": 0.3086,
+          "weighted": 0.1235
         },
         "F": {
           "raw": 5,
@@ -4685,8 +4821,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1235,
+          "weighted": 0.0494
         },
         "F": {
           "raw": 5,
@@ -4719,8 +4855,8 @@
       "components": {
         "Q": {
           "raw": 0.13,
-          "norm": 0.1912,
-          "weighted": 0.0765
+          "norm": 0.1605,
+          "weighted": 0.0642
         },
         "F": {
           "raw": 9,
@@ -4753,8 +4889,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2469,
+          "weighted": 0.0988
         },
         "F": {
           "raw": 6,
@@ -4787,8 +4923,8 @@
       "components": {
         "Q": {
           "raw": 0.25,
-          "norm": 0.3676,
-          "weighted": 0.1471
+          "norm": 0.3086,
+          "weighted": 0.1235
         },
         "F": {
           "raw": 5,
@@ -4821,8 +4957,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1235,
+          "weighted": 0.0494
         },
         "F": {
           "raw": 5,
@@ -4855,8 +4991,8 @@
       "components": {
         "Q": {
           "raw": 0.08,
-          "norm": 0.1176,
-          "weighted": 0.0471
+          "norm": 0.0988,
+          "weighted": 0.0395
         },
         "F": {
           "raw": 5,
@@ -4889,8 +5025,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1235,
+          "weighted": 0.0494
         },
         "F": {
           "raw": 6,
@@ -4923,8 +5059,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2469,
+          "weighted": 0.0988
         },
         "F": {
           "raw": 10,
@@ -4957,8 +5093,8 @@
       "components": {
         "Q": {
           "raw": 0.16,
-          "norm": 0.2353,
-          "weighted": 0.0941
+          "norm": 0.1975,
+          "weighted": 0.079
         },
         "F": {
           "raw": 9,
@@ -4991,8 +5127,8 @@
       "components": {
         "Q": {
           "raw": 0.08,
-          "norm": 0.1176,
-          "weighted": 0.0471
+          "norm": 0.0988,
+          "weighted": 0.0395
         },
         "F": {
           "raw": 5,
@@ -5025,8 +5161,8 @@
       "components": {
         "Q": {
           "raw": 0.05,
-          "norm": 0.0735,
-          "weighted": 0.0294
+          "norm": 0.0617,
+          "weighted": 0.0247
         },
         "F": {
           "raw": 5,
@@ -5059,8 +5195,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1235,
+          "weighted": 0.0494
         },
         "F": {
           "raw": 7,
@@ -5093,8 +5229,8 @@
       "components": {
         "Q": {
           "raw": 0.26,
-          "norm": 0.3824,
-          "weighted": 0.1529
+          "norm": 0.321,
+          "weighted": 0.1284
         },
         "F": {
           "raw": 9,
@@ -5127,8 +5263,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2469,
+          "weighted": 0.0988
         },
         "F": {
           "raw": 5,
@@ -5161,8 +5297,8 @@
       "components": {
         "Q": {
           "raw": 0.05,
-          "norm": 0.0735,
-          "weighted": 0.0294
+          "norm": 0.0617,
+          "weighted": 0.0247
         },
         "F": {
           "raw": 7,
@@ -5195,8 +5331,8 @@
       "components": {
         "Q": {
           "raw": 0.05,
-          "norm": 0.0735,
-          "weighted": 0.0294
+          "norm": 0.0617,
+          "weighted": 0.0247
         },
         "F": {
           "raw": 5,
