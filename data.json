@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-16T10:05:01.562190+00:00",
+  "generated_at": "2026-12-17T10:05:00.517040+00:00",
   "stats": {
-    "total_items": 157,
+    "total_items": 158,
     "channels_count": 19,
-    "avg_score": 0.8023,
-    "max_score": 2.6866,
+    "avg_score": 0.7516,
+    "max_score": 2.6069,
     "min_score": 0.0941
   },
   "thresholds": {
-    "tertile_top_min": 0.4615,
-    "tertile_mid_min": 0.2959
+    "tertile_top_min": 0.4446,
+    "tertile_mid_min": 0.2921
   },
   "weights": {
     "Q": 0.4,
@@ -19,210 +19,6 @@
   },
   "items": [
     {
-      "id": "profimatika_Inf_6097",
-      "channel": "profimatika_Inf",
-      "post_id": 6097,
-      "score": 2.6866,
-      "tertile": "top",
-      "components": {
-        "Q": {
-          "raw": 0.81,
-          "norm": 1.0,
-          "weighted": 0.4
-        },
-        "F": {
-          "raw": 42,
-          "norm": 0.4118,
-          "weighted": 0.1235
-        },
-        "R": {
-          "raw_days_ago": 0,
-          "norm": 1.0,
-          "weighted": 0.2
-        },
-        "V": {
-          "raw": 411,
-          "norm": 0.0687,
-          "weighted": 0.0069
-        }
-      },
-      "text": "❤️** ШПАРГАЛКА, КОТОРУЮ Я РАЗРЕШАЮ ОТКРЫТЬ ПРЯМО СЕЙЧАС!**\n\nЗнаю, что многие из вас еще не спят и повторяют материал перед завтрашней Всероссийской апробацией по информатике.\n\n__♥️____ __ __Поэтому достаю из запасов нашу большую шпору, которую мы готовили к ЕГЭ-2026 __\n\nЯ не сторонник шпаргалок на экзамене, но использовать их для повторения — совсем другое дело.\n\n__Освежите в памяти основные алгоритмы, пробегитесь глазами по коду и вспомните знакомые конструкции.__\n\nИ на сегодня хватит ботать, п",
-      "link": "https://t.me/profimatika_Inf/6097",
-      "date": "2026-12-15T21:05:18+00:00",
-      "reason": "Очень свежий пост (сегодня/вчера) | Высокая вовлечённость (много репостов) | Много просмотров | Активно репостят",
-      "keyword": "ЕГЭ"
-    },
-    {
-      "id": "flash_ege_16213",
-      "channel": "flash_ege",
-      "post_id": 16213,
-      "score": 2.6817,
-      "tertile": "top",
-      "components": {
-        "Q": {
-          "raw": 0.45,
-          "norm": 0.5556,
-          "weighted": 0.2222
-        },
-        "F": {
-          "raw": 42,
-          "norm": 0.4118,
-          "weighted": 0.1235
-        },
-        "R": {
-          "raw_days_ago": 0,
-          "norm": 1.0,
-          "weighted": 0.2
-        },
-        "V": {
-          "raw": 2457,
-          "norm": 0.4105,
-          "weighted": 0.041
-        }
-      },
-      "text": "**Горячие клавиши, которые сэкономят вам время на ЕГЭ **\n\n__Огоньки собрали, обещание выполняю))__\n\nЛовите видосик, в котором рассказал, для чего нужна каждая комбинация и какие из них — мастхэв на экзамене\n\n\n🎥 [или тыкнете сюда, если видео долго грузит](https://vt.tiktok.com/ZSGRBjyNy/))\n\n__Сохраняйте, юзайте и делитесь своими любимыми сочетаниями в комментах__",
-      "link": "https://t.me/flash_ege/16213",
-      "date": "2026-12-12T13:47:01+00:00",
-      "reason": "Очень свежий пост (сегодня/вчера) | Высокая вовлечённость (много репостов) | Много просмотров | Активно репостят",
-      "keyword": "ЕГЭ"
-    },
-    {
-      "id": "flash_ege_16215",
-      "channel": "flash_ege",
-      "post_id": 16215,
-      "score": 2.652,
-      "tertile": "top",
-      "components": {
-        "Q": {
-          "raw": 0.2,
-          "norm": 0.2469,
-          "weighted": 0.0988
-        },
-        "F": {
-          "raw": 7,
-          "norm": 0.0686,
-          "weighted": 0.0206
-        },
-        "R": {
-          "raw_days_ago": 0,
-          "norm": 1.0,
-          "weighted": 0.2
-        },
-        "V": {
-          "raw": 2315,
-          "norm": 0.3867,
-          "weighted": 0.0387
-        }
-      },
-      "text": "**Где искать новые типы заданий, которые могут попасться на ЕГЭ-2027? **\n\nРебятки, после апробации решил поделиться с вами источниками, за которыми советую следить во время подготовки к ЕГЭ по информатике.\n\n💯 **Демоверсия ФИПИ**\nПервое, с чем стоит ознакомиться при подготовке, — это демоверсия, спецификация и кодификатор ФИПИ, по демке можно понять структуру экзамена, актуальные требования и форматы заданий, но рассчитывать на то, что на ЕГЭ будут исключительно знакомые типы задачек, не стоит))\n",
-      "link": "https://t.me/flash_ege/16215",
-      "date": "2026-12-12T15:34:17+00:00",
-      "reason": "Очень свежий пост (сегодня/вчера) | Хорошая вовлечённость | Много просмотров",
-      "keyword": "ЕГЭ"
-    },
-    {
-      "id": "infa_vikusya_10587",
-      "channel": "infa_vikusya",
-      "post_id": 10587,
-      "score": 2.64,
-      "tertile": "top",
-      "components": {
-        "Q": {
-          "raw": 0.48,
-          "norm": 0.5926,
-          "weighted": 0.237
-        },
-        "F": {
-          "raw": 67,
-          "norm": 0.6569,
-          "weighted": 0.1971
-        },
-        "R": {
-          "raw_days_ago": 0,
-          "norm": 1.0,
-          "weighted": 0.2
-        },
-        "V": {
-          "raw": 3490,
-          "norm": 0.583,
-          "weighted": 0.0583
-        }
-      },
-      "text": "**ЛЮБОЙ №2 ЗА 1 МИНУТУ**\n\nпоказываю вам автокод для настоящих любителей почиллить. анализировать ничего не надо, все варианты расстановки переменных переберет прога с помощью модуля итертулс\n\nдо ЕГКР (АПРОБАЦИИ) ОСТАЛОСЬ 4 ДНЯ ❗️",
-      "link": "https://t.me/infa_vikusya/10587",
-      "date": "2026-12-08T12:40:21+00:00",
-      "reason": "Очень свежий пост (сегодня/вчера) | Высокая вовлечённость (много репостов) | Много просмотров | Активно репостят",
-      "keyword": "код"
-    },
-    {
-      "id": "senya_infa_4495",
-      "channel": "senya_infa",
-      "post_id": 4495,
-      "score": 2.6384,
-      "tertile": "top",
-      "components": {
-        "Q": {
-          "raw": 0.45,
-          "norm": 0.5556,
-          "weighted": 0.2222
-        },
-        "F": {
-          "raw": 16,
-          "norm": 0.1569,
-          "weighted": 0.0471
-        },
-        "R": {
-          "raw_days_ago": 0,
-          "norm": 1.0,
-          "weighted": 0.2
-        },
-        "V": {
-          "raw": 653,
-          "norm": 0.1091,
-          "weighted": 0.0109
-        }
-      },
-      "text": "**Сколько времени уйдет на изучения заданий ЕГЭ по инфе?! **\n\nСохраняйте памятку) Ориентируйтесь строго на неё - особенно **при выборе репетитора!**\n\nНет, не подумайте, я **НЕ ХЕЙЧУ **преподов, которые проводят **индивидуальные уроки**. Я и сам когда-то преподавал в таком формате!\n\nЯ хейчу преподов, которые вводят в заблуждение, лишь бы получить клиента __(ну и деньги, соответственно)__! Которые рассказывают, что можно заниматься 1 раз в неделю по 60 минут и с нуля подготовиться на 90+ баллов!\n\n",
-      "link": "https://t.me/senya_infa/4495",
-      "date": "2026-12-11T08:55:15+00:00",
-      "reason": "Очень свежий пост (сегодня/вчера) | Высокая вовлечённость (много репостов) | Много просмотров | Активно репостят",
-      "keyword": "ЕГЭ"
-    },
-    {
-      "id": "senya_infa_4506",
-      "channel": "senya_infa",
-      "post_id": 4506,
-      "score": 2.638,
-      "tertile": "top",
-      "components": {
-        "Q": {
-          "raw": 0.25,
-          "norm": 0.3086,
-          "weighted": 0.1235
-        },
-        "F": {
-          "raw": 7,
-          "norm": 0.0686,
-          "weighted": 0.0206
-        },
-        "R": {
-          "raw_days_ago": 0,
-          "norm": 1.0,
-          "weighted": 0.2
-        },
-        "V": {
-          "raw": 1619,
-          "norm": 0.2705,
-          "weighted": 0.027
-        }
-      },
-      "text": "**ВСЕ ТИПЫ 3 ЕГЭ** 💪\n\nСтартуем в 15:00 по мск, веб максимум на 1,5 часа. Кто не прийдет, тот вонючка 😄\n\n📱 **Трансляция: **[**СМОТРЕТЬ**](https://www.youtube.com/watch?v=JgYYD76xQA8)\n\n📎 **Домашка уже** [**на платформе**](https://t.me/Senya_Infa_bot?start=platform_ege)\n\n**Кто будет онлайн?**\n\n❤️ – БУДУ\n🔥 – НЕ БУДУ\n🥰 – Я ДОТЕР",
-      "link": "https://t.me/senya_infa/4506",
-      "date": "2026-12-13T12:08:20+00:00",
-      "reason": "Очень свежий пост (сегодня/вчера) | Хорошая вовлечённость | Много просмотров",
-      "keyword": "ЕГЭ"
-    },
-    {
       "id": "pro100ege68_1320",
       "channel": "pro100ege68",
       "post_id": 1320,
@@ -231,8 +27,8 @@
       "components": {
         "Q": {
           "raw": 0.31,
-          "norm": 0.3827,
-          "weighted": 0.1531
+          "norm": 0.4559,
+          "weighted": 0.1824
         },
         "F": {
           "raw": 7,
@@ -265,8 +61,8 @@
       "components": {
         "Q": {
           "raw": 0.35,
-          "norm": 0.4321,
-          "weighted": 0.1728
+          "norm": 0.5147,
+          "weighted": 0.2059
         },
         "F": {
           "raw": 6,
@@ -299,8 +95,8 @@
       "components": {
         "Q": {
           "raw": 0.25,
-          "norm": 0.3086,
-          "weighted": 0.1235
+          "norm": 0.3676,
+          "weighted": 0.1471
         },
         "F": {
           "raw": 8,
@@ -333,8 +129,8 @@
       "components": {
         "Q": {
           "raw": 0.51,
-          "norm": 0.6296,
-          "weighted": 0.2519
+          "norm": 0.75,
+          "weighted": 0.3
         },
         "F": {
           "raw": 23,
@@ -359,6 +155,40 @@
       "keyword": "python"
     },
     {
+      "id": "flash_ege_16249",
+      "channel": "flash_ege",
+      "post_id": 16249,
+      "score": 2.5774,
+      "tertile": "top",
+      "components": {
+        "Q": {
+          "raw": 0.25,
+          "norm": 0.3676,
+          "weighted": 0.1471
+        },
+        "F": {
+          "raw": 19,
+          "norm": 0.1863,
+          "weighted": 0.0559
+        },
+        "R": {
+          "raw_days_ago": 0,
+          "norm": 1.0,
+          "weighted": 0.2
+        },
+        "V": {
+          "raw": 2712,
+          "norm": 0.4531,
+          "weighted": 0.0453
+        }
+      },
+      "text": "Спите? Нет?)\n\n**Тогда дропаю новость:**\n**18 декабря в 18:00 мск** проведу для вас открытый веб с **РАЗБОРОМ АПРОБАЦИИ И ЕГКР**\n\nРазберём задания, обсудим сложные моменты и посмотрим, какие типы задачек стоит дополнительно отработать))\n\nТак что освобождайте вечер пятницы, ребятки 🔥️️️️️️",
+      "link": "https://t.me/flash_ege/16249",
+      "date": "2026-12-16T17:40:08+00:00",
+      "reason": "Очень свежий пост (сегодня/вчера) | Высокая вовлечённость (много репостов) | Много просмотров | Активно репостят",
+      "keyword": "разбор"
+    },
+    {
       "id": "senya_infa_4492",
       "channel": "senya_infa",
       "post_id": 4492,
@@ -367,8 +197,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2469,
-          "weighted": 0.0988
+          "norm": 0.2941,
+          "weighted": 0.1176
         },
         "F": {
           "raw": 7,
@@ -401,8 +231,8 @@
       "components": {
         "Q": {
           "raw": 0.25,
-          "norm": 0.3086,
-          "weighted": 0.1235
+          "norm": 0.3676,
+          "weighted": 0.1471
         },
         "F": {
           "raw": 19,
@@ -427,6 +257,40 @@
       "keyword": "разбор"
     },
     {
+      "id": "flash_ege_16245",
+      "channel": "flash_ege",
+      "post_id": 16245,
+      "score": 2.5099,
+      "tertile": "top",
+      "components": {
+        "Q": {
+          "raw": 0.45,
+          "norm": 0.6618,
+          "weighted": 0.2647
+        },
+        "F": {
+          "raw": 41,
+          "norm": 0.402,
+          "weighted": 0.1206
+        },
+        "R": {
+          "raw_days_ago": 0,
+          "norm": 1.0,
+          "weighted": 0.2
+        },
+        "V": {
+          "raw": 3163,
+          "norm": 0.5284,
+          "weighted": 0.0528
+        }
+      },
+      "text": "Ответ 1024.\n\nСамая классическая ошибка это найти i = 10  и забыть получить мощность 2^10 =1 024\n\nКаким способом решали?\n🔥️ - кодом\n👍 - ручками\n🤯️ - таблицами",
+      "link": "https://t.me/flash_ege/16245",
+      "date": "2026-12-16T13:40:14+00:00",
+      "reason": "Очень свежий пост (сегодня/вчера) | Высокая вовлечённость (много репостов) | Много просмотров | Активно репостят",
+      "keyword": "код"
+    },
+    {
       "id": "senya_infa_4488",
       "channel": "senya_infa",
       "post_id": 4488,
@@ -435,8 +299,8 @@
       "components": {
         "Q": {
           "raw": 0.41,
-          "norm": 0.5062,
-          "weighted": 0.2025
+          "norm": 0.6029,
+          "weighted": 0.2412
         },
         "F": {
           "raw": 29,
@@ -469,8 +333,8 @@
       "components": {
         "Q": {
           "raw": 0.51,
-          "norm": 0.6296,
-          "weighted": 0.2519
+          "norm": 0.75,
+          "weighted": 0.3
         },
         "F": {
           "raw": 59,
@@ -503,8 +367,8 @@
       "components": {
         "Q": {
           "raw": 0.65,
-          "norm": 0.8025,
-          "weighted": 0.321
+          "norm": 0.9559,
+          "weighted": 0.3824
         },
         "F": {
           "raw": 102,
@@ -537,8 +401,8 @@
       "components": {
         "Q": {
           "raw": 0.32,
-          "norm": 0.3951,
-          "weighted": 0.158
+          "norm": 0.4706,
+          "weighted": 0.1882
         },
         "F": {
           "raw": 11,
@@ -571,8 +435,8 @@
       "components": {
         "Q": {
           "raw": 0.22,
-          "norm": 0.2716,
-          "weighted": 0.1086
+          "norm": 0.3235,
+          "weighted": 0.1294
         },
         "F": {
           "raw": 9,
@@ -605,8 +469,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2469,
-          "weighted": 0.0988
+          "norm": 0.2941,
+          "weighted": 0.1176
         },
         "F": {
           "raw": 14,
@@ -639,8 +503,8 @@
       "components": {
         "Q": {
           "raw": 0.16,
-          "norm": 0.1975,
-          "weighted": 0.079
+          "norm": 0.2353,
+          "weighted": 0.0941
         },
         "F": {
           "raw": 5,
@@ -665,6 +529,40 @@
       "keyword": "код"
     },
     {
+      "id": "flash_ege_16247",
+      "channel": "flash_ege",
+      "post_id": 16247,
+      "score": 2.4307,
+      "tertile": "top",
+      "components": {
+        "Q": {
+          "raw": 0.32,
+          "norm": 0.4706,
+          "weighted": 0.1882
+        },
+        "F": {
+          "raw": 35,
+          "norm": 0.3431,
+          "weighted": 0.1029
+        },
+        "R": {
+          "raw_days_ago": 0,
+          "norm": 1.0,
+          "weighted": 0.2
+        },
+        "V": {
+          "raw": 3294,
+          "norm": 0.5503,
+          "weighted": 0.055
+        }
+      },
+      "text": "№23 , который многим показался новым  и сложным.\nОн на самом деле был на ЕГЭ 2026 и попадался сборнике Крылова 2026. \n\nСмогли решить его? И каким способом решали?",
+      "link": "https://t.me/flash_ege/16247",
+      "date": "2026-12-16T14:20:39+00:00",
+      "reason": "Очень свежий пост (сегодня/вчера) | Высокая вовлечённость (много репостов) | Много просмотров | Активно репостят",
+      "keyword": "ЕГЭ"
+    },
+    {
       "id": "infa_vikusya_10568",
       "channel": "infa_vikusya",
       "post_id": 10568,
@@ -673,8 +571,8 @@
       "components": {
         "Q": {
           "raw": 0.13,
-          "norm": 0.1605,
-          "weighted": 0.0642
+          "norm": 0.1912,
+          "weighted": 0.0765
         },
         "F": {
           "raw": 8,
@@ -707,8 +605,8 @@
       "components": {
         "Q": {
           "raw": 0.23,
-          "norm": 0.284,
-          "weighted": 0.1136
+          "norm": 0.3382,
+          "weighted": 0.1353
         },
         "F": {
           "raw": 5,
@@ -741,8 +639,8 @@
       "components": {
         "Q": {
           "raw": 0.53,
-          "norm": 0.6543,
-          "weighted": 0.2617
+          "norm": 0.7794,
+          "weighted": 0.3118
         },
         "F": {
           "raw": 11,
@@ -775,8 +673,8 @@
       "components": {
         "Q": {
           "raw": 0.33,
-          "norm": 0.4074,
-          "weighted": 0.163
+          "norm": 0.4853,
+          "weighted": 0.1941
         },
         "F": {
           "raw": 7,
@@ -809,8 +707,8 @@
       "components": {
         "Q": {
           "raw": 0.22,
-          "norm": 0.2716,
-          "weighted": 0.1086
+          "norm": 0.3235,
+          "weighted": 0.1294
         },
         "F": {
           "raw": 15,
@@ -843,8 +741,8 @@
       "components": {
         "Q": {
           "raw": 0.33,
-          "norm": 0.4074,
-          "weighted": 0.163
+          "norm": 0.4853,
+          "weighted": 0.1941
         },
         "F": {
           "raw": 8,
@@ -877,8 +775,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2469,
-          "weighted": 0.0988
+          "norm": 0.2941,
+          "weighted": 0.1176
         },
         "F": {
           "raw": 5,
@@ -911,8 +809,8 @@
       "components": {
         "Q": {
           "raw": 0.08,
-          "norm": 0.0988,
-          "weighted": 0.0395
+          "norm": 0.1176,
+          "weighted": 0.0471
         },
         "F": {
           "raw": 7,
@@ -945,8 +843,8 @@
       "components": {
         "Q": {
           "raw": 0.16,
-          "norm": 0.1975,
-          "weighted": 0.079
+          "norm": 0.2353,
+          "weighted": 0.0941
         },
         "F": {
           "raw": 6,
@@ -979,8 +877,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1235,
-          "weighted": 0.0494
+          "norm": 0.1471,
+          "weighted": 0.0588
         },
         "F": {
           "raw": 5,
@@ -1013,8 +911,8 @@
       "components": {
         "Q": {
           "raw": 0.25,
-          "norm": 0.3086,
-          "weighted": 0.1235
+          "norm": 0.3676,
+          "weighted": 0.1471
         },
         "F": {
           "raw": 7,
@@ -1047,8 +945,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2469,
-          "weighted": 0.0988
+          "norm": 0.2941,
+          "weighted": 0.1176
         },
         "F": {
           "raw": 7,
@@ -1081,8 +979,8 @@
       "components": {
         "Q": {
           "raw": 0.28,
-          "norm": 0.3457,
-          "weighted": 0.1383
+          "norm": 0.4118,
+          "weighted": 0.1647
         },
         "F": {
           "raw": 32,
@@ -1115,8 +1013,8 @@
       "components": {
         "Q": {
           "raw": 0.31,
-          "norm": 0.3827,
-          "weighted": 0.1531
+          "norm": 0.4559,
+          "weighted": 0.1824
         },
         "F": {
           "raw": 28,
@@ -1149,8 +1047,8 @@
       "components": {
         "Q": {
           "raw": 0.38,
-          "norm": 0.4691,
-          "weighted": 0.1877
+          "norm": 0.5588,
+          "weighted": 0.2235
         },
         "F": {
           "raw": 9,
@@ -1183,8 +1081,8 @@
       "components": {
         "Q": {
           "raw": 0.05,
-          "norm": 0.0617,
-          "weighted": 0.0247
+          "norm": 0.0735,
+          "weighted": 0.0294
         },
         "F": {
           "raw": 5,
@@ -1217,8 +1115,8 @@
       "components": {
         "Q": {
           "raw": 0.68,
-          "norm": 0.8395,
-          "weighted": 0.3358
+          "norm": 1.0,
+          "weighted": 0.4
         },
         "F": {
           "raw": 15,
@@ -1251,8 +1149,8 @@
       "components": {
         "Q": {
           "raw": 0.55,
-          "norm": 0.679,
-          "weighted": 0.2716
+          "norm": 0.8088,
+          "weighted": 0.3235
         },
         "F": {
           "raw": 79,
@@ -1285,8 +1183,8 @@
       "components": {
         "Q": {
           "raw": 0.45,
-          "norm": 0.5556,
-          "weighted": 0.2222
+          "norm": 0.6618,
+          "weighted": 0.2647
         },
         "F": {
           "raw": 6,
@@ -1319,8 +1217,8 @@
       "components": {
         "Q": {
           "raw": 0.45,
-          "norm": 0.5556,
-          "weighted": 0.2222
+          "norm": 0.6618,
+          "weighted": 0.2647
         },
         "F": {
           "raw": 14,
@@ -1353,8 +1251,8 @@
       "components": {
         "Q": {
           "raw": 0.59,
-          "norm": 0.7284,
-          "weighted": 0.2914
+          "norm": 0.8676,
+          "weighted": 0.3471
         },
         "F": {
           "raw": 13,
@@ -1387,8 +1285,8 @@
       "components": {
         "Q": {
           "raw": 0.43,
-          "norm": 0.5309,
-          "weighted": 0.2123
+          "norm": 0.6324,
+          "weighted": 0.2529
         },
         "F": {
           "raw": 32,
@@ -1421,8 +1319,8 @@
       "components": {
         "Q": {
           "raw": 0.65,
-          "norm": 0.8025,
-          "weighted": 0.321
+          "norm": 0.9559,
+          "weighted": 0.3824
         },
         "F": {
           "raw": 26,
@@ -1455,8 +1353,8 @@
       "components": {
         "Q": {
           "raw": 0.28,
-          "norm": 0.3457,
-          "weighted": 0.1383
+          "norm": 0.4118,
+          "weighted": 0.1647
         },
         "F": {
           "raw": 17,
@@ -1489,8 +1387,8 @@
       "components": {
         "Q": {
           "raw": 0.38,
-          "norm": 0.4691,
-          "weighted": 0.1877
+          "norm": 0.5588,
+          "weighted": 0.2235
         },
         "F": {
           "raw": 17,
@@ -1523,8 +1421,8 @@
       "components": {
         "Q": {
           "raw": 0.51,
-          "norm": 0.6296,
-          "weighted": 0.2519
+          "norm": 0.75,
+          "weighted": 0.3
         },
         "F": {
           "raw": 6,
@@ -1557,8 +1455,8 @@
       "components": {
         "Q": {
           "raw": 0.35,
-          "norm": 0.4321,
-          "weighted": 0.1728
+          "norm": 0.5147,
+          "weighted": 0.2059
         },
         "F": {
           "raw": 11,
@@ -1591,8 +1489,8 @@
       "components": {
         "Q": {
           "raw": 0.55,
-          "norm": 0.679,
-          "weighted": 0.2716
+          "norm": 0.8088,
+          "weighted": 0.3235
         },
         "F": {
           "raw": 11,
@@ -1625,8 +1523,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2469,
-          "weighted": 0.0988
+          "norm": 0.2941,
+          "weighted": 0.1176
         },
         "F": {
           "raw": 12,
@@ -1659,8 +1557,8 @@
       "components": {
         "Q": {
           "raw": 0.36,
-          "norm": 0.4444,
-          "weighted": 0.1778
+          "norm": 0.5294,
+          "weighted": 0.2118
         },
         "F": {
           "raw": 6,
@@ -1693,8 +1591,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2469,
-          "weighted": 0.0988
+          "norm": 0.2941,
+          "weighted": 0.1176
         },
         "F": {
           "raw": 17,
@@ -1727,8 +1625,8 @@
       "components": {
         "Q": {
           "raw": 0.23,
-          "norm": 0.284,
-          "weighted": 0.1136
+          "norm": 0.3382,
+          "weighted": 0.1353
         },
         "F": {
           "raw": 12,
@@ -1761,8 +1659,8 @@
       "components": {
         "Q": {
           "raw": 0.45,
-          "norm": 0.5556,
-          "weighted": 0.2222
+          "norm": 0.6618,
+          "weighted": 0.2647
         },
         "F": {
           "raw": 15,
@@ -1791,12 +1689,12 @@
       "channel": "infa_vikusya",
       "post_id": 10394,
       "score": 0.4578,
-      "tertile": "mid",
+      "tertile": "top",
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2469,
-          "weighted": 0.0988
+          "norm": 0.2941,
+          "weighted": 0.1176
         },
         "F": {
           "raw": 16,
@@ -1825,12 +1723,12 @@
       "channel": "infa_vikusya",
       "post_id": 10346,
       "score": 0.4544,
-      "tertile": "mid",
+      "tertile": "top",
       "components": {
         "Q": {
           "raw": 0.33,
-          "norm": 0.4074,
-          "weighted": 0.163
+          "norm": 0.4853,
+          "weighted": 0.1941
         },
         "F": {
           "raw": 48,
@@ -1859,12 +1757,12 @@
       "channel": "fpmi_mipt",
       "post_id": 1128,
       "score": 0.4446,
-      "tertile": "mid",
+      "tertile": "top",
       "components": {
         "Q": {
           "raw": 0.35,
-          "norm": 0.4321,
-          "weighted": 0.1728
+          "norm": 0.5147,
+          "weighted": 0.2059
         },
         "F": {
           "raw": 5,
@@ -1897,8 +1795,8 @@
       "components": {
         "Q": {
           "raw": 0.22,
-          "norm": 0.2716,
-          "weighted": 0.1086
+          "norm": 0.3235,
+          "weighted": 0.1294
         },
         "F": {
           "raw": 27,
@@ -1931,8 +1829,8 @@
       "components": {
         "Q": {
           "raw": 0.25,
-          "norm": 0.3086,
-          "weighted": 0.1235
+          "norm": 0.3676,
+          "weighted": 0.1471
         },
         "F": {
           "raw": 18,
@@ -1965,8 +1863,8 @@
       "components": {
         "Q": {
           "raw": 0.3,
-          "norm": 0.3704,
-          "weighted": 0.1481
+          "norm": 0.4412,
+          "weighted": 0.1765
         },
         "F": {
           "raw": 12,
@@ -1999,8 +1897,8 @@
       "components": {
         "Q": {
           "raw": 0.25,
-          "norm": 0.3086,
-          "weighted": 0.1235
+          "norm": 0.3676,
+          "weighted": 0.1471
         },
         "F": {
           "raw": 31,
@@ -2033,8 +1931,8 @@
       "components": {
         "Q": {
           "raw": 0.3,
-          "norm": 0.3704,
-          "weighted": 0.1481
+          "norm": 0.4412,
+          "weighted": 0.1765
         },
         "F": {
           "raw": 7,
@@ -2067,8 +1965,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2469,
-          "weighted": 0.0988
+          "norm": 0.2941,
+          "weighted": 0.1176
         },
         "F": {
           "raw": 7,
@@ -2101,8 +1999,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1235,
-          "weighted": 0.0494
+          "norm": 0.1471,
+          "weighted": 0.0588
         },
         "F": {
           "raw": 9,
@@ -2135,8 +2033,8 @@
       "components": {
         "Q": {
           "raw": 0.35,
-          "norm": 0.4321,
-          "weighted": 0.1728
+          "norm": 0.5147,
+          "weighted": 0.2059
         },
         "F": {
           "raw": 9,
@@ -2169,8 +2067,8 @@
       "components": {
         "Q": {
           "raw": 0.16,
-          "norm": 0.1975,
-          "weighted": 0.079
+          "norm": 0.2353,
+          "weighted": 0.0941
         },
         "F": {
           "raw": 9,
@@ -2203,8 +2101,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2469,
-          "weighted": 0.0988
+          "norm": 0.2941,
+          "weighted": 0.1176
         },
         "F": {
           "raw": 6,
@@ -2237,8 +2135,8 @@
       "components": {
         "Q": {
           "raw": 0.17,
-          "norm": 0.2099,
-          "weighted": 0.084
+          "norm": 0.25,
+          "weighted": 0.1
         },
         "F": {
           "raw": 9,
@@ -2271,8 +2169,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2469,
-          "weighted": 0.0988
+          "norm": 0.2941,
+          "weighted": 0.1176
         },
         "F": {
           "raw": 6,
@@ -2305,8 +2203,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2469,
-          "weighted": 0.0988
+          "norm": 0.2941,
+          "weighted": 0.1176
         },
         "F": {
           "raw": 6,
@@ -2339,8 +2237,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2469,
-          "weighted": 0.0988
+          "norm": 0.2941,
+          "weighted": 0.1176
         },
         "F": {
           "raw": 7,
@@ -2373,8 +2271,8 @@
       "components": {
         "Q": {
           "raw": 0.23,
-          "norm": 0.284,
-          "weighted": 0.1136
+          "norm": 0.3382,
+          "weighted": 0.1353
         },
         "F": {
           "raw": 18,
@@ -2407,8 +2305,8 @@
       "components": {
         "Q": {
           "raw": 0.18,
-          "norm": 0.2222,
-          "weighted": 0.0889
+          "norm": 0.2647,
+          "weighted": 0.1059
         },
         "F": {
           "raw": 13,
@@ -2441,8 +2339,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1235,
-          "weighted": 0.0494
+          "norm": 0.1471,
+          "weighted": 0.0588
         },
         "F": {
           "raw": 5,
@@ -2475,8 +2373,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2469,
-          "weighted": 0.0988
+          "norm": 0.2941,
+          "weighted": 0.1176
         },
         "F": {
           "raw": 38,
@@ -2509,8 +2407,8 @@
       "components": {
         "Q": {
           "raw": 0.13,
-          "norm": 0.1605,
-          "weighted": 0.0642
+          "norm": 0.1912,
+          "weighted": 0.0765
         },
         "F": {
           "raw": 6,
@@ -2543,8 +2441,8 @@
       "components": {
         "Q": {
           "raw": 0.15,
-          "norm": 0.1852,
-          "weighted": 0.0741
+          "norm": 0.2206,
+          "weighted": 0.0882
         },
         "F": {
           "raw": 9,
@@ -2577,8 +2475,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2469,
-          "weighted": 0.0988
+          "norm": 0.2941,
+          "weighted": 0.1176
         },
         "F": {
           "raw": 10,
@@ -2611,8 +2509,8 @@
       "components": {
         "Q": {
           "raw": 0.25,
-          "norm": 0.3086,
-          "weighted": 0.1235
+          "norm": 0.3676,
+          "weighted": 0.1471
         },
         "F": {
           "raw": 9,
@@ -2645,8 +2543,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1235,
-          "weighted": 0.0494
+          "norm": 0.1471,
+          "weighted": 0.0588
         },
         "F": {
           "raw": 8,
@@ -2679,8 +2577,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2469,
-          "weighted": 0.0988
+          "norm": 0.2941,
+          "weighted": 0.1176
         },
         "F": {
           "raw": 5,
@@ -2713,8 +2611,8 @@
       "components": {
         "Q": {
           "raw": 0.31,
-          "norm": 0.3827,
-          "weighted": 0.1531
+          "norm": 0.4559,
+          "weighted": 0.1824
         },
         "F": {
           "raw": 8,
@@ -2739,6 +2637,40 @@
       "keyword": "ЕГЭ"
     },
     {
+      "id": "plugar_inf_4632",
+      "channel": "plugar_inf",
+      "post_id": 4632,
+      "score": 0.3346,
+      "tertile": "mid",
+      "components": {
+        "Q": {
+          "raw": 0.35,
+          "norm": 0.5147,
+          "weighted": 0.2059
+        },
+        "F": {
+          "raw": 7,
+          "norm": 0.0686,
+          "weighted": 0.0206
+        },
+        "R": {
+          "raw_days_ago": 1,
+          "norm": 0.6667,
+          "weighted": 0.1333
+        },
+        "V": {
+          "raw": 558,
+          "norm": 0.0932,
+          "weighted": 0.0093
+        }
+      },
+      "text": "Разбор 7 задания (Урок #2) | ЕГЭ-2027 по информатике\n\nVK: https://vkvideo.ru/video-194554202_456240068\nYouTube: https://youtu.be/YJNmPKtQYaA\nRutube: https://rutube.ru/video/5caa1cf36cd7009ccd982eceec6d0cc3/",
+      "link": "https://t.me/plugar_inf/4632",
+      "date": "2026-12-15T14:25:48+00:00",
+      "reason": "Очень свежий пост (сегодня/вчера) | Высокая вовлечённость (много репостов) | Много просмотров",
+      "keyword": "ЕГЭ"
+    },
+    {
       "id": "pro100ege68_1300",
       "channel": "pro100ege68",
       "post_id": 1300,
@@ -2747,8 +2679,8 @@
       "components": {
         "Q": {
           "raw": 0.3,
-          "norm": 0.3704,
-          "weighted": 0.1481
+          "norm": 0.4412,
+          "weighted": 0.1765
         },
         "F": {
           "raw": 21,
@@ -2781,8 +2713,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1235,
-          "weighted": 0.0494
+          "norm": 0.1471,
+          "weighted": 0.0588
         },
         "F": {
           "raw": 6,
@@ -2815,8 +2747,8 @@
       "components": {
         "Q": {
           "raw": 0.15,
-          "norm": 0.1852,
-          "weighted": 0.0741
+          "norm": 0.2206,
+          "weighted": 0.0882
         },
         "F": {
           "raw": 5,
@@ -2849,8 +2781,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1235,
-          "weighted": 0.0494
+          "norm": 0.1471,
+          "weighted": 0.0588
         },
         "F": {
           "raw": 7,
@@ -2875,6 +2807,40 @@
       "keyword": "ЕГЭ"
     },
     {
+      "id": "plugar_inf_4633",
+      "channel": "plugar_inf",
+      "post_id": 4633,
+      "score": 0.3278,
+      "tertile": "mid",
+      "components": {
+        "Q": {
+          "raw": 0.35,
+          "norm": 0.5147,
+          "weighted": 0.2059
+        },
+        "F": {
+          "raw": 6,
+          "norm": 0.0588,
+          "weighted": 0.0176
+        },
+        "R": {
+          "raw_days_ago": 1,
+          "norm": 0.6667,
+          "weighted": 0.1333
+        },
+        "V": {
+          "raw": 335,
+          "norm": 0.056,
+          "weighted": 0.0056
+        }
+      },
+      "text": "Разбор 7 задания (Урок #3) | ЕГЭ-2027 по информатике\n\nVK: https://vkvideo.ru/video-194554202_456240069\nYouTube: https://youtu.be/fSyEQX8og5Y\nRutube: https://rutube.ru/video/4af53dbba5021ceaabc24f20bec2f0b2/",
+      "link": "https://t.me/plugar_inf/4633",
+      "date": "2026-12-16T09:00:36+00:00",
+      "reason": "Очень свежий пост (сегодня/вчера) | Высокая вовлечённость (много репостов) | Много просмотров",
+      "keyword": "ЕГЭ"
+    },
+    {
       "id": "kdrshov_4857",
       "channel": "kdrshov",
       "post_id": 4857,
@@ -2883,8 +2849,8 @@
       "components": {
         "Q": {
           "raw": 0.17,
-          "norm": 0.2099,
-          "weighted": 0.084
+          "norm": 0.25,
+          "weighted": 0.1
         },
         "F": {
           "raw": 6,
@@ -2917,8 +2883,8 @@
       "components": {
         "Q": {
           "raw": 0.25,
-          "norm": 0.3086,
-          "weighted": 0.1235
+          "norm": 0.3676,
+          "weighted": 0.1471
         },
         "F": {
           "raw": 5,
@@ -2951,8 +2917,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1235,
-          "weighted": 0.0494
+          "norm": 0.1471,
+          "weighted": 0.0588
         },
         "F": {
           "raw": 5,
@@ -2985,8 +2951,8 @@
       "components": {
         "Q": {
           "raw": 0.17,
-          "norm": 0.2099,
-          "weighted": 0.084
+          "norm": 0.25,
+          "weighted": 0.1
         },
         "F": {
           "raw": 13,
@@ -3019,8 +2985,8 @@
       "components": {
         "Q": {
           "raw": 0.29,
-          "norm": 0.358,
-          "weighted": 0.1432
+          "norm": 0.4265,
+          "weighted": 0.1706
         },
         "F": {
           "raw": 10,
@@ -3053,8 +3019,8 @@
       "components": {
         "Q": {
           "raw": 0.16,
-          "norm": 0.1975,
-          "weighted": 0.079
+          "norm": 0.2353,
+          "weighted": 0.0941
         },
         "F": {
           "raw": 5,
@@ -3087,8 +3053,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1235,
-          "weighted": 0.0494
+          "norm": 0.1471,
+          "weighted": 0.0588
         },
         "F": {
           "raw": 8,
@@ -3121,8 +3087,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1235,
-          "weighted": 0.0494
+          "norm": 0.1471,
+          "weighted": 0.0588
         },
         "F": {
           "raw": 6,
@@ -3155,8 +3121,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2469,
-          "weighted": 0.0988
+          "norm": 0.2941,
+          "weighted": 0.1176
         },
         "F": {
           "raw": 5,
@@ -3189,8 +3155,8 @@
       "components": {
         "Q": {
           "raw": 0.13,
-          "norm": 0.1605,
-          "weighted": 0.0642
+          "norm": 0.1912,
+          "weighted": 0.0765
         },
         "F": {
           "raw": 5,
@@ -3223,8 +3189,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1235,
-          "weighted": 0.0494
+          "norm": 0.1471,
+          "weighted": 0.0588
         },
         "F": {
           "raw": 9,
@@ -3257,8 +3223,8 @@
       "components": {
         "Q": {
           "raw": 0.19,
-          "norm": 0.2346,
-          "weighted": 0.0938
+          "norm": 0.2794,
+          "weighted": 0.1118
         },
         "F": {
           "raw": 6,
@@ -3291,8 +3257,8 @@
       "components": {
         "Q": {
           "raw": 0.25,
-          "norm": 0.3086,
-          "weighted": 0.1235
+          "norm": 0.3676,
+          "weighted": 0.1471
         },
         "F": {
           "raw": 5,
@@ -3325,8 +3291,8 @@
       "components": {
         "Q": {
           "raw": 0.29,
-          "norm": 0.358,
-          "weighted": 0.1432
+          "norm": 0.4265,
+          "weighted": 0.1706
         },
         "F": {
           "raw": 13,
@@ -3359,8 +3325,8 @@
       "components": {
         "Q": {
           "raw": 0.16,
-          "norm": 0.1975,
-          "weighted": 0.079
+          "norm": 0.2353,
+          "weighted": 0.0941
         },
         "F": {
           "raw": 5,
@@ -3393,8 +3359,8 @@
       "components": {
         "Q": {
           "raw": 0.25,
-          "norm": 0.3086,
-          "weighted": 0.1235
+          "norm": 0.3676,
+          "weighted": 0.1471
         },
         "F": {
           "raw": 13,
@@ -3427,8 +3393,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2469,
-          "weighted": 0.0988
+          "norm": 0.2941,
+          "weighted": 0.1176
         },
         "F": {
           "raw": 5,
@@ -3461,8 +3427,8 @@
       "components": {
         "Q": {
           "raw": 0.32,
-          "norm": 0.3951,
-          "weighted": 0.158
+          "norm": 0.4706,
+          "weighted": 0.1882
         },
         "F": {
           "raw": 19,
@@ -3495,8 +3461,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1235,
-          "weighted": 0.0494
+          "norm": 0.1471,
+          "weighted": 0.0588
         },
         "F": {
           "raw": 8,
@@ -3529,8 +3495,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1235,
-          "weighted": 0.0494
+          "norm": 0.1471,
+          "weighted": 0.0588
         },
         "F": {
           "raw": 5,
@@ -3559,12 +3525,12 @@
       "channel": "flash_ege",
       "post_id": 15901,
       "score": 0.2927,
-      "tertile": "bot",
+      "tertile": "mid",
       "components": {
         "Q": {
           "raw": 0.28,
-          "norm": 0.3457,
-          "weighted": 0.1383
+          "norm": 0.4118,
+          "weighted": 0.1647
         },
         "F": {
           "raw": 7,
@@ -3593,12 +3559,12 @@
       "channel": "informatik_bu",
       "post_id": 7476,
       "score": 0.2921,
-      "tertile": "bot",
+      "tertile": "mid",
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2469,
-          "weighted": 0.0988
+          "norm": 0.2941,
+          "weighted": 0.1176
         },
         "F": {
           "raw": 6,
@@ -3631,8 +3597,8 @@
       "components": {
         "Q": {
           "raw": 0.13,
-          "norm": 0.1605,
-          "weighted": 0.0642
+          "norm": 0.1912,
+          "weighted": 0.0765
         },
         "F": {
           "raw": 6,
@@ -3665,8 +3631,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1235,
-          "weighted": 0.0494
+          "norm": 0.1471,
+          "weighted": 0.0588
         },
         "F": {
           "raw": 6,
@@ -3699,8 +3665,8 @@
       "components": {
         "Q": {
           "raw": 0.05,
-          "norm": 0.0617,
-          "weighted": 0.0247
+          "norm": 0.0735,
+          "weighted": 0.0294
         },
         "F": {
           "raw": 8,
@@ -3733,8 +3699,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1235,
-          "weighted": 0.0494
+          "norm": 0.1471,
+          "weighted": 0.0588
         },
         "F": {
           "raw": 6,
@@ -3759,6 +3725,40 @@
       "keyword": "ЕГЭ"
     },
     {
+      "id": "informatik_bu_8090",
+      "channel": "informatik_bu",
+      "post_id": 8090,
+      "score": 0.2821,
+      "tertile": "bot",
+      "components": {
+        "Q": {
+          "raw": 0.1,
+          "norm": 0.1471,
+          "weighted": 0.0588
+        },
+        "F": {
+          "raw": 5,
+          "norm": 0.049,
+          "weighted": 0.0147
+        },
+        "R": {
+          "raw_days_ago": 0,
+          "norm": 1.0,
+          "weighted": 0.2
+        },
+        "V": {
+          "raw": 1062,
+          "norm": 0.1774,
+          "weighted": 0.0177
+        }
+      },
+      "text": "Через 30 минут стартует разбор пробника. \n\n✏ [Смотреть на платформе](https://3.shkolkovo.online/my/course/10852/materials/lesson/46376?utm_source=tg&utm_campaign=informatik_bu).",
+      "link": "https://t.me/informatik_bu/8090",
+      "date": "2026-12-16T13:35:04+00:00",
+      "reason": "Очень свежий пост (сегодня/вчера) | Хорошая вовлечённость | Много просмотров",
+      "keyword": "разбор"
+    },
+    {
       "id": "kdrshov_4673",
       "channel": "kdrshov",
       "post_id": 4673,
@@ -3767,8 +3767,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2469,
-          "weighted": 0.0988
+          "norm": 0.2941,
+          "weighted": 0.1176
         },
         "F": {
           "raw": 7,
@@ -3801,8 +3801,8 @@
       "components": {
         "Q": {
           "raw": 0.08,
-          "norm": 0.0988,
-          "weighted": 0.0395
+          "norm": 0.1176,
+          "weighted": 0.0471
         },
         "F": {
           "raw": 6,
@@ -3835,8 +3835,8 @@
       "components": {
         "Q": {
           "raw": 0.05,
-          "norm": 0.0617,
-          "weighted": 0.0247
+          "norm": 0.0735,
+          "weighted": 0.0294
         },
         "F": {
           "raw": 8,
@@ -3869,8 +3869,8 @@
       "components": {
         "Q": {
           "raw": 0.26,
-          "norm": 0.321,
-          "weighted": 0.1284
+          "norm": 0.3824,
+          "weighted": 0.1529
         },
         "F": {
           "raw": 7,
@@ -3903,8 +3903,8 @@
       "components": {
         "Q": {
           "raw": 0.16,
-          "norm": 0.1975,
-          "weighted": 0.079
+          "norm": 0.2353,
+          "weighted": 0.0941
         },
         "F": {
           "raw": 6,
@@ -3937,8 +3937,8 @@
       "components": {
         "Q": {
           "raw": 0.13,
-          "norm": 0.1605,
-          "weighted": 0.0642
+          "norm": 0.1912,
+          "weighted": 0.0765
         },
         "F": {
           "raw": 5,
@@ -3971,8 +3971,8 @@
       "components": {
         "Q": {
           "raw": 0.05,
-          "norm": 0.0617,
-          "weighted": 0.0247
+          "norm": 0.0735,
+          "weighted": 0.0294
         },
         "F": {
           "raw": 5,
@@ -4005,8 +4005,8 @@
       "components": {
         "Q": {
           "raw": 0.08,
-          "norm": 0.0988,
-          "weighted": 0.0395
+          "norm": 0.1176,
+          "weighted": 0.0471
         },
         "F": {
           "raw": 6,
@@ -4039,8 +4039,8 @@
       "components": {
         "Q": {
           "raw": 0.07,
-          "norm": 0.0864,
-          "weighted": 0.0346
+          "norm": 0.1029,
+          "weighted": 0.0412
         },
         "F": {
           "raw": 5,
@@ -4073,8 +4073,8 @@
       "components": {
         "Q": {
           "raw": 0.16,
-          "norm": 0.1975,
-          "weighted": 0.079
+          "norm": 0.2353,
+          "weighted": 0.0941
         },
         "F": {
           "raw": 5,
@@ -4099,6 +4099,40 @@
       "keyword": "ЕГЭ"
     },
     {
+      "id": "infa_vikusya_10627",
+      "channel": "infa_vikusya",
+      "post_id": 10627,
+      "score": 0.2657,
+      "tertile": "bot",
+      "components": {
+        "Q": {
+          "raw": 0.08,
+          "norm": 0.1176,
+          "weighted": 0.0471
+        },
+        "F": {
+          "raw": 8,
+          "norm": 0.0784,
+          "weighted": 0.0235
+        },
+        "R": {
+          "raw_days_ago": 1,
+          "norm": 0.6667,
+          "weighted": 0.1333
+        },
+        "V": {
+          "raw": 3865,
+          "norm": 0.6457,
+          "weighted": 0.0646
+        }
+      },
+      "text": "кто вышел с апробации: напишите ваши задания, очень нужно для полного разбора 🙏",
+      "link": "https://t.me/infa_vikusya/10627",
+      "date": "2026-12-16T08:51:01+00:00",
+      "reason": "Очень свежий пост (сегодня/вчера) | Хорошая вовлечённость | Много просмотров",
+      "keyword": "разбор"
+    },
+    {
       "id": "infa_vikusya_10585",
       "channel": "infa_vikusya",
       "post_id": 10585,
@@ -4107,8 +4141,8 @@
       "components": {
         "Q": {
           "raw": 0.32,
-          "norm": 0.3951,
-          "weighted": 0.158
+          "norm": 0.4706,
+          "weighted": 0.1882
         },
         "F": {
           "raw": 40,
@@ -4141,8 +4175,8 @@
       "components": {
         "Q": {
           "raw": 0.36,
-          "norm": 0.4444,
-          "weighted": 0.1778
+          "norm": 0.5294,
+          "weighted": 0.2118
         },
         "F": {
           "raw": 10,
@@ -4175,8 +4209,8 @@
       "components": {
         "Q": {
           "raw": 0.05,
-          "norm": 0.0617,
-          "weighted": 0.0247
+          "norm": 0.0735,
+          "weighted": 0.0294
         },
         "F": {
           "raw": 6,
@@ -4209,8 +4243,8 @@
       "components": {
         "Q": {
           "raw": 0.07,
-          "norm": 0.0864,
-          "weighted": 0.0346
+          "norm": 0.1029,
+          "weighted": 0.0412
         },
         "F": {
           "raw": 7,
@@ -4243,8 +4277,8 @@
       "components": {
         "Q": {
           "raw": 0.08,
-          "norm": 0.0988,
-          "weighted": 0.0395
+          "norm": 0.1176,
+          "weighted": 0.0471
         },
         "F": {
           "raw": 9,
@@ -4277,8 +4311,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1235,
-          "weighted": 0.0494
+          "norm": 0.1471,
+          "weighted": 0.0588
         },
         "F": {
           "raw": 5,
@@ -4311,8 +4345,8 @@
       "components": {
         "Q": {
           "raw": 0.43,
-          "norm": 0.5309,
-          "weighted": 0.2123
+          "norm": 0.6324,
+          "weighted": 0.2529
         },
         "F": {
           "raw": 9,
@@ -4345,8 +4379,8 @@
       "components": {
         "Q": {
           "raw": 0.23,
-          "norm": 0.284,
-          "weighted": 0.1136
+          "norm": 0.3382,
+          "weighted": 0.1353
         },
         "F": {
           "raw": 5,
@@ -4379,8 +4413,8 @@
       "components": {
         "Q": {
           "raw": 0.13,
-          "norm": 0.1605,
-          "weighted": 0.0642
+          "norm": 0.1912,
+          "weighted": 0.0765
         },
         "F": {
           "raw": 9,
@@ -4413,8 +4447,8 @@
       "components": {
         "Q": {
           "raw": 0.08,
-          "norm": 0.0988,
-          "weighted": 0.0395
+          "norm": 0.1176,
+          "weighted": 0.0471
         },
         "F": {
           "raw": 5,
@@ -4447,8 +4481,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1235,
-          "weighted": 0.0494
+          "norm": 0.1471,
+          "weighted": 0.0588
         },
         "F": {
           "raw": 7,
@@ -4481,8 +4515,8 @@
       "components": {
         "Q": {
           "raw": 0.13,
-          "norm": 0.1605,
-          "weighted": 0.0642
+          "norm": 0.1912,
+          "weighted": 0.0765
         },
         "F": {
           "raw": 5,
@@ -4515,8 +4549,8 @@
       "components": {
         "Q": {
           "raw": 0.07,
-          "norm": 0.0864,
-          "weighted": 0.0346
+          "norm": 0.1029,
+          "weighted": 0.0412
         },
         "F": {
           "raw": 6,
@@ -4549,8 +4583,8 @@
       "components": {
         "Q": {
           "raw": 0.28,
-          "norm": 0.3457,
-          "weighted": 0.1383
+          "norm": 0.4118,
+          "weighted": 0.1647
         },
         "F": {
           "raw": 5,
@@ -4583,8 +4617,8 @@
       "components": {
         "Q": {
           "raw": 0.05,
-          "norm": 0.0617,
-          "weighted": 0.0247
+          "norm": 0.0735,
+          "weighted": 0.0294
         },
         "F": {
           "raw": 5,
@@ -4617,8 +4651,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2469,
-          "weighted": 0.0988
+          "norm": 0.2941,
+          "weighted": 0.1176
         },
         "F": {
           "raw": 5,
@@ -4651,8 +4685,8 @@
       "components": {
         "Q": {
           "raw": 0.13,
-          "norm": 0.1605,
-          "weighted": 0.0642
+          "norm": 0.1912,
+          "weighted": 0.0765
         },
         "F": {
           "raw": 5,
@@ -4685,8 +4719,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1235,
-          "weighted": 0.0494
+          "norm": 0.1471,
+          "weighted": 0.0588
         },
         "F": {
           "raw": 5,
@@ -4719,8 +4753,8 @@
       "components": {
         "Q": {
           "raw": 0.22,
-          "norm": 0.2716,
-          "weighted": 0.1086
+          "norm": 0.3235,
+          "weighted": 0.1294
         },
         "F": {
           "raw": 5,
@@ -4753,8 +4787,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1235,
-          "weighted": 0.0494
+          "norm": 0.1471,
+          "weighted": 0.0588
         },
         "F": {
           "raw": 5,
@@ -4787,8 +4821,8 @@
       "components": {
         "Q": {
           "raw": 0.25,
-          "norm": 0.3086,
-          "weighted": 0.1235
+          "norm": 0.3676,
+          "weighted": 0.1471
         },
         "F": {
           "raw": 5,
@@ -4821,8 +4855,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1235,
-          "weighted": 0.0494
+          "norm": 0.1471,
+          "weighted": 0.0588
         },
         "F": {
           "raw": 5,
@@ -4855,8 +4889,8 @@
       "components": {
         "Q": {
           "raw": 0.13,
-          "norm": 0.1605,
-          "weighted": 0.0642
+          "norm": 0.1912,
+          "weighted": 0.0765
         },
         "F": {
           "raw": 9,
@@ -4889,8 +4923,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2469,
-          "weighted": 0.0988
+          "norm": 0.2941,
+          "weighted": 0.1176
         },
         "F": {
           "raw": 6,
@@ -4923,8 +4957,8 @@
       "components": {
         "Q": {
           "raw": 0.25,
-          "norm": 0.3086,
-          "weighted": 0.1235
+          "norm": 0.3676,
+          "weighted": 0.1471
         },
         "F": {
           "raw": 5,
@@ -4957,8 +4991,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1235,
-          "weighted": 0.0494
+          "norm": 0.1471,
+          "weighted": 0.0588
         },
         "F": {
           "raw": 5,
@@ -4991,8 +5025,8 @@
       "components": {
         "Q": {
           "raw": 0.08,
-          "norm": 0.0988,
-          "weighted": 0.0395
+          "norm": 0.1176,
+          "weighted": 0.0471
         },
         "F": {
           "raw": 5,
@@ -5025,8 +5059,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1235,
-          "weighted": 0.0494
+          "norm": 0.1471,
+          "weighted": 0.0588
         },
         "F": {
           "raw": 6,
@@ -5059,8 +5093,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2469,
-          "weighted": 0.0988
+          "norm": 0.2941,
+          "weighted": 0.1176
         },
         "F": {
           "raw": 10,
@@ -5093,8 +5127,8 @@
       "components": {
         "Q": {
           "raw": 0.16,
-          "norm": 0.1975,
-          "weighted": 0.079
+          "norm": 0.2353,
+          "weighted": 0.0941
         },
         "F": {
           "raw": 9,
@@ -5127,8 +5161,8 @@
       "components": {
         "Q": {
           "raw": 0.08,
-          "norm": 0.0988,
-          "weighted": 0.0395
+          "norm": 0.1176,
+          "weighted": 0.0471
         },
         "F": {
           "raw": 5,
@@ -5161,8 +5195,8 @@
       "components": {
         "Q": {
           "raw": 0.05,
-          "norm": 0.0617,
-          "weighted": 0.0247
+          "norm": 0.0735,
+          "weighted": 0.0294
         },
         "F": {
           "raw": 5,
@@ -5195,8 +5229,8 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1235,
-          "weighted": 0.0494
+          "norm": 0.1471,
+          "weighted": 0.0588
         },
         "F": {
           "raw": 7,
@@ -5229,8 +5263,8 @@
       "components": {
         "Q": {
           "raw": 0.26,
-          "norm": 0.321,
-          "weighted": 0.1284
+          "norm": 0.3824,
+          "weighted": 0.1529
         },
         "F": {
           "raw": 9,
@@ -5263,8 +5297,8 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2469,
-          "weighted": 0.0988
+          "norm": 0.2941,
+          "weighted": 0.1176
         },
         "F": {
           "raw": 5,
@@ -5297,8 +5331,8 @@
       "components": {
         "Q": {
           "raw": 0.05,
-          "norm": 0.0617,
-          "weighted": 0.0247
+          "norm": 0.0735,
+          "weighted": 0.0294
         },
         "F": {
           "raw": 7,
@@ -5331,8 +5365,8 @@
       "components": {
         "Q": {
           "raw": 0.05,
-          "norm": 0.0617,
-          "weighted": 0.0247
+          "norm": 0.0735,
+          "weighted": 0.0294
         },
         "F": {
           "raw": 5,
