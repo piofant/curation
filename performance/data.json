@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-19T10:05:31.204268+00:00",
-  "total_posts": 1092,
-  "total_posts_all": 2317,
+  "generated_at": "2026-12-20T10:05:30.513616+00:00",
+  "total_posts": 1094,
+  "total_posts_all": 2319,
   "date_range": {
     "min": "2026-02-12",
-    "max": "2026-12-18"
+    "max": "2026-12-19"
   },
   "date_range_all": {
     "min": "2025-02-01",
-    "max": "2026-12-18"
+    "max": "2026-12-19"
   },
   "curation_start": "2026-02-12",
   "top_channels": [
     {
       "channel": "profimatika_Inf",
       "posts": 17,
-      "mean_err": 17.75,
+      "mean_err": 17.69,
       "median_err": 13.01,
-      "mean_forwards": 17.47,
+      "mean_forwards": 17.65,
       "platform": "telegram"
     },
     {
       "channel": "kaspersky_ege",
       "posts": 3,
-      "mean_err": 17.23,
+      "mean_err": 17.19,
       "median_err": 17.28,
       "mean_forwards": 19.0,
       "platform": "telegram"
@@ -31,23 +31,23 @@
     {
       "channel": "vk_142628541",
       "posts": 5,
-      "mean_err": 16.68,
-      "median_err": 16.96,
+      "mean_err": 16.58,
+      "median_err": 16.95,
       "mean_forwards": 23.4,
       "platform": "vk"
     },
     {
       "channel": "flash_ege",
-      "posts": 49,
-      "mean_err": 16.58,
-      "median_err": 13.0,
-      "mean_forwards": 22.55,
+      "posts": 50,
+      "mean_err": 16.21,
+      "median_err": 12.92,
+      "mean_forwards": 22.1,
       "platform": "telegram"
     },
     {
       "channel": "kdrshov",
       "posts": 13,
-      "mean_err": 16.11,
+      "mean_err": 16.04,
       "median_err": 14.97,
       "mean_forwards": 18.69,
       "platform": "telegram"
@@ -72,7 +72,7 @@
       "channel": "korshunov_school",
       "posts": 13,
       "mean_err": 12.66,
-      "median_err": 14.2,
+      "median_err": 14.19,
       "mean_forwards": 20.31,
       "platform": "telegram"
     },
@@ -87,15 +87,15 @@
     {
       "channel": "vk_205865487",
       "posts": 44,
-      "mean_err": 10.71,
+      "mean_err": 10.7,
       "median_err": 8.46,
-      "mean_forwards": 11.86,
+      "mean_forwards": 11.89,
       "platform": "vk"
     },
     {
       "channel": "infkege",
       "posts": 33,
-      "mean_err": 10.71,
+      "mean_err": 10.7,
       "median_err": 10.87,
       "mean_forwards": 13.39,
       "platform": "telegram"
@@ -103,8 +103,8 @@
     {
       "channel": "vk_205997912",
       "posts": 88,
-      "mean_err": 10.0,
-      "median_err": 8.74,
+      "mean_err": 9.96,
+      "median_err": 8.37,
       "mean_forwards": 14.1,
       "platform": "vk"
     }
@@ -112,37 +112,37 @@
   "by_day_of_week": [
     {
       "day": "Пн",
-      "mean_err": 10.19,
+      "mean_err": 10.17,
       "n": 148
     },
     {
       "day": "Вт",
-      "mean_err": 11.3,
+      "mean_err": 11.31,
       "n": 155
     },
     {
       "day": "Ср",
-      "mean_err": 8.02,
+      "mean_err": 8.0,
       "n": 188
     },
     {
       "day": "Чт",
-      "mean_err": 9.45,
+      "mean_err": 9.44,
       "n": 139
     },
     {
       "day": "Пт",
-      "mean_err": 10.34,
+      "mean_err": 10.25,
       "n": 223
     },
     {
       "day": "Сб",
-      "mean_err": 10.04,
-      "n": 130
+      "mean_err": 9.91,
+      "n": 132
     },
     {
       "day": "Вс",
-      "mean_err": 13.82,
+      "mean_err": 13.79,
       "n": 109
     }
   ],
@@ -169,7 +169,7 @@
     },
     {
       "hour": 4,
-      "mean_err": 4.88,
+      "mean_err": 4.82,
       "n": 9
     },
     {
@@ -194,23 +194,23 @@
     },
     {
       "hour": 9,
-      "mean_err": 6.66,
+      "mean_err": 6.64,
       "n": 57
     },
     {
       "hour": 10,
-      "mean_err": 12.61,
+      "mean_err": 12.49,
       "n": 137
     },
     {
       "hour": 11,
-      "mean_err": 14.41,
+      "mean_err": 14.38,
       "n": 138
     },
     {
       "hour": 12,
-      "mean_err": 9.03,
-      "n": 164
+      "mean_err": 8.96,
+      "n": 165
     },
     {
       "hour": 13,
@@ -219,37 +219,37 @@
     },
     {
       "hour": 14,
-      "mean_err": 9.56,
-      "n": 91
+      "mean_err": 9.46,
+      "n": 92
     },
     {
       "hour": 15,
-      "mean_err": 7.96,
+      "mean_err": 7.94,
       "n": 60
     },
     {
       "hour": 16,
-      "mean_err": 5.44,
+      "mean_err": 5.42,
       "n": 51
     },
     {
       "hour": 17,
-      "mean_err": 9.48,
+      "mean_err": 9.44,
       "n": 36
     },
     {
       "hour": 18,
-      "mean_err": 8.26,
+      "mean_err": 8.24,
       "n": 19
     },
     {
       "hour": 19,
-      "mean_err": 10.26,
+      "mean_err": 10.21,
       "n": 9
     },
     {
       "hour": 20,
-      "mean_err": 13.3,
+      "mean_err": 13.29,
       "n": 11
     },
     {
@@ -259,7 +259,7 @@
     },
     {
       "hour": 22,
-      "mean_err": 9.47,
+      "mean_err": 9.28,
       "n": 1
     },
     {
@@ -272,50 +272,50 @@
     {
       "platform": "Курация (TG-источник)",
       "group": "cur",
-      "posts": 240,
-      "mean_err": 13.63,
-      "median_err": 11.2
+      "posts": 241,
+      "mean_err": 13.55,
+      "median_err": 11.11
     },
     {
       "platform": "Без источника",
       "group": "none",
       "posts": 442,
-      "mean_err": 10.39,
+      "mean_err": 10.35,
       "median_err": 7.06
     },
     {
       "platform": "VK-репосты",
       "group": "vk",
-      "posts": 410,
-      "mean_err": 8.13,
-      "median_err": 6.7
+      "posts": 411,
+      "mean_err": 8.1,
+      "median_err": 6.68
     }
   ],
   "by_text_length": [
     {
       "length": "short",
       "posts": 437,
-      "mean_err": 10.39
+      "mean_err": 10.34
     },
     {
       "length": "medium",
-      "posts": 294,
-      "mean_err": 10.7
+      "posts": 295,
+      "mean_err": 10.65
     },
     {
       "length": "long",
-      "posts": 361,
-      "mean_err": 9.73
+      "posts": 362,
+      "mean_err": 9.69
     }
   ],
   "err_histogram": [
     {
       "bin": "0–2",
-      "n": 155
+      "n": 156
     },
     {
       "bin": "2–5",
-      "n": 205
+      "n": 209
     },
     {
       "bin": "5–8",
@@ -323,11 +323,11 @@
     },
     {
       "bin": "8–12",
-      "n": 199
+      "n": 195
     },
     {
       "bin": "12–18",
-      "n": 160
+      "n": 161
     },
     {
       "bin": "18–25",
@@ -335,83 +335,83 @@
     },
     {
       "bin": "25–40",
-      "n": 46
+      "n": 47
     },
     {
       "bin": "40–100",
-      "n": 27
+      "n": 26
     }
   ],
   "top_forwarded": [
     {
       "date": "2026-06-11",
       "source": null,
-      "views": 2244,
+      "views": 2245,
       "forwards": 149,
-      "err": 66.4,
+      "err": 66.37,
       "text": "[Медиа без текста]",
       "link": "https://t.me/kompege/8574"
     },
     {
       "date": "2026-06-11",
       "source": "infa_vikusya",
-      "views": 2180,
+      "views": 2181,
       "forwards": 133,
-      "err": 61.01,
+      "err": 60.98,
       "text": "ПРОГНОЗ ВАРИАНТА ЕГЭ по Информатике 2026  небольшое виденье того, что может вас ожидать. в целом надеюсь будет не сложно, не гроб. а так каждый год почти на экз",
       "link": "https://t.me/kompege/8573"
     },
     {
       "date": "2026-02-28",
       "source": "flash_ege",
-      "views": 2872,
+      "views": 2875,
       "forwards": 114,
-      "err": 39.69,
+      "err": 39.65,
       "text": "⚡⚡⚡ ВНИМАНИЕ! Собрал для вас большую подборку вебов и видео по заданиям №1–№23 из ЕГЭ по информатике!  [1) Разбор всех типов заданий Реального ЕГЭ 2025](https:/",
       "link": "https://t.me/kompege/8102"
     },
     {
       "date": "2026-05-02",
       "source": "infa_vikusya",
-      "views": 2286,
+      "views": 2288,
       "forwards": 110,
-      "err": 48.12,
+      "err": 48.08,
       "text": "ШПАРГАЛКА для ЕГЭ по инфе  собрала для вас все самое необходимое для повторения. как и обещаю дропаю в честь праздника!! забирайте себе, как минимум самые основ",
       "link": "https://t.me/kompege/8421"
     },
     {
       "date": "2026-03-31",
       "source": "flash_ege",
-      "views": 1486,
+      "views": 1487,
       "forwards": 95,
-      "err": 63.93,
+      "err": 63.89,
       "text": "ОГРОМНАЯ ПОРЦИЯ ПОЛЕЗНЫХ ФАЙЛИКОВ   Если проблемы со скачиванием - [забирайте в группе ВК](https://vk.com/im/channels/-233905944?cmid=93)  Самый первый файлик -",
       "link": "https://t.me/kompege/8229"
     },
     {
       "date": "2026-03-31",
       "source": null,
-      "views": 1757,
+      "views": 1758,
       "forwards": 90,
-      "err": 51.22,
+      "err": 51.19,
       "text": "[Медиа без текста]",
       "link": "https://t.me/kompege/8235"
     },
     {
       "date": "2026-03-31",
       "source": null,
-      "views": 1700,
+      "views": 1701,
       "forwards": 90,
-      "err": 52.94,
+      "err": 52.91,
       "text": "[Медиа без текста]",
       "link": "https://t.me/kompege/8234"
     },
     {
       "date": "2026-03-31",
       "source": null,
-      "views": 1640,
+      "views": 1641,
       "forwards": 90,
-      "err": 54.88,
+      "err": 54.84,
       "text": "[Медиа без текста]",
       "link": "https://t.me/kompege/8233"
     }
@@ -462,7 +462,7 @@
             "label": "Мар 26",
             "phase": "curation",
             "n": 24,
-            "mean": 16.89,
+            "mean": 16.88,
             "median": 13.39
           },
           {
@@ -471,8 +471,8 @@
             "label": "Апр 26",
             "phase": "curation",
             "n": 19,
-            "mean": 20.08,
-            "median": 19.43
+            "mean": 20.07,
+            "median": 19.42
           },
           {
             "year": 2026,
@@ -498,7 +498,7 @@
             "label": "Июл 26",
             "phase": "curation",
             "n": 8,
-            "mean": 9.82,
+            "mean": 9.81,
             "median": 8.11
           },
           {
@@ -526,7 +526,7 @@
             "phase": "curation",
             "n": 25,
             "mean": 11.87,
-            "median": 10.07
+            "median": 10.06
           },
           {
             "year": 2026,
@@ -534,17 +534,17 @@
             "label": "Ноя 26",
             "phase": "curation",
             "n": 29,
-            "mean": 12.57,
-            "median": 7.05
+            "mean": 12.54,
+            "median": 7.03
           },
           {
             "year": 2026,
             "month_num": 12,
             "label": "Дек 26",
             "phase": "curation",
-            "n": 16,
-            "mean": 13.21,
-            "median": 9.61
+            "n": 17,
+            "mean": 12.3,
+            "median": 8.34
           }
         ],
         "pairs": [],
@@ -662,8 +662,8 @@
             "label": "Янв 26",
             "phase": "pre",
             "n": 24,
-            "mean": 13.21,
-            "median": 12.99
+            "mean": 13.2,
+            "median": 12.98
           },
           {
             "year": 2026,
@@ -680,8 +680,8 @@
             "label": "Мар 26",
             "phase": "curation",
             "n": 46,
-            "mean": 15.31,
-            "median": 6.8
+            "mean": 15.3,
+            "median": 6.79
           },
           {
             "year": 2026,
@@ -689,8 +689,8 @@
             "label": "Апр 26",
             "phase": "curation",
             "n": 72,
-            "mean": 8.99,
-            "median": 7.44
+            "mean": 8.98,
+            "median": 7.43
           },
           {
             "year": 2026,
@@ -716,7 +716,7 @@
             "label": "Июл 26",
             "phase": "curation",
             "n": 50,
-            "mean": 7.65,
+            "mean": 7.64,
             "median": 3.48
           },
           {
@@ -752,8 +752,8 @@
             "label": "Ноя 26",
             "phase": "curation",
             "n": 38,
-            "mean": 20.86,
-            "median": 8.22
+            "mean": 20.79,
+            "median": 8.21
           },
           {
             "year": 2026,
@@ -761,8 +761,8 @@
             "label": "Дек 26",
             "phase": "curation",
             "n": 16,
-            "mean": 15.04,
-            "median": 5.75
+            "mean": 13.98,
+            "median": 5.49
           }
         ],
         "pairs": [
@@ -798,11 +798,11 @@
             },
             "cur": {
               "n": 46,
-              "mean": 15.31,
-              "median": 6.8
+              "mean": 15.3,
+              "median": 6.79
             },
             "ratio": 1.89,
-            "delta_pct": 89.0
+            "delta_pct": 88.9
           },
           {
             "month_num": 4,
@@ -817,11 +817,11 @@
             },
             "cur": {
               "n": 72,
-              "mean": 8.99,
-              "median": 7.44
+              "mean": 8.98,
+              "median": 7.43
             },
             "ratio": 0.96,
-            "delta_pct": -3.9
+            "delta_pct": -4.0
           },
           {
             "month_num": 5,
@@ -874,11 +874,11 @@
             },
             "cur": {
               "n": 50,
-              "mean": 7.65,
+              "mean": 7.64,
               "median": 3.48
             },
             "ratio": 1.75,
-            "delta_pct": 75.5
+            "delta_pct": 75.2
           },
           {
             "month_num": 8,
@@ -950,11 +950,11 @@
             },
             "cur": {
               "n": 38,
-              "mean": 20.86,
-              "median": 8.22
+              "mean": 20.79,
+              "median": 8.21
             },
-            "ratio": 2.0,
-            "delta_pct": 100.0
+            "ratio": 1.99,
+            "delta_pct": 99.3
           },
           {
             "month_num": 12,
@@ -963,22 +963,22 @@
             "year_cur": 2026,
             "partial": true,
             "pre": {
-              "n": 28,
-              "mean": 7.34,
-              "median": 1.35
+              "n": 32,
+              "mean": 8.89,
+              "median": 2.34
             },
             "cur": {
               "n": 16,
-              "mean": 15.04,
-              "median": 5.75
+              "mean": 13.98,
+              "median": 5.49
             },
-            "ratio": 2.05,
-            "delta_pct": 104.9
+            "ratio": 1.57,
+            "delta_pct": 57.3
           }
         ],
-        "mean_ratio": 1.42,
-        "median_ratio": 1.25,
-        "pre_n": 451,
+        "mean_ratio": 1.37,
+        "median_ratio": 1.07,
+        "pre_n": 455,
         "cur_n": 457,
         "baseline_n": 482
       },
@@ -1100,7 +1100,7 @@
             "phase": "curation",
             "n": 33,
             "mean": 10.38,
-            "median": 8.76
+            "median": 8.75
           },
           {
             "year": 2026,
@@ -1118,7 +1118,7 @@
             "phase": "curation",
             "n": 51,
             "mean": 9.19,
-            "median": 8.82
+            "median": 8.81
           },
           {
             "year": 2026,
@@ -1126,7 +1126,7 @@
             "label": "Май 26",
             "phase": "curation",
             "n": 31,
-            "mean": 8.57,
+            "mean": 8.56,
             "median": 6.32
           },
           {
@@ -1180,7 +1180,7 @@
             "label": "Ноя 26",
             "phase": "curation",
             "n": 45,
-            "mean": 8.13,
+            "mean": 8.14,
             "median": 6.23
           },
           {
@@ -1188,9 +1188,9 @@
             "month_num": 12,
             "label": "Дек 26",
             "phase": "curation",
-            "n": 31,
-            "mean": 7.89,
-            "median": 6.44
+            "n": 32,
+            "mean": 7.52,
+            "median": 5.53
           }
         ],
         "pairs": [
@@ -1208,7 +1208,7 @@
             "cur": {
               "n": 33,
               "mean": 10.38,
-              "median": 8.76
+              "median": 8.75
             },
             "ratio": 2.14,
             "delta_pct": 114.0
@@ -1246,7 +1246,7 @@
             "cur": {
               "n": 51,
               "mean": 9.19,
-              "median": 8.82
+              "median": 8.81
             },
             "ratio": 1.05,
             "delta_pct": 5.0
@@ -1264,11 +1264,11 @@
             },
             "cur": {
               "n": 31,
-              "mean": 8.57,
+              "mean": 8.56,
               "median": 6.32
             },
             "ratio": 1.15,
-            "delta_pct": 14.7
+            "delta_pct": 14.6
           },
           {
             "month_num": 6,
@@ -1378,11 +1378,11 @@
             },
             "cur": {
               "n": 45,
-              "mean": 8.13,
+              "mean": 8.14,
               "median": 6.23
             },
             "ratio": 0.84,
-            "delta_pct": -15.8
+            "delta_pct": -15.7
           },
           {
             "month_num": 12,
@@ -1391,23 +1391,23 @@
             "year_cur": 2026,
             "partial": true,
             "pre": {
-              "n": 28,
-              "mean": 11.61,
-              "median": 10.82
+              "n": 30,
+              "mean": 12.29,
+              "median": 11.55
             },
             "cur": {
-              "n": 31,
-              "mean": 7.89,
-              "median": 6.44
+              "n": 32,
+              "mean": 7.52,
+              "median": 5.53
             },
-            "ratio": 0.68,
-            "delta_pct": -32.0
+            "ratio": 0.61,
+            "delta_pct": -38.8
           }
         ],
-        "mean_ratio": 1.03,
-        "median_ratio": 1.11,
-        "pre_n": 654,
-        "cur_n": 422,
+        "mean_ratio": 1.02,
+        "median_ratio": 1.1,
+        "pre_n": 656,
+        "cur_n": 423,
         "baseline_n": 703
       }
     }
@@ -1538,9 +1538,9 @@
             "month_num": 12,
             "label": "Дек 26",
             "phase": "curation",
-            "n": 16,
-            "mean": 9.06,
-            "median": 7.5
+            "n": 17,
+            "mean": 8.76,
+            "median": 7
           }
         ],
         "pairs": [],
@@ -1757,7 +1757,7 @@
             "label": "Дек 26",
             "phase": "curation",
             "n": 16,
-            "mean": 8.0,
+            "mean": 8.19,
             "median": 4.0
           }
         ],
@@ -1959,22 +1959,22 @@
             "year_cur": 2026,
             "partial": true,
             "pre": {
-              "n": 28,
-              "mean": 11.43,
-              "median": 2.0
+              "n": 32,
+              "mean": 14.88,
+              "median": 4.5
             },
             "cur": {
               "n": 16,
-              "mean": 8.0,
+              "mean": 8.19,
               "median": 4.0
             },
-            "ratio": 0.7,
-            "delta_pct": -30.0
+            "ratio": 0.55,
+            "delta_pct": -45.0
           }
         ],
-        "mean_ratio": 0.86,
-        "median_ratio": 0.73,
-        "pre_n": 451,
+        "mean_ratio": 0.85,
+        "median_ratio": 0.63,
+        "pre_n": 455,
         "cur_n": 457,
         "baseline_n": 482
       },
@@ -2176,7 +2176,7 @@
             "label": "Ноя 26",
             "phase": "curation",
             "n": 45,
-            "mean": 6.27,
+            "mean": 6.29,
             "median": 5
           },
           {
@@ -2184,9 +2184,9 @@
             "month_num": 12,
             "label": "Дек 26",
             "phase": "curation",
-            "n": 31,
-            "mean": 4.94,
-            "median": 4
+            "n": 32,
+            "mean": 4.88,
+            "median": 4.0
           }
         ],
         "pairs": [
@@ -2374,11 +2374,11 @@
             },
             "cur": {
               "n": 45,
-              "mean": 6.27,
+              "mean": 6.29,
               "median": 5
             },
             "ratio": 0.43,
-            "delta_pct": -57.0
+            "delta_pct": -56.9
           },
           {
             "month_num": 12,
@@ -2387,23 +2387,23 @@
             "year_cur": 2026,
             "partial": true,
             "pre": {
-              "n": 28,
-              "mean": 18.68,
-              "median": 18.5
+              "n": 30,
+              "mean": 20.1,
+              "median": 19.0
             },
             "cur": {
-              "n": 31,
-              "mean": 4.94,
-              "median": 4
+              "n": 32,
+              "mean": 4.88,
+              "median": 4.0
             },
-            "ratio": 0.26,
-            "delta_pct": -73.6
+            "ratio": 0.24,
+            "delta_pct": -75.7
           }
         ],
-        "mean_ratio": 0.67,
+        "mean_ratio": 0.66,
         "median_ratio": 0.76,
-        "pre_n": 654,
-        "cur_n": 422,
+        "pre_n": 656,
+        "cur_n": 423,
         "baseline_n": 703
       }
     }
@@ -2421,7 +2421,7 @@
           "cur": {
             "n": 15,
             "median": 15.13,
-            "mean": 18.84
+            "mean": 18.83
           },
           "rest": {
             "n": 62,
@@ -2438,12 +2438,12 @@
           "cur": {
             "n": 24,
             "median": 13.39,
-            "mean": 16.89
+            "mean": 16.88
           },
           "rest": {
             "n": 85,
-            "median": 6.57,
-            "mean": 11.32
+            "median": 6.56,
+            "mean": 11.31
           },
           "ratio": 2.04
         },
@@ -2454,8 +2454,8 @@
           "partial": false,
           "cur": {
             "n": 19,
-            "median": 19.43,
-            "mean": 20.08
+            "median": 19.42,
+            "mean": 20.07
           },
           "rest": {
             "n": 123,
@@ -2477,7 +2477,7 @@
           "rest": {
             "n": 61,
             "median": 4.88,
-            "mean": 7.22
+            "mean": 7.21
           },
           "ratio": 2.84
         },
@@ -2506,7 +2506,7 @@
           "cur": {
             "n": 8,
             "median": 8.11,
-            "mean": 9.82
+            "mean": 9.81
           },
           "rest": {
             "n": 68,
@@ -2556,7 +2556,7 @@
           "partial": false,
           "cur": {
             "n": 25,
-            "median": 10.07,
+            "median": 10.06,
             "mean": 11.87
           },
           "rest": {
@@ -2573,13 +2573,13 @@
           "partial": false,
           "cur": {
             "n": 29,
-            "median": 7.05,
-            "mean": 12.57
+            "median": 7.03,
+            "mean": 12.54
           },
           "rest": {
             "n": 83,
-            "median": 7.42,
-            "mean": 13.96
+            "median": 7.41,
+            "mean": 13.93
           },
           "ratio": 0.95
         },
@@ -2589,23 +2589,23 @@
           "label": "Дек 26",
           "partial": true,
           "cur": {
-            "n": 16,
-            "median": 9.61,
-            "mean": 13.21
+            "n": 17,
+            "median": 8.34,
+            "mean": 12.3
           },
           "rest": {
-            "n": 47,
-            "median": 6.22,
-            "mean": 10.32
+            "n": 48,
+            "median": 5.49,
+            "mean": 9.67
           },
-          "ratio": 1.55
+          "ratio": 1.52
         }
       ],
       "months_matched": 11,
       "months_cur_better": 10,
       "median_ratio": 1.82,
-      "cur_n": 240,
-      "rest_n": 852
+      "cur_n": 241,
+      "rest_n": 853
     },
     "forwards": {
       "metric_key": "forwards",
@@ -2777,7 +2777,7 @@
           "rest": {
             "n": 83,
             "median": 5,
-            "mean": 13.06
+            "mean": 13.07
           },
           "ratio": 1.2
         },
@@ -2787,29 +2787,29 @@
           "label": "Дек 26",
           "partial": true,
           "cur": {
-            "n": 16,
-            "median": 7.5,
-            "mean": 9.06
+            "n": 17,
+            "median": 7,
+            "mean": 8.76
           },
           "rest": {
-            "n": 47,
-            "median": 4,
+            "n": 48,
+            "median": 4.0,
             "mean": 5.98
           },
-          "ratio": 1.88
+          "ratio": 1.75
         }
       ],
       "months_matched": 11,
       "months_cur_better": 11,
       "median_ratio": 2.08,
-      "cur_n": 240,
-      "rest_n": 852
+      "cur_n": 241,
+      "rest_n": 853
     }
   },
   "overall": {
-    "mean_err": 10.25,
-    "median_err": 7.44,
-    "mean_views": 1221.48,
-    "mean_forwards": 13.0
+    "mean_err": 10.21,
+    "median_err": 7.42,
+    "mean_views": 1221.5,
+    "mean_forwards": 12.99
   }
 }

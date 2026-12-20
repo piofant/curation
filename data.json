@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-19T10:05:02.301096+00:00",
+  "generated_at": "2026-12-20T10:05:01.751055+00:00",
   "stats": {
-    "total_items": 163,
+    "total_items": 164,
     "channels_count": 19,
-    "avg_score": 0.6931,
+    "avg_score": 0.7037,
     "max_score": 2.5742,
     "min_score": 0.0941
   },
   "thresholds": {
-    "tertile_top_min": 0.4028,
+    "tertile_top_min": 0.4121,
     "tertile_mid_min": 0.2911
   },
   "weights": {
@@ -357,6 +357,40 @@
       "date": "2026-11-28T15:10:28+00:00",
       "reason": "Очень свежий пост (сегодня/вчера) | Хорошая вовлечённость | Много просмотров",
       "keyword": "код"
+    },
+    {
+      "id": "infa_vikusya_10642",
+      "channel": "infa_vikusya",
+      "post_id": 10642,
+      "score": 2.4346,
+      "tertile": "top",
+      "components": {
+        "Q": {
+          "raw": 0.15,
+          "norm": 0.2206,
+          "weighted": 0.0882
+        },
+        "F": {
+          "raw": 13,
+          "norm": 0.1275,
+          "weighted": 0.0382
+        },
+        "R": {
+          "raw_days_ago": 0,
+          "norm": 1.0,
+          "weighted": 0.2
+        },
+        "V": {
+          "raw": 2736,
+          "norm": 0.4571,
+          "weighted": 0.0457
+        }
+      },
+      "text": "реши эту задачу №8 егэ по инфе и докажи, что ты не чистюлька гум",
+      "link": "https://t.me/infa_vikusya/10642",
+      "date": "2026-12-19T11:56:02+00:00",
+      "reason": "Очень свежий пост (сегодня/вчера) | Хорошая вовлечённость | Много просмотров | Активно репостят",
+      "keyword": "ЕГЭ"
     },
     {
       "id": "flash_ege_16247",
@@ -1825,7 +1859,7 @@
       "channel": "fpmi_mipt",
       "post_id": 1092,
       "score": 0.4028,
-      "tertile": "top",
+      "tertile": "mid",
       "components": {
         "Q": {
           "raw": 0.3,
