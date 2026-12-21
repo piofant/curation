@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-20T10:05:01.751055+00:00",
+  "generated_at": "2026-12-21T10:05:02.151846+00:00",
   "stats": {
-    "total_items": 164,
+    "total_items": 151,
     "channels_count": 19,
-    "avg_score": 0.7037,
-    "max_score": 2.5742,
+    "avg_score": 0.5508,
+    "max_score": 2.4139,
     "min_score": 0.0941
   },
   "thresholds": {
-    "tertile_top_min": 0.4121,
-    "tertile_mid_min": 0.2911
+    "tertile_top_min": 0.3606,
+    "tertile_mid_min": 0.2827
   },
   "weights": {
     "Q": 0.4,
@@ -18,448 +18,6 @@
     "V": 0.1
   },
   "items": [
-    {
-      "id": "senya_infa_4492",
-      "channel": "senya_infa",
-      "post_id": 4492,
-      "score": 2.5742,
-      "tertile": "top",
-      "components": {
-        "Q": {
-          "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
-        },
-        "F": {
-          "raw": 7,
-          "norm": 0.0686,
-          "weighted": 0.0206
-        },
-        "R": {
-          "raw_days_ago": 0,
-          "norm": 1.0,
-          "weighted": 0.2
-        },
-        "V": {
-          "raw": 1931,
-          "norm": 0.3226,
-          "weighted": 0.0323
-        }
-      },
-      "text": "Разбираем 18 ЕГЭ – все прототипы: https://youtube.com/live/mrNrBMX1iUA?feature=share",
-      "link": "https://t.me/senya_infa/4492",
-      "date": "2026-12-10T15:08:45+00:00",
-      "reason": "Очень свежий пост (сегодня/вчера) | Хорошая вовлечённость | Много просмотров",
-      "keyword": "ЕГЭ"
-    },
-    {
-      "id": "infa_vikusya_10623",
-      "channel": "infa_vikusya",
-      "post_id": 10623,
-      "score": 2.5478,
-      "tertile": "top",
-      "components": {
-        "Q": {
-          "raw": 0.25,
-          "norm": 0.3676,
-          "weighted": 0.1471
-        },
-        "F": {
-          "raw": 19,
-          "norm": 0.1863,
-          "weighted": 0.0559
-        },
-        "R": {
-          "raw_days_ago": 0,
-          "norm": 1.0,
-          "weighted": 0.2
-        },
-        "V": {
-          "raw": 2659,
-          "norm": 0.4442,
-          "weighted": 0.0444
-        }
-      },
-      "text": "**АПРОБАЦИЯ 16.12.2026 **\n\n№12 - двоичная, без троичной как в ЕГКР\n№16 - обычный факториал\n№23 - поменяй местами вместо изменения цифры\n№26 - тип на серверы\n№27 - звезды, карлики, старый тип но с 1 файлом\n\nбыстрый разбор делаем??\n\n💬 [Виктория Ланская](https://t.me/infa_vikusya)",
-      "link": "https://t.me/infa_vikusya/10623",
-      "date": "2026-12-16T05:21:06+00:00",
-      "reason": "Очень свежий пост (сегодня/вчера) | Высокая вовлечённость (много репостов) | Много просмотров | Активно репостят",
-      "keyword": "разбор"
-    },
-    {
-      "id": "flash_ege_16245",
-      "channel": "flash_ege",
-      "post_id": 16245,
-      "score": 2.5099,
-      "tertile": "top",
-      "components": {
-        "Q": {
-          "raw": 0.45,
-          "norm": 0.6618,
-          "weighted": 0.2647
-        },
-        "F": {
-          "raw": 41,
-          "norm": 0.402,
-          "weighted": 0.1206
-        },
-        "R": {
-          "raw_days_ago": 0,
-          "norm": 1.0,
-          "weighted": 0.2
-        },
-        "V": {
-          "raw": 3163,
-          "norm": 0.5284,
-          "weighted": 0.0528
-        }
-      },
-      "text": "Ответ 1024.\n\nСамая классическая ошибка это найти i = 10  и забыть получить мощность 2^10 =1 024\n\nКаким способом решали?\n🔥️ - кодом\n👍 - ручками\n🤯️ - таблицами",
-      "link": "https://t.me/flash_ege/16245",
-      "date": "2026-12-16T13:40:14+00:00",
-      "reason": "Очень свежий пост (сегодня/вчера) | Высокая вовлечённость (много репостов) | Много просмотров | Активно репостят",
-      "keyword": "код"
-    },
-    {
-      "id": "senya_infa_4488",
-      "channel": "senya_infa",
-      "post_id": 4488,
-      "score": 2.5058,
-      "tertile": "top",
-      "components": {
-        "Q": {
-          "raw": 0.41,
-          "norm": 0.6029,
-          "weighted": 0.2412
-        },
-        "F": {
-          "raw": 29,
-          "norm": 0.2843,
-          "weighted": 0.0853
-        },
-        "R": {
-          "raw_days_ago": 1,
-          "norm": 0.6667,
-          "weighted": 0.1333
-        },
-        "V": {
-          "raw": 1875,
-          "norm": 0.3132,
-          "weighted": 0.0313
-        }
-      },
-      "text": "**АВТОКОД 2 ЕГЭ 🖕**\n\nЯ, конечно, топлю за решение способом: «кодик + ручки». Так тупо быстрее. Но кому-то реально впадлу разбираться как сопоставлять данные с таблицей. \n\nЖду своих сердечек 👉👌🏻🟰❤️",
-      "link": "https://t.me/senya_infa/4488",
-      "date": "2026-12-08T07:47:55+00:00",
-      "reason": "Очень свежий пост (сегодня/вчера) | Высокая вовлечённость (много репостов) | Много просмотров | Активно репостят",
-      "keyword": "ЕГЭ"
-    },
-    {
-      "id": "infa_vikusya_10605",
-      "channel": "infa_vikusya",
-      "post_id": 10605,
-      "score": 2.485,
-      "tertile": "top",
-      "components": {
-        "Q": {
-          "raw": 0.51,
-          "norm": 0.75,
-          "weighted": 0.3
-        },
-        "F": {
-          "raw": 59,
-          "norm": 0.5784,
-          "weighted": 0.1735
-        },
-        "R": {
-          "raw_days_ago": 0,
-          "norm": 1.0,
-          "weighted": 0.2
-        },
-        "V": {
-          "raw": 3039,
-          "norm": 0.5077,
-          "weighted": 0.0508
-        }
-      },
-      "text": "**ЗАВТРА ПРОБНЫЙ ЕГКР: ПОДБОРКА ПОЛЬЗЫ**\n\n◽[ПОЛНАЯ ШПОРА по всему ЕГЭ](https://t.me/kegeinf_bot?start=shpora)\n◽[ВСЕ ШАБЛОНЫ ПРОГ на ПИТОНЕ](https://t.me/kegeinf_bot?start=shablony)\n◽[ВСЕ АЛГОРИТМЫ решений заданий ЕГЭ](https://t.me/kegeinf_bot?start=algoritmy)[ ](https://t.me/kegeinf_bot?start=shablony)\n◽[ШПОРА 70+ без ПРОГИ: аналитика + таблицы](https://t.me/kegeinf_bot?start=bez-progi)\n\nи самое главное, перед стартом проверьте все программы. и самое главное не надо переживать, ведь это пробный.",
-      "link": "https://t.me/infa_vikusya/10605",
-      "date": "2026-12-11T15:49:01+00:00",
-      "reason": "Очень свежий пост (сегодня/вчера) | Высокая вовлечённость (много репостов) | Много просмотров | Активно репостят",
-      "keyword": "ЕГЭ"
-    },
-    {
-      "id": "infa_vikusya_10614",
-      "channel": "infa_vikusya",
-      "post_id": 10614,
-      "score": 2.485,
-      "tertile": "top",
-      "components": {
-        "Q": {
-          "raw": 0.65,
-          "norm": 0.9559,
-          "weighted": 0.3824
-        },
-        "F": {
-          "raw": 102,
-          "norm": 1.0,
-          "weighted": 0.3
-        },
-        "R": {
-          "raw_days_ago": 0,
-          "norm": 1.0,
-          "weighted": 0.2
-        },
-        "V": {
-          "raw": 2929,
-          "norm": 0.4893,
-          "weighted": 0.0489
-        }
-      },
-      "text": "**ПИТОНА на ЕГЭ не будет??**\n\nв России провайдеры могли начать скрытую блокировку Питон: у 72 провайдеров наблюдаются проблемы с доступом к каталогу библиотек PyPI\n\nиз 4х IP-адресов репозитория **3 уже недоступны в российских сетях. **последний из них перестал работать 11 декабря, при этом **ни один адрес не числится в реестрах блокировок**\n\n**❗️**** для ЕГЭ пока нет никакой опасности.** ведь ограчения коснулись лишь сторонние библиотеки. и то не факт, ведь может быть лишь задело случайно эти ай",
-      "link": "https://t.me/infa_vikusya/10614",
-      "date": "2026-12-14T05:38:01+00:00",
-      "reason": "Очень свежий пост (сегодня/вчера) | Высокая вовлечённость (много репостов) | Много просмотров | Активно репостят",
-      "keyword": "ЕГЭ"
-    },
-    {
-      "id": "infa_vikusya_10594",
-      "channel": "infa_vikusya",
-      "post_id": 10594,
-      "score": 2.4794,
-      "tertile": "top",
-      "components": {
-        "Q": {
-          "raw": 0.32,
-          "norm": 0.4706,
-          "weighted": 0.1882
-        },
-        "F": {
-          "raw": 11,
-          "norm": 0.1078,
-          "weighted": 0.0324
-        },
-        "R": {
-          "raw_days_ago": 0,
-          "norm": 1.0,
-          "weighted": 0.2
-        },
-        "V": {
-          "raw": 2933,
-          "norm": 0.49,
-          "weighted": 0.049
-        }
-      },
-      "text": "**ТАБЛИЦЫ НАЧАЛИИИ ****❗️**\n\n📺  [ютуб](https://youtu.be/jq68ztlSUms)\n💙  [вк видео](https://vk.com/video-137331920_456253191)\n\n[записаться на курс ЕГЭ 2027 выгодно](http://t.me/lanskayaumsch_bot?start=telegramlanskayapost91220260ab_gk27)",
-      "link": "https://t.me/infa_vikusya/10594",
-      "date": "2026-12-09T15:03:49+00:00",
-      "reason": "Очень свежий пост (сегодня/вчера) | Хорошая вовлечённость | Много просмотров | Активно репостят",
-      "keyword": "ЕГЭ"
-    },
-    {
-      "id": "infa_vikusya_10601",
-      "channel": "infa_vikusya",
-      "post_id": 10601,
-      "score": 2.4567,
-      "tertile": "top",
-      "components": {
-        "Q": {
-          "raw": 0.22,
-          "norm": 0.3235,
-          "weighted": 0.1294
-        },
-        "F": {
-          "raw": 9,
-          "norm": 0.0882,
-          "weighted": 0.0265
-        },
-        "R": {
-          "raw_days_ago": 0,
-          "norm": 1.0,
-          "weighted": 0.2
-        },
-        "V": {
-          "raw": 2785,
-          "norm": 0.4653,
-          "weighted": 0.0465
-        }
-      },
-      "text": "**Х2 ТАБЛИЦЫ НАЧАЛИИИ ****❗****\n**\n📺  [ютуб](https://youtu.be/8JqoUcwUhW0)\n💙  [вк видео](https://vk.com/video-137331920_456253196)\n\n[записаться на курс ЕГЭ 2027 выгодно](http://t.me/lanskayaumsch_bot?start=telegramlanskayapost101220260ab_gk27)",
-      "link": "https://t.me/infa_vikusya/10601",
-      "date": "2026-12-10T15:04:09+00:00",
-      "reason": "Очень свежий пост (сегодня/вчера) | Хорошая вовлечённость | Много просмотров",
-      "keyword": "ЕГЭ"
-    },
-    {
-      "id": "infa_vikusya_10544",
-      "channel": "infa_vikusya",
-      "post_id": 10544,
-      "score": 2.4553,
-      "tertile": "top",
-      "components": {
-        "Q": {
-          "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
-        },
-        "F": {
-          "raw": 14,
-          "norm": 0.1373,
-          "weighted": 0.0412
-        },
-        "R": {
-          "raw_days_ago": 3,
-          "norm": 0.0,
-          "weighted": 0.0
-        },
-        "V": {
-          "raw": 3637,
-          "norm": 0.6076,
-          "weighted": 0.0608
-        }
-      },
-      "text": "**поразрядные логические операции**\n\nв ЕГЭ можно встретить в №15 на  поразрядную конъюнкцию. но могут дать и дизъюнкцию к примеру\n\nвыше на примере расписала как эти операции работают на конкретных числах. попрактиковаться в [решении №15 можете в мое боте-тренажере](https://t.me/kegeinf_bot?start=zakrep-tr)",
-      "link": "https://t.me/infa_vikusya/10544",
-      "date": "2026-11-29T15:52:01+00:00",
-      "reason": "Свежий пост (недавно опубликован) | Хорошая вовлечённость | Много просмотров | Активно репостят",
-      "keyword": "ЕГЭ"
-    },
-    {
-      "id": "informatik_bu_7943",
-      "channel": "informatik_bu",
-      "post_id": 7943,
-      "score": 2.4492,
-      "tertile": "top",
-      "components": {
-        "Q": {
-          "raw": 0.16,
-          "norm": 0.2353,
-          "weighted": 0.0941
-        },
-        "F": {
-          "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
-        },
-        "R": {
-          "raw_days_ago": 1,
-          "norm": 0.6667,
-          "weighted": 0.1333
-        },
-        "V": {
-          "raw": 1091,
-          "norm": 0.1823,
-          "weighted": 0.0182
-        }
-      },
-      "text": "**Номер 26 на логику «матрешек» ****🐈**\n\nНаверняка вы встречали задачи этого типа, например, где нужно вложить коробки друг в друга. Главный вопрос здесь: «Как их решать и есть ли четкий алгоритм?»\n\nДа, есть! Выше рассказал про него с примерами кодов.⚡",
-      "link": "https://t.me/informatik_bu/7943",
-      "date": "2026-11-28T15:10:28+00:00",
-      "reason": "Очень свежий пост (сегодня/вчера) | Хорошая вовлечённость | Много просмотров",
-      "keyword": "код"
-    },
-    {
-      "id": "infa_vikusya_10642",
-      "channel": "infa_vikusya",
-      "post_id": 10642,
-      "score": 2.4346,
-      "tertile": "top",
-      "components": {
-        "Q": {
-          "raw": 0.15,
-          "norm": 0.2206,
-          "weighted": 0.0882
-        },
-        "F": {
-          "raw": 13,
-          "norm": 0.1275,
-          "weighted": 0.0382
-        },
-        "R": {
-          "raw_days_ago": 0,
-          "norm": 1.0,
-          "weighted": 0.2
-        },
-        "V": {
-          "raw": 2736,
-          "norm": 0.4571,
-          "weighted": 0.0457
-        }
-      },
-      "text": "реши эту задачу №8 егэ по инфе и докажи, что ты не чистюлька гум",
-      "link": "https://t.me/infa_vikusya/10642",
-      "date": "2026-12-19T11:56:02+00:00",
-      "reason": "Очень свежий пост (сегодня/вчера) | Хорошая вовлечённость | Много просмотров | Активно репостят",
-      "keyword": "ЕГЭ"
-    },
-    {
-      "id": "flash_ege_16247",
-      "channel": "flash_ege",
-      "post_id": 16247,
-      "score": 2.4307,
-      "tertile": "top",
-      "components": {
-        "Q": {
-          "raw": 0.32,
-          "norm": 0.4706,
-          "weighted": 0.1882
-        },
-        "F": {
-          "raw": 35,
-          "norm": 0.3431,
-          "weighted": 0.1029
-        },
-        "R": {
-          "raw_days_ago": 0,
-          "norm": 1.0,
-          "weighted": 0.2
-        },
-        "V": {
-          "raw": 3294,
-          "norm": 0.5503,
-          "weighted": 0.055
-        }
-      },
-      "text": "№23 , который многим показался новым  и сложным.\nОн на самом деле был на ЕГЭ 2026 и попадался сборнике Крылова 2026. \n\nСмогли решить его? И каким способом решали?",
-      "link": "https://t.me/flash_ege/16247",
-      "date": "2026-12-16T14:20:39+00:00",
-      "reason": "Очень свежий пост (сегодня/вчера) | Высокая вовлечённость (много репостов) | Много просмотров | Активно репостят",
-      "keyword": "ЕГЭ"
-    },
-    {
-      "id": "infa_vikusya_10632",
-      "channel": "infa_vikusya",
-      "post_id": 10632,
-      "score": 2.4283,
-      "tertile": "top",
-      "components": {
-        "Q": {
-          "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
-        },
-        "F": {
-          "raw": 13,
-          "norm": 0.1275,
-          "weighted": 0.0382
-        },
-        "R": {
-          "raw_days_ago": 0,
-          "norm": 1.0,
-          "weighted": 0.2
-        },
-        "V": {
-          "raw": 3038,
-          "norm": 0.5075,
-          "weighted": 0.0508
-        }
-      },
-      "text": "**5/6/7 ДНЕЙ ПРОГИ из 20 ДО НГ** 🌲🌲\n\nоправляемся после пробного и обсуждаем важные вещи в егэ по инфе\n\n💚списков есть готовые функции: длина, сумма, максимум и минимум\nработают в одну строчку, запоминаются за 1 минуту\n\n💚ловушка есть в сортировке. метод sorted не трогает твой список, а возвращает новый, отсортированный\n\n💚ну и файлы и как их открывать тоже показала\n\n#20ДНЕЙ_ПРОГИ_ДО_НГ",
-      "link": "https://t.me/infa_vikusya/10632",
-      "date": "2026-12-17T14:48:38+00:00",
-      "reason": "Очень свежий пост (сегодня/вчера) | Хорошая вовлечённость | Много просмотров | Активно репостят",
-      "keyword": "ЕГЭ"
-    },
     {
       "id": "infa_vikusya_10568",
       "channel": "infa_vikusya",
@@ -474,8 +32,8 @@
         },
         "F": {
           "raw": 8,
-          "norm": 0.0784,
-          "weighted": 0.0235
+          "norm": 0.1013,
+          "weighted": 0.0304
         },
         "R": {
           "raw_days_ago": 0,
@@ -508,8 +66,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 3,
@@ -542,8 +100,8 @@
         },
         "F": {
           "raw": 11,
-          "norm": 0.1078,
-          "weighted": 0.0324
+          "norm": 0.1392,
+          "weighted": 0.0418
         },
         "R": {
           "raw_days_ago": 0,
@@ -576,8 +134,8 @@
         },
         "F": {
           "raw": 7,
-          "norm": 0.0686,
-          "weighted": 0.0206
+          "norm": 0.0886,
+          "weighted": 0.0266
         },
         "R": {
           "raw_days_ago": 1,
@@ -610,8 +168,8 @@
         },
         "F": {
           "raw": 15,
-          "norm": 0.1471,
-          "weighted": 0.0441
+          "norm": 0.1899,
+          "weighted": 0.057
         },
         "R": {
           "raw_days_ago": 1,
@@ -644,8 +202,8 @@
         },
         "F": {
           "raw": 8,
-          "norm": 0.0784,
-          "weighted": 0.0235
+          "norm": 0.1013,
+          "weighted": 0.0304
         },
         "R": {
           "raw_days_ago": 0,
@@ -678,8 +236,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 2,
@@ -712,8 +270,8 @@
         },
         "F": {
           "raw": 7,
-          "norm": 0.0686,
-          "weighted": 0.0206
+          "norm": 0.0886,
+          "weighted": 0.0266
         },
         "R": {
           "raw_days_ago": 0,
@@ -746,8 +304,8 @@
         },
         "F": {
           "raw": 6,
-          "norm": 0.0588,
-          "weighted": 0.0176
+          "norm": 0.0759,
+          "weighted": 0.0228
         },
         "R": {
           "raw_days_ago": 0,
@@ -780,8 +338,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 1,
@@ -814,8 +372,8 @@
         },
         "F": {
           "raw": 7,
-          "norm": 0.0686,
-          "weighted": 0.0206
+          "norm": 0.0886,
+          "weighted": 0.0266
         },
         "R": {
           "raw_days_ago": 1,
@@ -848,8 +406,8 @@
         },
         "F": {
           "raw": 8,
-          "norm": 0.0784,
-          "weighted": 0.0235
+          "norm": 0.1013,
+          "weighted": 0.0304
         },
         "R": {
           "raw_days_ago": 0,
@@ -882,8 +440,8 @@
         },
         "F": {
           "raw": 7,
-          "norm": 0.0686,
-          "weighted": 0.0206
+          "norm": 0.0886,
+          "weighted": 0.0266
         },
         "R": {
           "raw_days_ago": 0,
@@ -916,8 +474,8 @@
         },
         "F": {
           "raw": 32,
-          "norm": 0.3137,
-          "weighted": 0.0941
+          "norm": 0.4051,
+          "weighted": 0.1215
         },
         "R": {
           "raw_days_ago": 1,
@@ -950,8 +508,8 @@
         },
         "F": {
           "raw": 28,
-          "norm": 0.2745,
-          "weighted": 0.0824
+          "norm": 0.3544,
+          "weighted": 0.1063
         },
         "R": {
           "raw_days_ago": 0,
@@ -984,8 +542,8 @@
         },
         "F": {
           "raw": 9,
-          "norm": 0.0882,
-          "weighted": 0.0265
+          "norm": 0.1139,
+          "weighted": 0.0342
         },
         "R": {
           "raw_days_ago": 3,
@@ -1018,8 +576,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 3,
@@ -1052,8 +610,8 @@
         },
         "F": {
           "raw": 15,
-          "norm": 0.1471,
-          "weighted": 0.0441
+          "norm": 0.1899,
+          "weighted": 0.057
         },
         "R": {
           "raw_days_ago": 0,
@@ -1086,8 +644,8 @@
         },
         "F": {
           "raw": 79,
-          "norm": 0.7745,
-          "weighted": 0.2324
+          "norm": 1.0,
+          "weighted": 0.3
         },
         "R": {
           "raw_days_ago": 0,
@@ -1120,8 +678,8 @@
         },
         "F": {
           "raw": 6,
-          "norm": 0.0588,
-          "weighted": 0.0176
+          "norm": 0.0759,
+          "weighted": 0.0228
         },
         "R": {
           "raw_days_ago": 0,
@@ -1154,8 +712,8 @@
         },
         "F": {
           "raw": 14,
-          "norm": 0.1373,
-          "weighted": 0.0412
+          "norm": 0.1772,
+          "weighted": 0.0532
         },
         "R": {
           "raw_days_ago": 0,
@@ -1188,8 +746,8 @@
         },
         "F": {
           "raw": 13,
-          "norm": 0.1275,
-          "weighted": 0.0382
+          "norm": 0.1646,
+          "weighted": 0.0494
         },
         "R": {
           "raw_days_ago": 0,
@@ -1222,8 +780,8 @@
         },
         "F": {
           "raw": 32,
-          "norm": 0.3137,
-          "weighted": 0.0941
+          "norm": 0.4051,
+          "weighted": 0.1215
         },
         "R": {
           "raw_days_ago": 0,
@@ -1256,8 +814,8 @@
         },
         "F": {
           "raw": 26,
-          "norm": 0.2549,
-          "weighted": 0.0765
+          "norm": 0.3291,
+          "weighted": 0.0987
         },
         "R": {
           "raw_days_ago": 0,
@@ -1290,8 +848,8 @@
         },
         "F": {
           "raw": 17,
-          "norm": 0.1667,
-          "weighted": 0.05
+          "norm": 0.2152,
+          "weighted": 0.0646
         },
         "R": {
           "raw_days_ago": 1,
@@ -1324,8 +882,8 @@
         },
         "F": {
           "raw": 17,
-          "norm": 0.1667,
-          "weighted": 0.05
+          "norm": 0.2152,
+          "weighted": 0.0646
         },
         "R": {
           "raw_days_ago": 0,
@@ -1358,8 +916,8 @@
         },
         "F": {
           "raw": 6,
-          "norm": 0.0588,
-          "weighted": 0.0176
+          "norm": 0.0759,
+          "weighted": 0.0228
         },
         "R": {
           "raw_days_ago": 1,
@@ -1392,8 +950,8 @@
         },
         "F": {
           "raw": 11,
-          "norm": 0.1078,
-          "weighted": 0.0324
+          "norm": 0.1392,
+          "weighted": 0.0418
         },
         "R": {
           "raw_days_ago": 0,
@@ -1426,8 +984,8 @@
         },
         "F": {
           "raw": 11,
-          "norm": 0.1078,
-          "weighted": 0.0324
+          "norm": 0.1392,
+          "weighted": 0.0418
         },
         "R": {
           "raw_days_ago": 0,
@@ -1460,8 +1018,8 @@
         },
         "F": {
           "raw": 12,
-          "norm": 0.1176,
-          "weighted": 0.0353
+          "norm": 0.1519,
+          "weighted": 0.0456
         },
         "R": {
           "raw_days_ago": 0,
@@ -1494,8 +1052,8 @@
         },
         "F": {
           "raw": 6,
-          "norm": 0.0588,
-          "weighted": 0.0176
+          "norm": 0.0759,
+          "weighted": 0.0228
         },
         "R": {
           "raw_days_ago": 0,
@@ -1528,8 +1086,8 @@
         },
         "F": {
           "raw": 17,
-          "norm": 0.1667,
-          "weighted": 0.05
+          "norm": 0.2152,
+          "weighted": 0.0646
         },
         "R": {
           "raw_days_ago": 2,
@@ -1562,8 +1120,8 @@
         },
         "F": {
           "raw": 12,
-          "norm": 0.1176,
-          "weighted": 0.0353
+          "norm": 0.1519,
+          "weighted": 0.0456
         },
         "R": {
           "raw_days_ago": 0,
@@ -1596,8 +1154,8 @@
         },
         "F": {
           "raw": 15,
-          "norm": 0.1471,
-          "weighted": 0.0441
+          "norm": 0.1899,
+          "weighted": 0.057
         },
         "R": {
           "raw_days_ago": 0,
@@ -1630,8 +1188,8 @@
         },
         "F": {
           "raw": 16,
-          "norm": 0.1569,
-          "weighted": 0.0471
+          "norm": 0.2025,
+          "weighted": 0.0608
         },
         "R": {
           "raw_days_ago": 0,
@@ -1664,8 +1222,8 @@
         },
         "F": {
           "raw": 48,
-          "norm": 0.4706,
-          "weighted": 0.1412
+          "norm": 0.6076,
+          "weighted": 0.1823
         },
         "R": {
           "raw_days_ago": 2,
@@ -1698,8 +1256,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 0,
@@ -1732,8 +1290,8 @@
         },
         "F": {
           "raw": 27,
-          "norm": 0.2647,
-          "weighted": 0.0794
+          "norm": 0.3418,
+          "weighted": 0.1025
         },
         "R": {
           "raw_days_ago": 2,
@@ -1766,8 +1324,8 @@
         },
         "F": {
           "raw": 18,
-          "norm": 0.1765,
-          "weighted": 0.0529
+          "norm": 0.2278,
+          "weighted": 0.0684
         },
         "R": {
           "raw_days_ago": 1,
@@ -1800,8 +1358,8 @@
         },
         "F": {
           "raw": 12,
-          "norm": 0.1176,
-          "weighted": 0.0353
+          "norm": 0.1519,
+          "weighted": 0.0456
         },
         "R": {
           "raw_days_ago": 1,
@@ -1834,8 +1392,8 @@
         },
         "F": {
           "raw": 31,
-          "norm": 0.3039,
-          "weighted": 0.0912
+          "norm": 0.3924,
+          "weighted": 0.1177
         },
         "R": {
           "raw_days_ago": 1,
@@ -1859,7 +1417,7 @@
       "channel": "fpmi_mipt",
       "post_id": 1092,
       "score": 0.4028,
-      "tertile": "mid",
+      "tertile": "top",
       "components": {
         "Q": {
           "raw": 0.3,
@@ -1868,8 +1426,8 @@
         },
         "F": {
           "raw": 7,
-          "norm": 0.0686,
-          "weighted": 0.0206
+          "norm": 0.0886,
+          "weighted": 0.0266
         },
         "R": {
           "raw_days_ago": 1,
@@ -1893,7 +1451,7 @@
       "channel": "sofaavibe",
       "post_id": 7575,
       "score": 0.401,
-      "tertile": "mid",
+      "tertile": "top",
       "components": {
         "Q": {
           "raw": 0.2,
@@ -1902,8 +1460,8 @@
         },
         "F": {
           "raw": 7,
-          "norm": 0.0686,
-          "weighted": 0.0206
+          "norm": 0.0886,
+          "weighted": 0.0266
         },
         "R": {
           "raw_days_ago": 0,
@@ -1927,7 +1485,7 @@
       "channel": "infa_vikusya",
       "post_id": 10323,
       "score": 0.396,
-      "tertile": "mid",
+      "tertile": "top",
       "components": {
         "Q": {
           "raw": 0.1,
@@ -1936,8 +1494,8 @@
         },
         "F": {
           "raw": 9,
-          "norm": 0.0882,
-          "weighted": 0.0265
+          "norm": 0.1139,
+          "weighted": 0.0342
         },
         "R": {
           "raw_days_ago": 1,
@@ -1961,7 +1519,7 @@
       "channel": "sofaavibe",
       "post_id": 7607,
       "score": 0.3933,
-      "tertile": "mid",
+      "tertile": "top",
       "components": {
         "Q": {
           "raw": 0.35,
@@ -1970,8 +1528,8 @@
         },
         "F": {
           "raw": 9,
-          "norm": 0.0882,
-          "weighted": 0.0265
+          "norm": 0.1139,
+          "weighted": 0.0342
         },
         "R": {
           "raw_days_ago": 0,
@@ -1995,7 +1553,7 @@
       "channel": "sofaavibe",
       "post_id": 7644,
       "score": 0.3737,
-      "tertile": "mid",
+      "tertile": "top",
       "components": {
         "Q": {
           "raw": 0.16,
@@ -2004,8 +1562,8 @@
         },
         "F": {
           "raw": 9,
-          "norm": 0.0882,
-          "weighted": 0.0265
+          "norm": 0.1139,
+          "weighted": 0.0342
         },
         "R": {
           "raw_days_ago": 0,
@@ -2029,7 +1587,7 @@
       "channel": "kdrshov",
       "post_id": 4701,
       "score": 0.3717,
-      "tertile": "mid",
+      "tertile": "top",
       "components": {
         "Q": {
           "raw": 0.2,
@@ -2038,8 +1596,8 @@
         },
         "F": {
           "raw": 6,
-          "norm": 0.0588,
-          "weighted": 0.0176
+          "norm": 0.0759,
+          "weighted": 0.0228
         },
         "R": {
           "raw_days_ago": 0,
@@ -2063,7 +1621,7 @@
       "channel": "informatik_bu",
       "post_id": 7576,
       "score": 0.3702,
-      "tertile": "mid",
+      "tertile": "top",
       "components": {
         "Q": {
           "raw": 0.17,
@@ -2072,8 +1630,8 @@
         },
         "F": {
           "raw": 9,
-          "norm": 0.0882,
-          "weighted": 0.0265
+          "norm": 0.1139,
+          "weighted": 0.0342
         },
         "R": {
           "raw_days_ago": 0,
@@ -2097,7 +1655,7 @@
       "channel": "fpmi_mipt",
       "post_id": 1106,
       "score": 0.37,
-      "tertile": "mid",
+      "tertile": "top",
       "components": {
         "Q": {
           "raw": 0.2,
@@ -2106,8 +1664,8 @@
         },
         "F": {
           "raw": 6,
-          "norm": 0.0588,
-          "weighted": 0.0176
+          "norm": 0.0759,
+          "weighted": 0.0228
         },
         "R": {
           "raw_days_ago": 0,
@@ -2131,7 +1689,7 @@
       "channel": "senya_infa",
       "post_id": 4501,
       "score": 0.3606,
-      "tertile": "mid",
+      "tertile": "top",
       "components": {
         "Q": {
           "raw": 0.2,
@@ -2140,8 +1698,8 @@
         },
         "F": {
           "raw": 6,
-          "norm": 0.0588,
-          "weighted": 0.0176
+          "norm": 0.0759,
+          "weighted": 0.0228
         },
         "R": {
           "raw_days_ago": 0,
@@ -2174,8 +1732,8 @@
         },
         "F": {
           "raw": 7,
-          "norm": 0.0686,
-          "weighted": 0.0206
+          "norm": 0.0886,
+          "weighted": 0.0266
         },
         "R": {
           "raw_days_ago": 0,
@@ -2208,8 +1766,8 @@
         },
         "F": {
           "raw": 18,
-          "norm": 0.1765,
-          "weighted": 0.0529
+          "norm": 0.2278,
+          "weighted": 0.0684
         },
         "R": {
           "raw_days_ago": 2,
@@ -2242,8 +1800,8 @@
         },
         "F": {
           "raw": 13,
-          "norm": 0.1275,
-          "weighted": 0.0382
+          "norm": 0.1646,
+          "weighted": 0.0494
         },
         "R": {
           "raw_days_ago": 1,
@@ -2276,8 +1834,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 0,
@@ -2310,8 +1868,8 @@
         },
         "F": {
           "raw": 38,
-          "norm": 0.3725,
-          "weighted": 0.1118
+          "norm": 0.481,
+          "weighted": 0.1443
         },
         "R": {
           "raw_days_ago": 2,
@@ -2344,8 +1902,8 @@
         },
         "F": {
           "raw": 6,
-          "norm": 0.0588,
-          "weighted": 0.0176
+          "norm": 0.0759,
+          "weighted": 0.0228
         },
         "R": {
           "raw_days_ago": 0,
@@ -2378,8 +1936,8 @@
         },
         "F": {
           "raw": 9,
-          "norm": 0.0882,
-          "weighted": 0.0265
+          "norm": 0.1139,
+          "weighted": 0.0342
         },
         "R": {
           "raw_days_ago": 0,
@@ -2412,8 +1970,8 @@
         },
         "F": {
           "raw": 10,
-          "norm": 0.098,
-          "weighted": 0.0294
+          "norm": 0.1266,
+          "weighted": 0.038
         },
         "R": {
           "raw_days_ago": 0,
@@ -2446,8 +2004,8 @@
         },
         "F": {
           "raw": 9,
-          "norm": 0.0882,
-          "weighted": 0.0265
+          "norm": 0.1139,
+          "weighted": 0.0342
         },
         "R": {
           "raw_days_ago": 0,
@@ -2480,8 +2038,8 @@
         },
         "F": {
           "raw": 8,
-          "norm": 0.0784,
-          "weighted": 0.0235
+          "norm": 0.1013,
+          "weighted": 0.0304
         },
         "R": {
           "raw_days_ago": 0,
@@ -2514,8 +2072,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 0,
@@ -2548,8 +2106,8 @@
         },
         "F": {
           "raw": 8,
-          "norm": 0.0784,
-          "weighted": 0.0235
+          "norm": 0.1013,
+          "weighted": 0.0304
         },
         "R": {
           "raw_days_ago": 1,
@@ -2582,8 +2140,8 @@
         },
         "F": {
           "raw": 7,
-          "norm": 0.0686,
-          "weighted": 0.0206
+          "norm": 0.0886,
+          "weighted": 0.0266
         },
         "R": {
           "raw_days_ago": 1,
@@ -2616,8 +2174,8 @@
         },
         "F": {
           "raw": 21,
-          "norm": 0.2059,
-          "weighted": 0.0618
+          "norm": 0.2658,
+          "weighted": 0.0797
         },
         "R": {
           "raw_days_ago": 1,
@@ -2650,8 +2208,8 @@
         },
         "F": {
           "raw": 6,
-          "norm": 0.0588,
-          "weighted": 0.0176
+          "norm": 0.0759,
+          "weighted": 0.0228
         },
         "R": {
           "raw_days_ago": 0,
@@ -2684,8 +2242,8 @@
         },
         "F": {
           "raw": 16,
-          "norm": 0.1569,
-          "weighted": 0.0471
+          "norm": 0.2025,
+          "weighted": 0.0608
         },
         "R": {
           "raw_days_ago": 2,
@@ -2718,8 +2276,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 0,
@@ -2752,8 +2310,8 @@
         },
         "F": {
           "raw": 7,
-          "norm": 0.0686,
-          "weighted": 0.0206
+          "norm": 0.0886,
+          "weighted": 0.0266
         },
         "R": {
           "raw_days_ago": 0,
@@ -2786,8 +2344,8 @@
         },
         "F": {
           "raw": 6,
-          "norm": 0.0588,
-          "weighted": 0.0176
+          "norm": 0.0759,
+          "weighted": 0.0228
         },
         "R": {
           "raw_days_ago": 1,
@@ -2820,8 +2378,8 @@
         },
         "F": {
           "raw": 6,
-          "norm": 0.0588,
-          "weighted": 0.0176
+          "norm": 0.0759,
+          "weighted": 0.0228
         },
         "R": {
           "raw_days_ago": 0,
@@ -2854,8 +2412,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 1,
@@ -2888,8 +2446,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 0,
@@ -2922,8 +2480,8 @@
         },
         "F": {
           "raw": 7,
-          "norm": 0.0686,
-          "weighted": 0.0206
+          "norm": 0.0886,
+          "weighted": 0.0266
         },
         "R": {
           "raw_days_ago": 0,
@@ -2956,8 +2514,8 @@
         },
         "F": {
           "raw": 6,
-          "norm": 0.0588,
-          "weighted": 0.0176
+          "norm": 0.0759,
+          "weighted": 0.0228
         },
         "R": {
           "raw_days_ago": 0,
@@ -2990,8 +2548,8 @@
         },
         "F": {
           "raw": 13,
-          "norm": 0.1275,
-          "weighted": 0.0382
+          "norm": 0.1646,
+          "weighted": 0.0494
         },
         "R": {
           "raw_days_ago": 1,
@@ -3024,8 +2582,8 @@
         },
         "F": {
           "raw": 10,
-          "norm": 0.098,
-          "weighted": 0.0294
+          "norm": 0.1266,
+          "weighted": 0.038
         },
         "R": {
           "raw_days_ago": 2,
@@ -3058,8 +2616,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 0,
@@ -3092,8 +2650,8 @@
         },
         "F": {
           "raw": 8,
-          "norm": 0.0784,
-          "weighted": 0.0235
+          "norm": 0.1013,
+          "weighted": 0.0304
         },
         "R": {
           "raw_days_ago": 0,
@@ -3126,8 +2684,8 @@
         },
         "F": {
           "raw": 6,
-          "norm": 0.0588,
-          "weighted": 0.0176
+          "norm": 0.0759,
+          "weighted": 0.0228
         },
         "R": {
           "raw_days_ago": 1,
@@ -3160,8 +2718,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 0,
@@ -3194,8 +2752,8 @@
         },
         "F": {
           "raw": 12,
-          "norm": 0.1176,
-          "weighted": 0.0353
+          "norm": 0.1519,
+          "weighted": 0.0456
         },
         "R": {
           "raw_days_ago": 2,
@@ -3228,8 +2786,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 0,
@@ -3262,8 +2820,8 @@
         },
         "F": {
           "raw": 9,
-          "norm": 0.0882,
-          "weighted": 0.0265
+          "norm": 0.1139,
+          "weighted": 0.0342
         },
         "R": {
           "raw_days_ago": 1,
@@ -3296,8 +2854,8 @@
         },
         "F": {
           "raw": 6,
-          "norm": 0.0588,
-          "weighted": 0.0176
+          "norm": 0.0759,
+          "weighted": 0.0228
         },
         "R": {
           "raw_days_ago": 1,
@@ -3330,8 +2888,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 1,
@@ -3364,8 +2922,8 @@
         },
         "F": {
           "raw": 13,
-          "norm": 0.1275,
-          "weighted": 0.0382
+          "norm": 0.1646,
+          "weighted": 0.0494
         },
         "R": {
           "raw_days_ago": 3,
@@ -3398,8 +2956,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 2,
@@ -3432,8 +2990,8 @@
         },
         "F": {
           "raw": 13,
-          "norm": 0.1275,
-          "weighted": 0.0382
+          "norm": 0.1646,
+          "weighted": 0.0494
         },
         "R": {
           "raw_days_ago": 1,
@@ -3466,8 +3024,8 @@
         },
         "F": {
           "raw": 7,
-          "norm": 0.0686,
-          "weighted": 0.0206
+          "norm": 0.0886,
+          "weighted": 0.0266
         },
         "R": {
           "raw_days_ago": 0,
@@ -3500,8 +3058,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 1,
@@ -3534,8 +3092,8 @@
         },
         "F": {
           "raw": 19,
-          "norm": 0.1863,
-          "weighted": 0.0559
+          "norm": 0.2405,
+          "weighted": 0.0722
         },
         "R": {
           "raw_days_ago": 1,
@@ -3568,8 +3126,8 @@
         },
         "F": {
           "raw": 8,
-          "norm": 0.0784,
-          "weighted": 0.0235
+          "norm": 0.1013,
+          "weighted": 0.0304
         },
         "R": {
           "raw_days_ago": 1,
@@ -3602,8 +3160,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 0,
@@ -3636,8 +3194,8 @@
         },
         "F": {
           "raw": 7,
-          "norm": 0.0686,
-          "weighted": 0.0206
+          "norm": 0.0886,
+          "weighted": 0.0266
         },
         "R": {
           "raw_days_ago": 3,
@@ -3670,8 +3228,8 @@
         },
         "F": {
           "raw": 6,
-          "norm": 0.0588,
-          "weighted": 0.0176
+          "norm": 0.0759,
+          "weighted": 0.0228
         },
         "R": {
           "raw_days_ago": 1,
@@ -3704,8 +3262,8 @@
         },
         "F": {
           "raw": 6,
-          "norm": 0.0588,
-          "weighted": 0.0176
+          "norm": 0.0759,
+          "weighted": 0.0228
         },
         "R": {
           "raw_days_ago": 0,
@@ -3729,7 +3287,7 @@
       "channel": "rucodefestival",
       "post_id": 4287,
       "score": 0.2887,
-      "tertile": "bot",
+      "tertile": "mid",
       "components": {
         "Q": {
           "raw": 0.26,
@@ -3738,8 +3296,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 1,
@@ -3763,7 +3321,7 @@
       "channel": "flash_ege",
       "post_id": 15930,
       "score": 0.2868,
-      "tertile": "bot",
+      "tertile": "mid",
       "components": {
         "Q": {
           "raw": 0.1,
@@ -3772,8 +3330,8 @@
         },
         "F": {
           "raw": 6,
-          "norm": 0.0588,
-          "weighted": 0.0176
+          "norm": 0.0759,
+          "weighted": 0.0228
         },
         "R": {
           "raw_days_ago": 1,
@@ -3797,7 +3355,7 @@
       "channel": "pro100ege68",
       "post_id": 1334,
       "score": 0.2848,
-      "tertile": "bot",
+      "tertile": "mid",
       "components": {
         "Q": {
           "raw": 0.2,
@@ -3806,8 +3364,8 @@
         },
         "F": {
           "raw": 8,
-          "norm": 0.0784,
-          "weighted": 0.0235
+          "norm": 0.1013,
+          "weighted": 0.0304
         },
         "R": {
           "raw_days_ago": 1,
@@ -3831,7 +3389,7 @@
       "channel": "senya_infa",
       "post_id": 4320,
       "score": 0.2827,
-      "tertile": "bot",
+      "tertile": "mid",
       "components": {
         "Q": {
           "raw": 0.05,
@@ -3840,8 +3398,8 @@
         },
         "F": {
           "raw": 8,
-          "norm": 0.0784,
-          "weighted": 0.0235
+          "norm": 0.1013,
+          "weighted": 0.0304
         },
         "R": {
           "raw_days_ago": 0,
@@ -3874,8 +3432,8 @@
         },
         "F": {
           "raw": 6,
-          "norm": 0.0588,
-          "weighted": 0.0176
+          "norm": 0.0759,
+          "weighted": 0.0228
         },
         "R": {
           "raw_days_ago": 0,
@@ -3908,8 +3466,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 0,
@@ -3942,8 +3500,8 @@
         },
         "F": {
           "raw": 7,
-          "norm": 0.0686,
-          "weighted": 0.0206
+          "norm": 0.0886,
+          "weighted": 0.0266
         },
         "R": {
           "raw_days_ago": 1,
@@ -3976,8 +3534,8 @@
         },
         "F": {
           "raw": 6,
-          "norm": 0.0588,
-          "weighted": 0.0176
+          "norm": 0.0759,
+          "weighted": 0.0228
         },
         "R": {
           "raw_days_ago": 0,
@@ -4010,8 +3568,8 @@
         },
         "F": {
           "raw": 8,
-          "norm": 0.0784,
-          "weighted": 0.0235
+          "norm": 0.1013,
+          "weighted": 0.0304
         },
         "R": {
           "raw_days_ago": 1,
@@ -4044,8 +3602,8 @@
         },
         "F": {
           "raw": 7,
-          "norm": 0.0686,
-          "weighted": 0.0206
+          "norm": 0.0886,
+          "weighted": 0.0266
         },
         "R": {
           "raw_days_ago": 1,
@@ -4078,8 +3636,8 @@
         },
         "F": {
           "raw": 6,
-          "norm": 0.0588,
-          "weighted": 0.0176
+          "norm": 0.0759,
+          "weighted": 0.0228
         },
         "R": {
           "raw_days_ago": 2,
@@ -4112,8 +3670,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 1,
@@ -4146,8 +3704,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 1,
@@ -4180,8 +3738,8 @@
         },
         "F": {
           "raw": 6,
-          "norm": 0.0588,
-          "weighted": 0.0176
+          "norm": 0.0759,
+          "weighted": 0.0228
         },
         "R": {
           "raw_days_ago": 1,
@@ -4214,8 +3772,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 0,
@@ -4248,8 +3806,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 1,
@@ -4282,8 +3840,8 @@
         },
         "F": {
           "raw": 8,
-          "norm": 0.0784,
-          "weighted": 0.0235
+          "norm": 0.1013,
+          "weighted": 0.0304
         },
         "R": {
           "raw_days_ago": 1,
@@ -4316,8 +3874,8 @@
         },
         "F": {
           "raw": 40,
-          "norm": 0.3922,
-          "weighted": 0.1176
+          "norm": 0.5063,
+          "weighted": 0.1519
         },
         "R": {
           "raw_days_ago": 3,
@@ -4350,8 +3908,8 @@
         },
         "F": {
           "raw": 10,
-          "norm": 0.098,
-          "weighted": 0.0294
+          "norm": 0.1266,
+          "weighted": 0.038
         },
         "R": {
           "raw_days_ago": 2,
@@ -4384,8 +3942,8 @@
         },
         "F": {
           "raw": 6,
-          "norm": 0.0588,
-          "weighted": 0.0176
+          "norm": 0.0759,
+          "weighted": 0.0228
         },
         "R": {
           "raw_days_ago": 0,
@@ -4418,8 +3976,8 @@
         },
         "F": {
           "raw": 7,
-          "norm": 0.0686,
-          "weighted": 0.0206
+          "norm": 0.0886,
+          "weighted": 0.0266
         },
         "R": {
           "raw_days_ago": 0,
@@ -4452,8 +4010,8 @@
         },
         "F": {
           "raw": 9,
-          "norm": 0.0882,
-          "weighted": 0.0265
+          "norm": 0.1139,
+          "weighted": 0.0342
         },
         "R": {
           "raw_days_ago": 2,
@@ -4486,8 +4044,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 1,
@@ -4520,8 +4078,8 @@
         },
         "F": {
           "raw": 9,
-          "norm": 0.0882,
-          "weighted": 0.0265
+          "norm": 0.1139,
+          "weighted": 0.0342
         },
         "R": {
           "raw_days_ago": 2,
@@ -4554,8 +4112,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 1,
@@ -4588,8 +4146,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 1,
@@ -4622,8 +4180,8 @@
         },
         "F": {
           "raw": 9,
-          "norm": 0.0882,
-          "weighted": 0.0265
+          "norm": 0.1139,
+          "weighted": 0.0342
         },
         "R": {
           "raw_days_ago": 1,
@@ -4656,8 +4214,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 2,
@@ -4690,8 +4248,8 @@
         },
         "F": {
           "raw": 7,
-          "norm": 0.0686,
-          "weighted": 0.0206
+          "norm": 0.0886,
+          "weighted": 0.0266
         },
         "R": {
           "raw_days_ago": 1,
@@ -4724,8 +4282,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 1,
@@ -4758,8 +4316,8 @@
         },
         "F": {
           "raw": 6,
-          "norm": 0.0588,
-          "weighted": 0.0176
+          "norm": 0.0759,
+          "weighted": 0.0228
         },
         "R": {
           "raw_days_ago": 1,
@@ -4792,8 +4350,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 3,
@@ -4826,8 +4384,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 1,
@@ -4860,8 +4418,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 2,
@@ -4894,8 +4452,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 1,
@@ -4928,8 +4486,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 1,
@@ -4962,8 +4520,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 2,
@@ -4996,8 +4554,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 2,
@@ -5030,8 +4588,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 3,
@@ -5064,8 +4622,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 1,
@@ -5098,8 +4656,8 @@
         },
         "F": {
           "raw": 9,
-          "norm": 0.0882,
-          "weighted": 0.0265
+          "norm": 0.1139,
+          "weighted": 0.0342
         },
         "R": {
           "raw_days_ago": 3,
@@ -5132,8 +4690,8 @@
         },
         "F": {
           "raw": 6,
-          "norm": 0.0588,
-          "weighted": 0.0176
+          "norm": 0.0759,
+          "weighted": 0.0228
         },
         "R": {
           "raw_days_ago": 3,
@@ -5166,8 +4724,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 2,
@@ -5200,8 +4758,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 2,
@@ -5234,8 +4792,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 2,
@@ -5268,8 +4826,8 @@
         },
         "F": {
           "raw": 6,
-          "norm": 0.0588,
-          "weighted": 0.0176
+          "norm": 0.0759,
+          "weighted": 0.0228
         },
         "R": {
           "raw_days_ago": 2,
@@ -5302,8 +4860,8 @@
         },
         "F": {
           "raw": 10,
-          "norm": 0.098,
-          "weighted": 0.0294
+          "norm": 0.1266,
+          "weighted": 0.038
         },
         "R": {
           "raw_days_ago": 3,
@@ -5336,8 +4894,8 @@
         },
         "F": {
           "raw": 9,
-          "norm": 0.0882,
-          "weighted": 0.0265
+          "norm": 0.1139,
+          "weighted": 0.0342
         },
         "R": {
           "raw_days_ago": 3,
@@ -5370,8 +4928,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 2,
@@ -5404,8 +4962,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 3,
@@ -5438,8 +4996,8 @@
         },
         "F": {
           "raw": 7,
-          "norm": 0.0686,
-          "weighted": 0.0206
+          "norm": 0.0886,
+          "weighted": 0.0266
         },
         "R": {
           "raw_days_ago": 3,
@@ -5472,8 +5030,8 @@
         },
         "F": {
           "raw": 9,
-          "norm": 0.0882,
-          "weighted": 0.0265
+          "norm": 0.1139,
+          "weighted": 0.0342
         },
         "R": {
           "raw_days_ago": 3,
@@ -5506,8 +5064,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 3,
@@ -5540,8 +5098,8 @@
         },
         "F": {
           "raw": 7,
-          "norm": 0.0686,
-          "weighted": 0.0206
+          "norm": 0.0886,
+          "weighted": 0.0266
         },
         "R": {
           "raw_days_ago": 2,
@@ -5574,8 +5132,8 @@
         },
         "F": {
           "raw": 5,
-          "norm": 0.049,
-          "weighted": 0.0147
+          "norm": 0.0633,
+          "weighted": 0.019
         },
         "R": {
           "raw_days_ago": 3,
