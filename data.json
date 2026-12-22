@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-21T10:05:02.151846+00:00",
+  "generated_at": "2026-12-22T10:05:00.967792+00:00",
   "stats": {
-    "total_items": 151,
+    "total_items": 152,
     "channels_count": 19,
-    "avg_score": 0.5508,
-    "max_score": 2.4139,
+    "avg_score": 0.5637,
+    "max_score": 2.5091,
     "min_score": 0.0941
   },
   "thresholds": {
-    "tertile_top_min": 0.3606,
+    "tertile_top_min": 0.37,
     "tertile_mid_min": 0.2827
   },
   "weights": {
@@ -18,6 +18,40 @@
     "V": 0.1
   },
   "items": [
+    {
+      "id": "pro100ege68_1340",
+      "channel": "pro100ege68",
+      "post_id": 1340,
+      "score": 2.5091,
+      "tertile": "top",
+      "components": {
+        "Q": {
+          "raw": 0.07,
+          "norm": 0.1029,
+          "weighted": 0.0412
+        },
+        "F": {
+          "raw": 5,
+          "norm": 0.0633,
+          "weighted": 0.019
+        },
+        "R": {
+          "raw_days_ago": 0,
+          "norm": 1.0,
+          "weighted": 0.2
+        },
+        "V": {
+          "raw": 768,
+          "norm": 0.1283,
+          "weighted": 0.0128
+        }
+      },
+      "text": "Ходят слухи, что теперь станцию ЕГЭ можно открывать вот так.\n\nРаньше можно было открывать её только во весь экран. Это было жутко неудобно.\n\nА сейчас можно менять размер.\n\nЭто правда или нас дезинформировали?\nКто был на ЕГКР или пробнике – Вам удалось так сделать?",
+      "link": "https://t.me/pro100ege68/1340",
+      "date": "2026-12-21T10:39:01+00:00",
+      "reason": "Очень свежий пост (сегодня/вчера) | Высокая вовлечённость (много репостов) | Много просмотров",
+      "keyword": "ЕГЭ"
+    },
     {
       "id": "infa_vikusya_10568",
       "channel": "infa_vikusya",
@@ -1689,7 +1723,7 @@
       "channel": "senya_infa",
       "post_id": 4501,
       "score": 0.3606,
-      "tertile": "top",
+      "tertile": "mid",
       "components": {
         "Q": {
           "raw": 0.2,
