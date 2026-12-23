@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-22T10:05:00.967792+00:00",
+  "generated_at": "2026-12-23T10:05:00.799435+00:00",
   "stats": {
-    "total_items": 152,
+    "total_items": 155,
     "channels_count": 19,
-    "avg_score": 0.5637,
-    "max_score": 2.5091,
+    "avg_score": 0.6004,
+    "max_score": 2.64,
     "min_score": 0.0941
   },
   "thresholds": {
-    "tertile_top_min": 0.37,
-    "tertile_mid_min": 0.2827
+    "tertile_top_min": 0.3717,
+    "tertile_mid_min": 0.2848
   },
   "weights": {
     "Q": 0.4,
@@ -19,6 +19,40 @@
   },
   "items": [
     {
+      "id": "algo_easy_327",
+      "channel": "algo_easy",
+      "post_id": 327,
+      "score": 2.64,
+      "tertile": "top",
+      "components": {
+        "Q": {
+          "raw": 0.75,
+          "norm": 1.0,
+          "weighted": 0.4
+        },
+        "F": {
+          "raw": 108,
+          "norm": 1.0,
+          "weighted": 0.3
+        },
+        "R": {
+          "raw_days_ago": 0,
+          "norm": 1.0,
+          "weighted": 0.2
+        },
+        "V": {
+          "raw": 1878,
+          "norm": 0.3137,
+          "weighted": 0.0314
+        }
+      },
+      "text": "Всем привет, рюкзак, где вес = стоимости, может быть решен за O(S), при этом без сложного кода! \n\nВ файле есть перевод [оригинального блога на codeforces от Um_nik](https://codeforces.com/blog/entry/160077).",
+      "link": "https://t.me/algo_easy/327",
+      "date": "2026-12-22T18:19:49+00:00",
+      "reason": "Очень свежий пост (сегодня/вчера) | Высокая вовлечённость (много репостов) | Много просмотров | Активно репостят",
+      "keyword": "код"
+    },
+    {
       "id": "pro100ege68_1340",
       "channel": "pro100ege68",
       "post_id": 1340,
@@ -27,13 +61,13 @@
       "components": {
         "Q": {
           "raw": 0.07,
-          "norm": 0.1029,
-          "weighted": 0.0412
+          "norm": 0.0933,
+          "weighted": 0.0373
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 0,
@@ -53,6 +87,40 @@
       "keyword": "ЕГЭ"
     },
     {
+      "id": "infa_vikusya_10653",
+      "channel": "infa_vikusya",
+      "post_id": 10653,
+      "score": 2.4141,
+      "tertile": "top",
+      "components": {
+        "Q": {
+          "raw": 0.22,
+          "norm": 0.2933,
+          "weighted": 0.1173
+        },
+        "F": {
+          "raw": 21,
+          "norm": 0.1944,
+          "weighted": 0.0583
+        },
+        "R": {
+          "raw_days_ago": 0,
+          "norm": 1.0,
+          "weighted": 0.2
+        },
+        "V": {
+          "raw": 3385,
+          "norm": 0.5655,
+          "weighted": 0.0565
+        }
+      },
+      "text": "**СКОЛЬКО учить ЕГЭ ИНФУ на 80+?? **\n\nвыше рассказываю прямую зависимость от старта подготовки и со временем подготовки, дальше уже чиллить становиться сложнее!!\n\nеще больше видео для подготовки [есть в моем тик-токе](https://www.tiktok.com/@vika.inf) 🎥",
+      "link": "https://t.me/infa_vikusya/10653",
+      "date": "2026-12-22T13:06:12+00:00",
+      "reason": "Очень свежий пост (сегодня/вчера) | Высокая вовлечённость (много репостов) | Много просмотров | Активно репостят",
+      "keyword": "ЕГЭ"
+    },
+    {
       "id": "infa_vikusya_10568",
       "channel": "infa_vikusya",
       "post_id": 10568,
@@ -61,13 +129,13 @@
       "components": {
         "Q": {
           "raw": 0.13,
-          "norm": 0.1912,
-          "weighted": 0.0765
+          "norm": 0.1733,
+          "weighted": 0.0693
         },
         "F": {
           "raw": 8,
-          "norm": 0.1013,
-          "weighted": 0.0304
+          "norm": 0.0741,
+          "weighted": 0.0222
         },
         "R": {
           "raw_days_ago": 0,
@@ -95,13 +163,13 @@
       "components": {
         "Q": {
           "raw": 0.23,
-          "norm": 0.3382,
-          "weighted": 0.1353
+          "norm": 0.3067,
+          "weighted": 0.1227
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 3,
@@ -129,13 +197,13 @@
       "components": {
         "Q": {
           "raw": 0.53,
-          "norm": 0.7794,
-          "weighted": 0.3118
+          "norm": 0.7067,
+          "weighted": 0.2827
         },
         "F": {
           "raw": 11,
-          "norm": 0.1392,
-          "weighted": 0.0418
+          "norm": 0.1019,
+          "weighted": 0.0306
         },
         "R": {
           "raw_days_ago": 0,
@@ -163,13 +231,13 @@
       "components": {
         "Q": {
           "raw": 0.33,
-          "norm": 0.4853,
-          "weighted": 0.1941
+          "norm": 0.44,
+          "weighted": 0.176
         },
         "F": {
           "raw": 7,
-          "norm": 0.0886,
-          "weighted": 0.0266
+          "norm": 0.0648,
+          "weighted": 0.0194
         },
         "R": {
           "raw_days_ago": 1,
@@ -197,13 +265,13 @@
       "components": {
         "Q": {
           "raw": 0.22,
-          "norm": 0.3235,
-          "weighted": 0.1294
+          "norm": 0.2933,
+          "weighted": 0.1173
         },
         "F": {
           "raw": 15,
-          "norm": 0.1899,
-          "weighted": 0.057
+          "norm": 0.1389,
+          "weighted": 0.0417
         },
         "R": {
           "raw_days_ago": 1,
@@ -231,13 +299,13 @@
       "components": {
         "Q": {
           "raw": 0.33,
-          "norm": 0.4853,
-          "weighted": 0.1941
+          "norm": 0.44,
+          "weighted": 0.176
         },
         "F": {
           "raw": 8,
-          "norm": 0.1013,
-          "weighted": 0.0304
+          "norm": 0.0741,
+          "weighted": 0.0222
         },
         "R": {
           "raw_days_ago": 0,
@@ -265,13 +333,13 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2667,
+          "weighted": 0.1067
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 2,
@@ -299,13 +367,13 @@
       "components": {
         "Q": {
           "raw": 0.08,
-          "norm": 0.1176,
-          "weighted": 0.0471
+          "norm": 0.1067,
+          "weighted": 0.0427
         },
         "F": {
           "raw": 7,
-          "norm": 0.0886,
-          "weighted": 0.0266
+          "norm": 0.0648,
+          "weighted": 0.0194
         },
         "R": {
           "raw_days_ago": 0,
@@ -333,13 +401,13 @@
       "components": {
         "Q": {
           "raw": 0.16,
-          "norm": 0.2353,
-          "weighted": 0.0941
+          "norm": 0.2133,
+          "weighted": 0.0853
         },
         "F": {
           "raw": 6,
-          "norm": 0.0759,
-          "weighted": 0.0228
+          "norm": 0.0556,
+          "weighted": 0.0167
         },
         "R": {
           "raw_days_ago": 0,
@@ -367,13 +435,13 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1333,
+          "weighted": 0.0533
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 1,
@@ -401,13 +469,13 @@
       "components": {
         "Q": {
           "raw": 0.25,
-          "norm": 0.3676,
-          "weighted": 0.1471
+          "norm": 0.3333,
+          "weighted": 0.1333
         },
         "F": {
           "raw": 7,
-          "norm": 0.0886,
-          "weighted": 0.0266
+          "norm": 0.0648,
+          "weighted": 0.0194
         },
         "R": {
           "raw_days_ago": 1,
@@ -435,13 +503,13 @@
       "components": {
         "Q": {
           "raw": 0.15,
-          "norm": 0.2206,
-          "weighted": 0.0882
+          "norm": 0.2,
+          "weighted": 0.08
         },
         "F": {
           "raw": 8,
-          "norm": 0.1013,
-          "weighted": 0.0304
+          "norm": 0.0741,
+          "weighted": 0.0222
         },
         "R": {
           "raw_days_ago": 0,
@@ -469,13 +537,13 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2667,
+          "weighted": 0.1067
         },
         "F": {
           "raw": 7,
-          "norm": 0.0886,
-          "weighted": 0.0266
+          "norm": 0.0648,
+          "weighted": 0.0194
         },
         "R": {
           "raw_days_ago": 0,
@@ -503,13 +571,13 @@
       "components": {
         "Q": {
           "raw": 0.28,
-          "norm": 0.4118,
-          "weighted": 0.1647
+          "norm": 0.3733,
+          "weighted": 0.1493
         },
         "F": {
           "raw": 32,
-          "norm": 0.4051,
-          "weighted": 0.1215
+          "norm": 0.2963,
+          "weighted": 0.0889
         },
         "R": {
           "raw_days_ago": 1,
@@ -529,6 +597,40 @@
       "keyword": "код"
     },
     {
+      "id": "rucodefestival_4291",
+      "channel": "rucodefestival",
+      "post_id": 4291,
+      "score": 2.3259,
+      "tertile": "top",
+      "components": {
+        "Q": {
+          "raw": 0.4,
+          "norm": 0.5333,
+          "weighted": 0.2133
+        },
+        "F": {
+          "raw": 7,
+          "norm": 0.0648,
+          "weighted": 0.0194
+        },
+        "R": {
+          "raw_days_ago": 0,
+          "norm": 1.0,
+          "weighted": 0.2
+        },
+        "V": {
+          "raw": 273,
+          "norm": 0.0456,
+          "weighted": 0.0046
+        }
+      },
+      "text": "🔝** ** **Пять вопросов победителю финалов и суперфиналов РуКод 2025 и 2026**\n\nЧто отличает хорошую задачу от по-настоящему красивой? Какие алгоритмы чаще всего выручают на соревнованиях? И какую тему победитель сам предложил бы для следующего чемпионата?\n\nЭти вопросы мы задали Фёдору Ромашову после финала РуКод 2026. С тех пор список его достижений пополнился: Фёдор одержал победу и в суперфинале этого сезона!\n__\n__💫__ __ __А ещё Фёдор вошёл в историю спортивного программирования, став первым об",
+      "link": "https://t.me/rucodefestival/4291",
+      "date": "2026-12-22T13:35:57+00:00",
+      "reason": "Очень свежий пост (сегодня/вчера) | Высокая вовлечённость (много репостов) | Много просмотров",
+      "keyword": "код"
+    },
+    {
       "id": "infa_vikusya_10463",
       "channel": "infa_vikusya",
       "post_id": 10463,
@@ -537,13 +639,13 @@
       "components": {
         "Q": {
           "raw": 0.31,
-          "norm": 0.4559,
-          "weighted": 0.1824
+          "norm": 0.4133,
+          "weighted": 0.1653
         },
         "F": {
           "raw": 28,
-          "norm": 0.3544,
-          "weighted": 0.1063
+          "norm": 0.2593,
+          "weighted": 0.0778
         },
         "R": {
           "raw_days_ago": 0,
@@ -571,13 +673,13 @@
       "components": {
         "Q": {
           "raw": 0.38,
-          "norm": 0.5588,
-          "weighted": 0.2235
+          "norm": 0.5067,
+          "weighted": 0.2027
         },
         "F": {
           "raw": 9,
-          "norm": 0.1139,
-          "weighted": 0.0342
+          "norm": 0.0833,
+          "weighted": 0.025
         },
         "R": {
           "raw_days_ago": 3,
@@ -605,13 +707,13 @@
       "components": {
         "Q": {
           "raw": 0.05,
-          "norm": 0.0735,
-          "weighted": 0.0294
+          "norm": 0.0667,
+          "weighted": 0.0267
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 3,
@@ -639,13 +741,13 @@
       "components": {
         "Q": {
           "raw": 0.68,
-          "norm": 1.0,
-          "weighted": 0.4
+          "norm": 0.9067,
+          "weighted": 0.3627
         },
         "F": {
           "raw": 15,
-          "norm": 0.1899,
-          "weighted": 0.057
+          "norm": 0.1389,
+          "weighted": 0.0417
         },
         "R": {
           "raw_days_ago": 0,
@@ -673,13 +775,13 @@
       "components": {
         "Q": {
           "raw": 0.55,
-          "norm": 0.8088,
-          "weighted": 0.3235
+          "norm": 0.7333,
+          "weighted": 0.2933
         },
         "F": {
           "raw": 79,
-          "norm": 1.0,
-          "weighted": 0.3
+          "norm": 0.7315,
+          "weighted": 0.2194
         },
         "R": {
           "raw_days_ago": 0,
@@ -707,13 +809,13 @@
       "components": {
         "Q": {
           "raw": 0.45,
-          "norm": 0.6618,
-          "weighted": 0.2647
+          "norm": 0.6,
+          "weighted": 0.24
         },
         "F": {
           "raw": 6,
-          "norm": 0.0759,
-          "weighted": 0.0228
+          "norm": 0.0556,
+          "weighted": 0.0167
         },
         "R": {
           "raw_days_ago": 0,
@@ -741,13 +843,13 @@
       "components": {
         "Q": {
           "raw": 0.45,
-          "norm": 0.6618,
-          "weighted": 0.2647
+          "norm": 0.6,
+          "weighted": 0.24
         },
         "F": {
           "raw": 14,
-          "norm": 0.1772,
-          "weighted": 0.0532
+          "norm": 0.1296,
+          "weighted": 0.0389
         },
         "R": {
           "raw_days_ago": 0,
@@ -775,13 +877,13 @@
       "components": {
         "Q": {
           "raw": 0.59,
-          "norm": 0.8676,
-          "weighted": 0.3471
+          "norm": 0.7867,
+          "weighted": 0.3147
         },
         "F": {
           "raw": 13,
-          "norm": 0.1646,
-          "weighted": 0.0494
+          "norm": 0.1204,
+          "weighted": 0.0361
         },
         "R": {
           "raw_days_ago": 0,
@@ -809,13 +911,13 @@
       "components": {
         "Q": {
           "raw": 0.43,
-          "norm": 0.6324,
-          "weighted": 0.2529
+          "norm": 0.5733,
+          "weighted": 0.2293
         },
         "F": {
           "raw": 32,
-          "norm": 0.4051,
-          "weighted": 0.1215
+          "norm": 0.2963,
+          "weighted": 0.0889
         },
         "R": {
           "raw_days_ago": 0,
@@ -843,13 +945,13 @@
       "components": {
         "Q": {
           "raw": 0.65,
-          "norm": 0.9559,
-          "weighted": 0.3824
+          "norm": 0.8667,
+          "weighted": 0.3467
         },
         "F": {
           "raw": 26,
-          "norm": 0.3291,
-          "weighted": 0.0987
+          "norm": 0.2407,
+          "weighted": 0.0722
         },
         "R": {
           "raw_days_ago": 0,
@@ -877,13 +979,13 @@
       "components": {
         "Q": {
           "raw": 0.28,
-          "norm": 0.4118,
-          "weighted": 0.1647
+          "norm": 0.3733,
+          "weighted": 0.1493
         },
         "F": {
           "raw": 17,
-          "norm": 0.2152,
-          "weighted": 0.0646
+          "norm": 0.1574,
+          "weighted": 0.0472
         },
         "R": {
           "raw_days_ago": 1,
@@ -911,13 +1013,13 @@
       "components": {
         "Q": {
           "raw": 0.38,
-          "norm": 0.5588,
-          "weighted": 0.2235
+          "norm": 0.5067,
+          "weighted": 0.2027
         },
         "F": {
           "raw": 17,
-          "norm": 0.2152,
-          "weighted": 0.0646
+          "norm": 0.1574,
+          "weighted": 0.0472
         },
         "R": {
           "raw_days_ago": 0,
@@ -945,13 +1047,13 @@
       "components": {
         "Q": {
           "raw": 0.51,
-          "norm": 0.75,
-          "weighted": 0.3
+          "norm": 0.68,
+          "weighted": 0.272
         },
         "F": {
           "raw": 6,
-          "norm": 0.0759,
-          "weighted": 0.0228
+          "norm": 0.0556,
+          "weighted": 0.0167
         },
         "R": {
           "raw_days_ago": 1,
@@ -979,13 +1081,13 @@
       "components": {
         "Q": {
           "raw": 0.35,
-          "norm": 0.5147,
-          "weighted": 0.2059
+          "norm": 0.4667,
+          "weighted": 0.1867
         },
         "F": {
           "raw": 11,
-          "norm": 0.1392,
-          "weighted": 0.0418
+          "norm": 0.1019,
+          "weighted": 0.0306
         },
         "R": {
           "raw_days_ago": 0,
@@ -1013,13 +1115,13 @@
       "components": {
         "Q": {
           "raw": 0.55,
-          "norm": 0.8088,
-          "weighted": 0.3235
+          "norm": 0.7333,
+          "weighted": 0.2933
         },
         "F": {
           "raw": 11,
-          "norm": 0.1392,
-          "weighted": 0.0418
+          "norm": 0.1019,
+          "weighted": 0.0306
         },
         "R": {
           "raw_days_ago": 0,
@@ -1047,13 +1149,13 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2667,
+          "weighted": 0.1067
         },
         "F": {
           "raw": 12,
-          "norm": 0.1519,
-          "weighted": 0.0456
+          "norm": 0.1111,
+          "weighted": 0.0333
         },
         "R": {
           "raw_days_ago": 0,
@@ -1081,13 +1183,13 @@
       "components": {
         "Q": {
           "raw": 0.36,
-          "norm": 0.5294,
-          "weighted": 0.2118
+          "norm": 0.48,
+          "weighted": 0.192
         },
         "F": {
           "raw": 6,
-          "norm": 0.0759,
-          "weighted": 0.0228
+          "norm": 0.0556,
+          "weighted": 0.0167
         },
         "R": {
           "raw_days_ago": 0,
@@ -1115,13 +1217,13 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2667,
+          "weighted": 0.1067
         },
         "F": {
           "raw": 17,
-          "norm": 0.2152,
-          "weighted": 0.0646
+          "norm": 0.1574,
+          "weighted": 0.0472
         },
         "R": {
           "raw_days_ago": 2,
@@ -1149,13 +1251,13 @@
       "components": {
         "Q": {
           "raw": 0.23,
-          "norm": 0.3382,
-          "weighted": 0.1353
+          "norm": 0.3067,
+          "weighted": 0.1227
         },
         "F": {
           "raw": 12,
-          "norm": 0.1519,
-          "weighted": 0.0456
+          "norm": 0.1111,
+          "weighted": 0.0333
         },
         "R": {
           "raw_days_ago": 0,
@@ -1183,13 +1285,13 @@
       "components": {
         "Q": {
           "raw": 0.45,
-          "norm": 0.6618,
-          "weighted": 0.2647
+          "norm": 0.6,
+          "weighted": 0.24
         },
         "F": {
           "raw": 15,
-          "norm": 0.1899,
-          "weighted": 0.057
+          "norm": 0.1389,
+          "weighted": 0.0417
         },
         "R": {
           "raw_days_ago": 0,
@@ -1217,13 +1319,13 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2667,
+          "weighted": 0.1067
         },
         "F": {
           "raw": 16,
-          "norm": 0.2025,
-          "weighted": 0.0608
+          "norm": 0.1481,
+          "weighted": 0.0444
         },
         "R": {
           "raw_days_ago": 0,
@@ -1251,13 +1353,13 @@
       "components": {
         "Q": {
           "raw": 0.33,
-          "norm": 0.4853,
-          "weighted": 0.1941
+          "norm": 0.44,
+          "weighted": 0.176
         },
         "F": {
           "raw": 48,
-          "norm": 0.6076,
-          "weighted": 0.1823
+          "norm": 0.4444,
+          "weighted": 0.1333
         },
         "R": {
           "raw_days_ago": 2,
@@ -1285,13 +1387,13 @@
       "components": {
         "Q": {
           "raw": 0.35,
-          "norm": 0.5147,
-          "weighted": 0.2059
+          "norm": 0.4667,
+          "weighted": 0.1867
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 0,
@@ -1319,13 +1421,13 @@
       "components": {
         "Q": {
           "raw": 0.22,
-          "norm": 0.3235,
-          "weighted": 0.1294
+          "norm": 0.2933,
+          "weighted": 0.1173
         },
         "F": {
           "raw": 27,
-          "norm": 0.3418,
-          "weighted": 0.1025
+          "norm": 0.25,
+          "weighted": 0.075
         },
         "R": {
           "raw_days_ago": 2,
@@ -1353,13 +1455,13 @@
       "components": {
         "Q": {
           "raw": 0.25,
-          "norm": 0.3676,
-          "weighted": 0.1471
+          "norm": 0.3333,
+          "weighted": 0.1333
         },
         "F": {
           "raw": 18,
-          "norm": 0.2278,
-          "weighted": 0.0684
+          "norm": 0.1667,
+          "weighted": 0.05
         },
         "R": {
           "raw_days_ago": 1,
@@ -1387,13 +1489,13 @@
       "components": {
         "Q": {
           "raw": 0.3,
-          "norm": 0.4412,
-          "weighted": 0.1765
+          "norm": 0.4,
+          "weighted": 0.16
         },
         "F": {
           "raw": 12,
-          "norm": 0.1519,
-          "weighted": 0.0456
+          "norm": 0.1111,
+          "weighted": 0.0333
         },
         "R": {
           "raw_days_ago": 1,
@@ -1421,13 +1523,13 @@
       "components": {
         "Q": {
           "raw": 0.25,
-          "norm": 0.3676,
-          "weighted": 0.1471
+          "norm": 0.3333,
+          "weighted": 0.1333
         },
         "F": {
           "raw": 31,
-          "norm": 0.3924,
-          "weighted": 0.1177
+          "norm": 0.287,
+          "weighted": 0.0861
         },
         "R": {
           "raw_days_ago": 1,
@@ -1455,13 +1557,13 @@
       "components": {
         "Q": {
           "raw": 0.3,
-          "norm": 0.4412,
-          "weighted": 0.1765
+          "norm": 0.4,
+          "weighted": 0.16
         },
         "F": {
           "raw": 7,
-          "norm": 0.0886,
-          "weighted": 0.0266
+          "norm": 0.0648,
+          "weighted": 0.0194
         },
         "R": {
           "raw_days_ago": 1,
@@ -1489,13 +1591,13 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2667,
+          "weighted": 0.1067
         },
         "F": {
           "raw": 7,
-          "norm": 0.0886,
-          "weighted": 0.0266
+          "norm": 0.0648,
+          "weighted": 0.0194
         },
         "R": {
           "raw_days_ago": 0,
@@ -1523,13 +1625,13 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1333,
+          "weighted": 0.0533
         },
         "F": {
           "raw": 9,
-          "norm": 0.1139,
-          "weighted": 0.0342
+          "norm": 0.0833,
+          "weighted": 0.025
         },
         "R": {
           "raw_days_ago": 1,
@@ -1557,13 +1659,13 @@
       "components": {
         "Q": {
           "raw": 0.35,
-          "norm": 0.5147,
-          "weighted": 0.2059
+          "norm": 0.4667,
+          "weighted": 0.1867
         },
         "F": {
           "raw": 9,
-          "norm": 0.1139,
-          "weighted": 0.0342
+          "norm": 0.0833,
+          "weighted": 0.025
         },
         "R": {
           "raw_days_ago": 0,
@@ -1591,13 +1693,13 @@
       "components": {
         "Q": {
           "raw": 0.16,
-          "norm": 0.2353,
-          "weighted": 0.0941
+          "norm": 0.2133,
+          "weighted": 0.0853
         },
         "F": {
           "raw": 9,
-          "norm": 0.1139,
-          "weighted": 0.0342
+          "norm": 0.0833,
+          "weighted": 0.025
         },
         "R": {
           "raw_days_ago": 0,
@@ -1625,13 +1727,13 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2667,
+          "weighted": 0.1067
         },
         "F": {
           "raw": 6,
-          "norm": 0.0759,
-          "weighted": 0.0228
+          "norm": 0.0556,
+          "weighted": 0.0167
         },
         "R": {
           "raw_days_ago": 0,
@@ -1655,17 +1757,17 @@
       "channel": "informatik_bu",
       "post_id": 7576,
       "score": 0.3702,
-      "tertile": "top",
+      "tertile": "mid",
       "components": {
         "Q": {
           "raw": 0.17,
-          "norm": 0.25,
-          "weighted": 0.1
+          "norm": 0.2267,
+          "weighted": 0.0907
         },
         "F": {
           "raw": 9,
-          "norm": 0.1139,
-          "weighted": 0.0342
+          "norm": 0.0833,
+          "weighted": 0.025
         },
         "R": {
           "raw_days_ago": 0,
@@ -1689,17 +1791,17 @@
       "channel": "fpmi_mipt",
       "post_id": 1106,
       "score": 0.37,
-      "tertile": "top",
+      "tertile": "mid",
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2667,
+          "weighted": 0.1067
         },
         "F": {
           "raw": 6,
-          "norm": 0.0759,
-          "weighted": 0.0228
+          "norm": 0.0556,
+          "weighted": 0.0167
         },
         "R": {
           "raw_days_ago": 0,
@@ -1727,13 +1829,13 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2667,
+          "weighted": 0.1067
         },
         "F": {
           "raw": 6,
-          "norm": 0.0759,
-          "weighted": 0.0228
+          "norm": 0.0556,
+          "weighted": 0.0167
         },
         "R": {
           "raw_days_ago": 0,
@@ -1761,13 +1863,13 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2667,
+          "weighted": 0.1067
         },
         "F": {
           "raw": 7,
-          "norm": 0.0886,
-          "weighted": 0.0266
+          "norm": 0.0648,
+          "weighted": 0.0194
         },
         "R": {
           "raw_days_ago": 0,
@@ -1795,13 +1897,13 @@
       "components": {
         "Q": {
           "raw": 0.23,
-          "norm": 0.3382,
-          "weighted": 0.1353
+          "norm": 0.3067,
+          "weighted": 0.1227
         },
         "F": {
           "raw": 18,
-          "norm": 0.2278,
-          "weighted": 0.0684
+          "norm": 0.1667,
+          "weighted": 0.05
         },
         "R": {
           "raw_days_ago": 2,
@@ -1829,13 +1931,13 @@
       "components": {
         "Q": {
           "raw": 0.18,
-          "norm": 0.2647,
-          "weighted": 0.1059
+          "norm": 0.24,
+          "weighted": 0.096
         },
         "F": {
           "raw": 13,
-          "norm": 0.1646,
-          "weighted": 0.0494
+          "norm": 0.1204,
+          "weighted": 0.0361
         },
         "R": {
           "raw_days_ago": 1,
@@ -1863,13 +1965,13 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1333,
+          "weighted": 0.0533
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 0,
@@ -1897,13 +1999,13 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2667,
+          "weighted": 0.1067
         },
         "F": {
           "raw": 38,
-          "norm": 0.481,
-          "weighted": 0.1443
+          "norm": 0.3519,
+          "weighted": 0.1056
         },
         "R": {
           "raw_days_ago": 2,
@@ -1931,13 +2033,13 @@
       "components": {
         "Q": {
           "raw": 0.13,
-          "norm": 0.1912,
-          "weighted": 0.0765
+          "norm": 0.1733,
+          "weighted": 0.0693
         },
         "F": {
           "raw": 6,
-          "norm": 0.0759,
-          "weighted": 0.0228
+          "norm": 0.0556,
+          "weighted": 0.0167
         },
         "R": {
           "raw_days_ago": 0,
@@ -1965,13 +2067,13 @@
       "components": {
         "Q": {
           "raw": 0.15,
-          "norm": 0.2206,
-          "weighted": 0.0882
+          "norm": 0.2,
+          "weighted": 0.08
         },
         "F": {
           "raw": 9,
-          "norm": 0.1139,
-          "weighted": 0.0342
+          "norm": 0.0833,
+          "weighted": 0.025
         },
         "R": {
           "raw_days_ago": 0,
@@ -1999,13 +2101,13 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2667,
+          "weighted": 0.1067
         },
         "F": {
           "raw": 10,
-          "norm": 0.1266,
-          "weighted": 0.038
+          "norm": 0.0926,
+          "weighted": 0.0278
         },
         "R": {
           "raw_days_ago": 0,
@@ -2033,13 +2135,13 @@
       "components": {
         "Q": {
           "raw": 0.25,
-          "norm": 0.3676,
-          "weighted": 0.1471
+          "norm": 0.3333,
+          "weighted": 0.1333
         },
         "F": {
           "raw": 9,
-          "norm": 0.1139,
-          "weighted": 0.0342
+          "norm": 0.0833,
+          "weighted": 0.025
         },
         "R": {
           "raw_days_ago": 0,
@@ -2067,13 +2169,13 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1333,
+          "weighted": 0.0533
         },
         "F": {
           "raw": 8,
-          "norm": 0.1013,
-          "weighted": 0.0304
+          "norm": 0.0741,
+          "weighted": 0.0222
         },
         "R": {
           "raw_days_ago": 0,
@@ -2101,13 +2203,13 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2667,
+          "weighted": 0.1067
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 0,
@@ -2135,13 +2237,13 @@
       "components": {
         "Q": {
           "raw": 0.31,
-          "norm": 0.4559,
-          "weighted": 0.1824
+          "norm": 0.4133,
+          "weighted": 0.1653
         },
         "F": {
           "raw": 8,
-          "norm": 0.1013,
-          "weighted": 0.0304
+          "norm": 0.0741,
+          "weighted": 0.0222
         },
         "R": {
           "raw_days_ago": 1,
@@ -2169,13 +2271,13 @@
       "components": {
         "Q": {
           "raw": 0.35,
-          "norm": 0.5147,
-          "weighted": 0.2059
+          "norm": 0.4667,
+          "weighted": 0.1867
         },
         "F": {
           "raw": 7,
-          "norm": 0.0886,
-          "weighted": 0.0266
+          "norm": 0.0648,
+          "weighted": 0.0194
         },
         "R": {
           "raw_days_ago": 1,
@@ -2203,13 +2305,13 @@
       "components": {
         "Q": {
           "raw": 0.3,
-          "norm": 0.4412,
-          "weighted": 0.1765
+          "norm": 0.4,
+          "weighted": 0.16
         },
         "F": {
           "raw": 21,
-          "norm": 0.2658,
-          "weighted": 0.0797
+          "norm": 0.1944,
+          "weighted": 0.0583
         },
         "R": {
           "raw_days_ago": 1,
@@ -2237,13 +2339,13 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1333,
+          "weighted": 0.0533
         },
         "F": {
           "raw": 6,
-          "norm": 0.0759,
-          "weighted": 0.0228
+          "norm": 0.0556,
+          "weighted": 0.0167
         },
         "R": {
           "raw_days_ago": 0,
@@ -2271,13 +2373,13 @@
       "components": {
         "Q": {
           "raw": 0.28,
-          "norm": 0.4118,
-          "weighted": 0.1647
+          "norm": 0.3733,
+          "weighted": 0.1493
         },
         "F": {
           "raw": 16,
-          "norm": 0.2025,
-          "weighted": 0.0608
+          "norm": 0.1481,
+          "weighted": 0.0444
         },
         "R": {
           "raw_days_ago": 2,
@@ -2305,13 +2407,13 @@
       "components": {
         "Q": {
           "raw": 0.15,
-          "norm": 0.2206,
-          "weighted": 0.0882
+          "norm": 0.2,
+          "weighted": 0.08
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 0,
@@ -2339,13 +2441,13 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1333,
+          "weighted": 0.0533
         },
         "F": {
           "raw": 7,
-          "norm": 0.0886,
-          "weighted": 0.0266
+          "norm": 0.0648,
+          "weighted": 0.0194
         },
         "R": {
           "raw_days_ago": 0,
@@ -2373,13 +2475,13 @@
       "components": {
         "Q": {
           "raw": 0.35,
-          "norm": 0.5147,
-          "weighted": 0.2059
+          "norm": 0.4667,
+          "weighted": 0.1867
         },
         "F": {
           "raw": 6,
-          "norm": 0.0759,
-          "weighted": 0.0228
+          "norm": 0.0556,
+          "weighted": 0.0167
         },
         "R": {
           "raw_days_ago": 1,
@@ -2407,13 +2509,13 @@
       "components": {
         "Q": {
           "raw": 0.17,
-          "norm": 0.25,
-          "weighted": 0.1
+          "norm": 0.2267,
+          "weighted": 0.0907
         },
         "F": {
           "raw": 6,
-          "norm": 0.0759,
-          "weighted": 0.0228
+          "norm": 0.0556,
+          "weighted": 0.0167
         },
         "R": {
           "raw_days_ago": 0,
@@ -2441,13 +2543,13 @@
       "components": {
         "Q": {
           "raw": 0.25,
-          "norm": 0.3676,
-          "weighted": 0.1471
+          "norm": 0.3333,
+          "weighted": 0.1333
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 1,
@@ -2475,13 +2577,13 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1333,
+          "weighted": 0.0533
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 0,
@@ -2509,13 +2611,13 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1333,
+          "weighted": 0.0533
         },
         "F": {
           "raw": 7,
-          "norm": 0.0886,
-          "weighted": 0.0266
+          "norm": 0.0648,
+          "weighted": 0.0194
         },
         "R": {
           "raw_days_ago": 0,
@@ -2543,13 +2645,13 @@
       "components": {
         "Q": {
           "raw": 0.17,
-          "norm": 0.25,
-          "weighted": 0.1
+          "norm": 0.2267,
+          "weighted": 0.0907
         },
         "F": {
           "raw": 6,
-          "norm": 0.0759,
-          "weighted": 0.0228
+          "norm": 0.0556,
+          "weighted": 0.0167
         },
         "R": {
           "raw_days_ago": 0,
@@ -2577,13 +2679,13 @@
       "components": {
         "Q": {
           "raw": 0.17,
-          "norm": 0.25,
-          "weighted": 0.1
+          "norm": 0.2267,
+          "weighted": 0.0907
         },
         "F": {
           "raw": 13,
-          "norm": 0.1646,
-          "weighted": 0.0494
+          "norm": 0.1204,
+          "weighted": 0.0361
         },
         "R": {
           "raw_days_ago": 1,
@@ -2611,13 +2713,13 @@
       "components": {
         "Q": {
           "raw": 0.29,
-          "norm": 0.4265,
-          "weighted": 0.1706
+          "norm": 0.3867,
+          "weighted": 0.1547
         },
         "F": {
           "raw": 10,
-          "norm": 0.1266,
-          "weighted": 0.038
+          "norm": 0.0926,
+          "weighted": 0.0278
         },
         "R": {
           "raw_days_ago": 2,
@@ -2645,13 +2747,13 @@
       "components": {
         "Q": {
           "raw": 0.16,
-          "norm": 0.2353,
-          "weighted": 0.0941
+          "norm": 0.2133,
+          "weighted": 0.0853
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 0,
@@ -2679,13 +2781,13 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1333,
+          "weighted": 0.0533
         },
         "F": {
           "raw": 8,
-          "norm": 0.1013,
-          "weighted": 0.0304
+          "norm": 0.0741,
+          "weighted": 0.0222
         },
         "R": {
           "raw_days_ago": 0,
@@ -2713,13 +2815,13 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1333,
+          "weighted": 0.0533
         },
         "F": {
           "raw": 6,
-          "norm": 0.0759,
-          "weighted": 0.0228
+          "norm": 0.0556,
+          "weighted": 0.0167
         },
         "R": {
           "raw_days_ago": 1,
@@ -2747,13 +2849,13 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2667,
+          "weighted": 0.1067
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 0,
@@ -2781,13 +2883,13 @@
       "components": {
         "Q": {
           "raw": 0.36,
-          "norm": 0.5294,
-          "weighted": 0.2118
+          "norm": 0.48,
+          "weighted": 0.192
         },
         "F": {
           "raw": 12,
-          "norm": 0.1519,
-          "weighted": 0.0456
+          "norm": 0.1111,
+          "weighted": 0.0333
         },
         "R": {
           "raw_days_ago": 2,
@@ -2815,13 +2917,13 @@
       "components": {
         "Q": {
           "raw": 0.13,
-          "norm": 0.1912,
-          "weighted": 0.0765
+          "norm": 0.1733,
+          "weighted": 0.0693
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 0,
@@ -2849,13 +2951,13 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1333,
+          "weighted": 0.0533
         },
         "F": {
           "raw": 9,
-          "norm": 0.1139,
-          "weighted": 0.0342
+          "norm": 0.0833,
+          "weighted": 0.025
         },
         "R": {
           "raw_days_ago": 1,
@@ -2883,13 +2985,13 @@
       "components": {
         "Q": {
           "raw": 0.19,
-          "norm": 0.2794,
-          "weighted": 0.1118
+          "norm": 0.2533,
+          "weighted": 0.1013
         },
         "F": {
           "raw": 6,
-          "norm": 0.0759,
-          "weighted": 0.0228
+          "norm": 0.0556,
+          "weighted": 0.0167
         },
         "R": {
           "raw_days_ago": 1,
@@ -2917,13 +3019,13 @@
       "components": {
         "Q": {
           "raw": 0.25,
-          "norm": 0.3676,
-          "weighted": 0.1471
+          "norm": 0.3333,
+          "weighted": 0.1333
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 1,
@@ -2951,13 +3053,13 @@
       "components": {
         "Q": {
           "raw": 0.29,
-          "norm": 0.4265,
-          "weighted": 0.1706
+          "norm": 0.3867,
+          "weighted": 0.1547
         },
         "F": {
           "raw": 13,
-          "norm": 0.1646,
-          "weighted": 0.0494
+          "norm": 0.1204,
+          "weighted": 0.0361
         },
         "R": {
           "raw_days_ago": 3,
@@ -2985,13 +3087,13 @@
       "components": {
         "Q": {
           "raw": 0.16,
-          "norm": 0.2353,
-          "weighted": 0.0941
+          "norm": 0.2133,
+          "weighted": 0.0853
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 2,
@@ -3019,13 +3121,13 @@
       "components": {
         "Q": {
           "raw": 0.25,
-          "norm": 0.3676,
-          "weighted": 0.1471
+          "norm": 0.3333,
+          "weighted": 0.1333
         },
         "F": {
           "raw": 13,
-          "norm": 0.1646,
-          "weighted": 0.0494
+          "norm": 0.1204,
+          "weighted": 0.0361
         },
         "R": {
           "raw_days_ago": 1,
@@ -3053,13 +3155,13 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1333,
+          "weighted": 0.0533
         },
         "F": {
           "raw": 7,
-          "norm": 0.0886,
-          "weighted": 0.0266
+          "norm": 0.0648,
+          "weighted": 0.0194
         },
         "R": {
           "raw_days_ago": 0,
@@ -3087,13 +3189,13 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2667,
+          "weighted": 0.1067
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 1,
@@ -3121,13 +3223,13 @@
       "components": {
         "Q": {
           "raw": 0.32,
-          "norm": 0.4706,
-          "weighted": 0.1882
+          "norm": 0.4267,
+          "weighted": 0.1707
         },
         "F": {
           "raw": 19,
-          "norm": 0.2405,
-          "weighted": 0.0722
+          "norm": 0.1759,
+          "weighted": 0.0528
         },
         "R": {
           "raw_days_ago": 1,
@@ -3155,13 +3257,13 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1333,
+          "weighted": 0.0533
         },
         "F": {
           "raw": 8,
-          "norm": 0.1013,
-          "weighted": 0.0304
+          "norm": 0.0741,
+          "weighted": 0.0222
         },
         "R": {
           "raw_days_ago": 1,
@@ -3189,13 +3291,13 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1333,
+          "weighted": 0.0533
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 0,
@@ -3223,13 +3325,13 @@
       "components": {
         "Q": {
           "raw": 0.28,
-          "norm": 0.4118,
-          "weighted": 0.1647
+          "norm": 0.3733,
+          "weighted": 0.1493
         },
         "F": {
           "raw": 7,
-          "norm": 0.0886,
-          "weighted": 0.0266
+          "norm": 0.0648,
+          "weighted": 0.0194
         },
         "R": {
           "raw_days_ago": 3,
@@ -3257,13 +3359,13 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2667,
+          "weighted": 0.1067
         },
         "F": {
           "raw": 6,
-          "norm": 0.0759,
-          "weighted": 0.0228
+          "norm": 0.0556,
+          "weighted": 0.0167
         },
         "R": {
           "raw_days_ago": 1,
@@ -3291,13 +3393,13 @@
       "components": {
         "Q": {
           "raw": 0.13,
-          "norm": 0.1912,
-          "weighted": 0.0765
+          "norm": 0.1733,
+          "weighted": 0.0693
         },
         "F": {
           "raw": 6,
-          "norm": 0.0759,
-          "weighted": 0.0228
+          "norm": 0.0556,
+          "weighted": 0.0167
         },
         "R": {
           "raw_days_ago": 0,
@@ -3325,13 +3427,13 @@
       "components": {
         "Q": {
           "raw": 0.26,
-          "norm": 0.3824,
-          "weighted": 0.1529
+          "norm": 0.3467,
+          "weighted": 0.1387
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 1,
@@ -3359,13 +3461,13 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1333,
+          "weighted": 0.0533
         },
         "F": {
           "raw": 6,
-          "norm": 0.0759,
-          "weighted": 0.0228
+          "norm": 0.0556,
+          "weighted": 0.0167
         },
         "R": {
           "raw_days_ago": 1,
@@ -3393,13 +3495,13 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2667,
+          "weighted": 0.1067
         },
         "F": {
           "raw": 8,
-          "norm": 0.1013,
-          "weighted": 0.0304
+          "norm": 0.0741,
+          "weighted": 0.0222
         },
         "R": {
           "raw_days_ago": 1,
@@ -3423,17 +3525,17 @@
       "channel": "senya_infa",
       "post_id": 4320,
       "score": 0.2827,
-      "tertile": "mid",
+      "tertile": "bot",
       "components": {
         "Q": {
           "raw": 0.05,
-          "norm": 0.0735,
-          "weighted": 0.0294
+          "norm": 0.0667,
+          "weighted": 0.0267
         },
         "F": {
           "raw": 8,
-          "norm": 0.1013,
-          "weighted": 0.0304
+          "norm": 0.0741,
+          "weighted": 0.0222
         },
         "R": {
           "raw_days_ago": 0,
@@ -3461,13 +3563,13 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1333,
+          "weighted": 0.0533
         },
         "F": {
           "raw": 6,
-          "norm": 0.0759,
-          "weighted": 0.0228
+          "norm": 0.0556,
+          "weighted": 0.0167
         },
         "R": {
           "raw_days_ago": 0,
@@ -3495,13 +3597,13 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1333,
+          "weighted": 0.0533
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 0,
@@ -3529,13 +3631,13 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2667,
+          "weighted": 0.1067
         },
         "F": {
           "raw": 7,
-          "norm": 0.0886,
-          "weighted": 0.0266
+          "norm": 0.0648,
+          "weighted": 0.0194
         },
         "R": {
           "raw_days_ago": 1,
@@ -3563,13 +3665,13 @@
       "components": {
         "Q": {
           "raw": 0.08,
-          "norm": 0.1176,
-          "weighted": 0.0471
+          "norm": 0.1067,
+          "weighted": 0.0427
         },
         "F": {
           "raw": 6,
-          "norm": 0.0759,
-          "weighted": 0.0228
+          "norm": 0.0556,
+          "weighted": 0.0167
         },
         "R": {
           "raw_days_ago": 0,
@@ -3597,13 +3699,13 @@
       "components": {
         "Q": {
           "raw": 0.05,
-          "norm": 0.0735,
-          "weighted": 0.0294
+          "norm": 0.0667,
+          "weighted": 0.0267
         },
         "F": {
           "raw": 8,
-          "norm": 0.1013,
-          "weighted": 0.0304
+          "norm": 0.0741,
+          "weighted": 0.0222
         },
         "R": {
           "raw_days_ago": 1,
@@ -3631,13 +3733,13 @@
       "components": {
         "Q": {
           "raw": 0.26,
-          "norm": 0.3824,
-          "weighted": 0.1529
+          "norm": 0.3467,
+          "weighted": 0.1387
         },
         "F": {
           "raw": 7,
-          "norm": 0.0886,
-          "weighted": 0.0266
+          "norm": 0.0648,
+          "weighted": 0.0194
         },
         "R": {
           "raw_days_ago": 1,
@@ -3665,13 +3767,13 @@
       "components": {
         "Q": {
           "raw": 0.16,
-          "norm": 0.2353,
-          "weighted": 0.0941
+          "norm": 0.2133,
+          "weighted": 0.0853
         },
         "F": {
           "raw": 6,
-          "norm": 0.0759,
-          "weighted": 0.0228
+          "norm": 0.0556,
+          "weighted": 0.0167
         },
         "R": {
           "raw_days_ago": 2,
@@ -3699,13 +3801,13 @@
       "components": {
         "Q": {
           "raw": 0.13,
-          "norm": 0.1912,
-          "weighted": 0.0765
+          "norm": 0.1733,
+          "weighted": 0.0693
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 1,
@@ -3733,13 +3835,13 @@
       "components": {
         "Q": {
           "raw": 0.05,
-          "norm": 0.0735,
-          "weighted": 0.0294
+          "norm": 0.0667,
+          "weighted": 0.0267
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 1,
@@ -3767,13 +3869,13 @@
       "components": {
         "Q": {
           "raw": 0.08,
-          "norm": 0.1176,
-          "weighted": 0.0471
+          "norm": 0.1067,
+          "weighted": 0.0427
         },
         "F": {
           "raw": 6,
-          "norm": 0.0759,
-          "weighted": 0.0228
+          "norm": 0.0556,
+          "weighted": 0.0167
         },
         "R": {
           "raw_days_ago": 1,
@@ -3801,13 +3903,13 @@
       "components": {
         "Q": {
           "raw": 0.07,
-          "norm": 0.1029,
-          "weighted": 0.0412
+          "norm": 0.0933,
+          "weighted": 0.0373
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 0,
@@ -3835,13 +3937,13 @@
       "components": {
         "Q": {
           "raw": 0.16,
-          "norm": 0.2353,
-          "weighted": 0.0941
+          "norm": 0.2133,
+          "weighted": 0.0853
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 1,
@@ -3869,13 +3971,13 @@
       "components": {
         "Q": {
           "raw": 0.08,
-          "norm": 0.1176,
-          "weighted": 0.0471
+          "norm": 0.1067,
+          "weighted": 0.0427
         },
         "F": {
           "raw": 8,
-          "norm": 0.1013,
-          "weighted": 0.0304
+          "norm": 0.0741,
+          "weighted": 0.0222
         },
         "R": {
           "raw_days_ago": 1,
@@ -3903,13 +4005,13 @@
       "components": {
         "Q": {
           "raw": 0.32,
-          "norm": 0.4706,
-          "weighted": 0.1882
+          "norm": 0.4267,
+          "weighted": 0.1707
         },
         "F": {
           "raw": 40,
-          "norm": 0.5063,
-          "weighted": 0.1519
+          "norm": 0.3704,
+          "weighted": 0.1111
         },
         "R": {
           "raw_days_ago": 3,
@@ -3937,13 +4039,13 @@
       "components": {
         "Q": {
           "raw": 0.36,
-          "norm": 0.5294,
-          "weighted": 0.2118
+          "norm": 0.48,
+          "weighted": 0.192
         },
         "F": {
           "raw": 10,
-          "norm": 0.1266,
-          "weighted": 0.038
+          "norm": 0.0926,
+          "weighted": 0.0278
         },
         "R": {
           "raw_days_ago": 2,
@@ -3971,13 +4073,13 @@
       "components": {
         "Q": {
           "raw": 0.05,
-          "norm": 0.0735,
-          "weighted": 0.0294
+          "norm": 0.0667,
+          "weighted": 0.0267
         },
         "F": {
           "raw": 6,
-          "norm": 0.0759,
-          "weighted": 0.0228
+          "norm": 0.0556,
+          "weighted": 0.0167
         },
         "R": {
           "raw_days_ago": 0,
@@ -4005,13 +4107,13 @@
       "components": {
         "Q": {
           "raw": 0.07,
-          "norm": 0.1029,
-          "weighted": 0.0412
+          "norm": 0.0933,
+          "weighted": 0.0373
         },
         "F": {
           "raw": 7,
-          "norm": 0.0886,
-          "weighted": 0.0266
+          "norm": 0.0648,
+          "weighted": 0.0194
         },
         "R": {
           "raw_days_ago": 0,
@@ -4039,13 +4141,13 @@
       "components": {
         "Q": {
           "raw": 0.08,
-          "norm": 0.1176,
-          "weighted": 0.0471
+          "norm": 0.1067,
+          "weighted": 0.0427
         },
         "F": {
           "raw": 9,
-          "norm": 0.1139,
-          "weighted": 0.0342
+          "norm": 0.0833,
+          "weighted": 0.025
         },
         "R": {
           "raw_days_ago": 2,
@@ -4073,13 +4175,13 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1333,
+          "weighted": 0.0533
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 1,
@@ -4107,13 +4209,13 @@
       "components": {
         "Q": {
           "raw": 0.43,
-          "norm": 0.6324,
-          "weighted": 0.2529
+          "norm": 0.5733,
+          "weighted": 0.2293
         },
         "F": {
           "raw": 9,
-          "norm": 0.1139,
-          "weighted": 0.0342
+          "norm": 0.0833,
+          "weighted": 0.025
         },
         "R": {
           "raw_days_ago": 2,
@@ -4141,13 +4243,13 @@
       "components": {
         "Q": {
           "raw": 0.23,
-          "norm": 0.3382,
-          "weighted": 0.1353
+          "norm": 0.3067,
+          "weighted": 0.1227
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 1,
@@ -4175,13 +4277,13 @@
       "components": {
         "Q": {
           "raw": 0.05,
-          "norm": 0.0735,
-          "weighted": 0.0294
+          "norm": 0.0667,
+          "weighted": 0.0267
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 1,
@@ -4209,13 +4311,13 @@
       "components": {
         "Q": {
           "raw": 0.13,
-          "norm": 0.1912,
-          "weighted": 0.0765
+          "norm": 0.1733,
+          "weighted": 0.0693
         },
         "F": {
           "raw": 9,
-          "norm": 0.1139,
-          "weighted": 0.0342
+          "norm": 0.0833,
+          "weighted": 0.025
         },
         "R": {
           "raw_days_ago": 1,
@@ -4243,13 +4345,13 @@
       "components": {
         "Q": {
           "raw": 0.08,
-          "norm": 0.1176,
-          "weighted": 0.0471
+          "norm": 0.1067,
+          "weighted": 0.0427
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 2,
@@ -4277,13 +4379,13 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1333,
+          "weighted": 0.0533
         },
         "F": {
           "raw": 7,
-          "norm": 0.0886,
-          "weighted": 0.0266
+          "norm": 0.0648,
+          "weighted": 0.0194
         },
         "R": {
           "raw_days_ago": 1,
@@ -4311,13 +4413,13 @@
       "components": {
         "Q": {
           "raw": 0.13,
-          "norm": 0.1912,
-          "weighted": 0.0765
+          "norm": 0.1733,
+          "weighted": 0.0693
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 1,
@@ -4345,13 +4447,13 @@
       "components": {
         "Q": {
           "raw": 0.07,
-          "norm": 0.1029,
-          "weighted": 0.0412
+          "norm": 0.0933,
+          "weighted": 0.0373
         },
         "F": {
           "raw": 6,
-          "norm": 0.0759,
-          "weighted": 0.0228
+          "norm": 0.0556,
+          "weighted": 0.0167
         },
         "R": {
           "raw_days_ago": 1,
@@ -4379,13 +4481,13 @@
       "components": {
         "Q": {
           "raw": 0.28,
-          "norm": 0.4118,
-          "weighted": 0.1647
+          "norm": 0.3733,
+          "weighted": 0.1493
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 3,
@@ -4413,13 +4515,13 @@
       "components": {
         "Q": {
           "raw": 0.05,
-          "norm": 0.0735,
-          "weighted": 0.0294
+          "norm": 0.0667,
+          "weighted": 0.0267
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 1,
@@ -4447,13 +4549,13 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2667,
+          "weighted": 0.1067
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 2,
@@ -4481,13 +4583,13 @@
       "components": {
         "Q": {
           "raw": 0.13,
-          "norm": 0.1912,
-          "weighted": 0.0765
+          "norm": 0.1733,
+          "weighted": 0.0693
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 1,
@@ -4515,13 +4617,13 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1333,
+          "weighted": 0.0533
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 1,
@@ -4549,13 +4651,13 @@
       "components": {
         "Q": {
           "raw": 0.22,
-          "norm": 0.3235,
-          "weighted": 0.1294
+          "norm": 0.2933,
+          "weighted": 0.1173
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 2,
@@ -4583,13 +4685,13 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1333,
+          "weighted": 0.0533
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 2,
@@ -4617,13 +4719,13 @@
       "components": {
         "Q": {
           "raw": 0.25,
-          "norm": 0.3676,
-          "weighted": 0.1471
+          "norm": 0.3333,
+          "weighted": 0.1333
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 3,
@@ -4651,13 +4753,13 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1333,
+          "weighted": 0.0533
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 1,
@@ -4685,13 +4787,13 @@
       "components": {
         "Q": {
           "raw": 0.13,
-          "norm": 0.1912,
-          "weighted": 0.0765
+          "norm": 0.1733,
+          "weighted": 0.0693
         },
         "F": {
           "raw": 9,
-          "norm": 0.1139,
-          "weighted": 0.0342
+          "norm": 0.0833,
+          "weighted": 0.025
         },
         "R": {
           "raw_days_ago": 3,
@@ -4719,13 +4821,13 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2667,
+          "weighted": 0.1067
         },
         "F": {
           "raw": 6,
-          "norm": 0.0759,
-          "weighted": 0.0228
+          "norm": 0.0556,
+          "weighted": 0.0167
         },
         "R": {
           "raw_days_ago": 3,
@@ -4753,13 +4855,13 @@
       "components": {
         "Q": {
           "raw": 0.25,
-          "norm": 0.3676,
-          "weighted": 0.1471
+          "norm": 0.3333,
+          "weighted": 0.1333
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 2,
@@ -4787,13 +4889,13 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1333,
+          "weighted": 0.0533
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 2,
@@ -4821,13 +4923,13 @@
       "components": {
         "Q": {
           "raw": 0.08,
-          "norm": 0.1176,
-          "weighted": 0.0471
+          "norm": 0.1067,
+          "weighted": 0.0427
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 2,
@@ -4855,13 +4957,13 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1333,
+          "weighted": 0.0533
         },
         "F": {
           "raw": 6,
-          "norm": 0.0759,
-          "weighted": 0.0228
+          "norm": 0.0556,
+          "weighted": 0.0167
         },
         "R": {
           "raw_days_ago": 2,
@@ -4889,13 +4991,13 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2667,
+          "weighted": 0.1067
         },
         "F": {
           "raw": 10,
-          "norm": 0.1266,
-          "weighted": 0.038
+          "norm": 0.0926,
+          "weighted": 0.0278
         },
         "R": {
           "raw_days_ago": 3,
@@ -4923,13 +5025,13 @@
       "components": {
         "Q": {
           "raw": 0.16,
-          "norm": 0.2353,
-          "weighted": 0.0941
+          "norm": 0.2133,
+          "weighted": 0.0853
         },
         "F": {
           "raw": 9,
-          "norm": 0.1139,
-          "weighted": 0.0342
+          "norm": 0.0833,
+          "weighted": 0.025
         },
         "R": {
           "raw_days_ago": 3,
@@ -4957,13 +5059,13 @@
       "components": {
         "Q": {
           "raw": 0.08,
-          "norm": 0.1176,
-          "weighted": 0.0471
+          "norm": 0.1067,
+          "weighted": 0.0427
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 2,
@@ -4991,13 +5093,13 @@
       "components": {
         "Q": {
           "raw": 0.05,
-          "norm": 0.0735,
-          "weighted": 0.0294
+          "norm": 0.0667,
+          "weighted": 0.0267
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 3,
@@ -5025,13 +5127,13 @@
       "components": {
         "Q": {
           "raw": 0.1,
-          "norm": 0.1471,
-          "weighted": 0.0588
+          "norm": 0.1333,
+          "weighted": 0.0533
         },
         "F": {
           "raw": 7,
-          "norm": 0.0886,
-          "weighted": 0.0266
+          "norm": 0.0648,
+          "weighted": 0.0194
         },
         "R": {
           "raw_days_ago": 3,
@@ -5059,13 +5161,13 @@
       "components": {
         "Q": {
           "raw": 0.26,
-          "norm": 0.3824,
-          "weighted": 0.1529
+          "norm": 0.3467,
+          "weighted": 0.1387
         },
         "F": {
           "raw": 9,
-          "norm": 0.1139,
-          "weighted": 0.0342
+          "norm": 0.0833,
+          "weighted": 0.025
         },
         "R": {
           "raw_days_ago": 3,
@@ -5093,13 +5195,13 @@
       "components": {
         "Q": {
           "raw": 0.2,
-          "norm": 0.2941,
-          "weighted": 0.1176
+          "norm": 0.2667,
+          "weighted": 0.1067
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 3,
@@ -5127,13 +5229,13 @@
       "components": {
         "Q": {
           "raw": 0.05,
-          "norm": 0.0735,
-          "weighted": 0.0294
+          "norm": 0.0667,
+          "weighted": 0.0267
         },
         "F": {
           "raw": 7,
-          "norm": 0.0886,
-          "weighted": 0.0266
+          "norm": 0.0648,
+          "weighted": 0.0194
         },
         "R": {
           "raw_days_ago": 2,
@@ -5161,13 +5263,13 @@
       "components": {
         "Q": {
           "raw": 0.05,
-          "norm": 0.0735,
-          "weighted": 0.0294
+          "norm": 0.0667,
+          "weighted": 0.0267
         },
         "F": {
           "raw": 5,
-          "norm": 0.0633,
-          "weighted": 0.019
+          "norm": 0.0463,
+          "weighted": 0.0139
         },
         "R": {
           "raw_days_ago": 3,

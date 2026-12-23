@@ -1,17 +1,447 @@
 {
-  "generated_at": "2026-12-22T10:05:32.858072+00:00",
+  "generated_at": "2026-12-23T10:05:32.523558+00:00",
   "moderator": {
     "stats": {
-      "evaluated": 236,
-      "delete_ad": 58,
-      "low_engagement": 4,
-      "kept": 174,
-      "skip_human": 154,
+      "evaluated": 239,
+      "delete_ad": 59,
+      "low_engagement": 5,
+      "kept": 175,
+      "skip_human": 162,
       "skip_fresh": 9,
       "deleted_real": 0,
       "dry_run": true
     },
     "decisions": [
+      {
+        "ts": "2026-12-23T09:50:04.532512+00:00",
+        "id": 9887,
+        "link": "https://t.me/kompege/9887",
+        "source": "poster",
+        "text": "условие Фано💪  в карточках всё, что нужно знать из теории, чтобы уметь решать задание №4 из ЕГЭ!  сохраняйте и отправляйте одноклассникам🔥  [источник](https://t.me/iliiasagalov_100points/7287) / Твоё ",
+        "date": "2026-12-20T12:52:01+00:00",
+        "age_h": 69.0,
+        "engagement": {
+          "views": 518,
+          "forwards": 3,
+          "reactions": 0,
+          "score": 14.18,
+          "median": 11.0,
+          "ratio": 1.29
+        },
+        "judge": {
+          "usefulness": 0.8,
+          "hype": 0.3,
+          "flags": [],
+          "reason": "Отличный пост с теорией по заданию №4 (условие Фано), который очень полезен для подготовки к ЕГЭ."
+        },
+        "verdict": "kept",
+        "deleted": false,
+        "dry_run": true
+      },
+      {
+        "ts": "2026-12-23T09:50:04.532256+00:00",
+        "id": 9892,
+        "link": "https://t.me/kompege/9892",
+        "source": "mirror",
+        "text": "✏️ [Информатика с Джобсом | ЕГЭ](https://vk.com/wall-184870282_27422): 🔥 ОГЭ по информатике с Леней и Денисом 🔥   ⠀ Это полноценный курс подготовки к ОГЭ по информатике на Stepik, который поможет подг",
+        "date": "2026-12-21T10:16:39+00:00",
+        "age_h": 47.6,
+        "engagement": {
+          "views": 453,
+          "forwards": 2,
+          "reactions": 1,
+          "score": 12.53,
+          "median": 11.0,
+          "ratio": 1.14
+        },
+        "judge": {
+          "usefulness": 0.3,
+          "hype": 0.2,
+          "flags": [
+            "ad_funnel",
+            "off_topic_oge"
+          ],
+          "reason": "Пост про ОГЭ по информатике, который является платным курсом на Stepik, несмотря на наличие бесплатных материалов."
+        },
+        "verdict": "delete_ad",
+        "deleted": false,
+        "dry_run": true
+      },
+      {
+        "ts": "2026-12-23T09:50:04.532098+00:00",
+        "id": 9893,
+        "link": "https://t.me/kompege/9893",
+        "source": "mirror",
+        "text": "✏️ [PRO100 ЕГЭ Информатика](https://vk.com/wall-205997912_3747): Ходят слухи, что теперь станцию ЕГЭ можно открывать вот так.  Раньше можно было открывать её только во весь экран. Это было жутко неудо",
+        "date": "2026-12-21T11:24:42+00:00",
+        "age_h": 46.4,
+        "engagement": {
+          "views": 446,
+          "forwards": 1,
+          "reactions": 1,
+          "score": 9.46,
+          "median": 11.0,
+          "ratio": 0.86
+        },
+        "judge": {
+          "usefulness": 0.2,
+          "hype": 0.4,
+          "flags": [],
+          "reason": "Обсуждение нововведения в интерфейсе ЕГЭ, что может быть интересно, но не является прямым обучением."
+        },
+        "verdict": "kept",
+        "deleted": false,
+        "dry_run": true
+      },
+      {
+        "ts": "2026-12-23T09:50:04.531793+00:00",
+        "id": 9894,
+        "link": "https://t.me/kompege/9894",
+        "source": "poster",
+        "text": "5/6/7 ДНЕЙ ПРОГИ из 20 ДО НГ 🌲🌲  оправляемся после пробного и обсуждаем важные вещи в егэ по инфе  💚списков есть готовые функции: длина, сумма, максимум и минимум работают в одну строчку, запоминаются",
+        "date": "2026-12-21T13:01:02+00:00",
+        "age_h": 44.8,
+        "engagement": {
+          "views": 425,
+          "forwards": 0,
+          "reactions": 0,
+          "score": 4.25,
+          "median": 11.0,
+          "ratio": 0.39
+        },
+        "judge": {
+          "usefulness": 0.7,
+          "hype": 0.1,
+          "flags": [],
+          "reason": "Полезный пост с теорией по спискам и файлам для ЕГЭ по информатике, без рекламы."
+        },
+        "verdict": "low_engagement",
+        "deleted": false,
+        "dry_run": true
+      },
+      {
+        "ts": "2026-12-23T09:50:02.796735+00:00",
+        "id": 9888,
+        "link": "https://t.me/kompege/9888",
+        "source": "human",
+        "text": "",
+        "date": "2026-12-20T12:52:01+00:00",
+        "age_h": 69.0,
+        "engagement": {
+          "views": 512,
+          "forwards": 3,
+          "reactions": 0,
+          "score": 14.12
+        },
+        "judge": null,
+        "verdict": "skip_human",
+        "deleted": false,
+        "dry_run": true
+      },
+      {
+        "ts": "2026-12-23T09:50:02.796620+00:00",
+        "id": 9889,
+        "link": "https://t.me/kompege/9889",
+        "source": "human",
+        "text": "",
+        "date": "2026-12-20T12:52:01+00:00",
+        "age_h": 69.0,
+        "engagement": {
+          "views": 529,
+          "forwards": 3,
+          "reactions": 0,
+          "score": 14.29
+        },
+        "judge": null,
+        "verdict": "skip_human",
+        "deleted": false,
+        "dry_run": true
+      },
+      {
+        "ts": "2026-12-23T09:50:02.796502+00:00",
+        "id": 9890,
+        "link": "https://t.me/kompege/9890",
+        "source": "human",
+        "text": "",
+        "date": "2026-12-20T12:52:01+00:00",
+        "age_h": 69.0,
+        "engagement": {
+          "views": 535,
+          "forwards": 3,
+          "reactions": 0,
+          "score": 14.35
+        },
+        "judge": null,
+        "verdict": "skip_human",
+        "deleted": false,
+        "dry_run": true
+      },
+      {
+        "ts": "2026-12-23T09:50:02.796408+00:00",
+        "id": 9891,
+        "link": "https://t.me/kompege/9891",
+        "source": "human",
+        "text": "",
+        "date": "2026-12-20T12:52:01+00:00",
+        "age_h": 69.0,
+        "engagement": {
+          "views": 531,
+          "forwards": 3,
+          "reactions": 0,
+          "score": 14.31
+        },
+        "judge": null,
+        "verdict": "skip_human",
+        "deleted": false,
+        "dry_run": true
+      },
+      {
+        "ts": "2026-12-23T09:50:02.795997+00:00",
+        "id": 9895,
+        "link": "https://t.me/kompege/9895",
+        "source": "human",
+        "text": "",
+        "date": "2026-12-21T13:01:02+00:00",
+        "age_h": 44.8,
+        "engagement": {
+          "views": 424,
+          "forwards": 0,
+          "reactions": 0,
+          "score": 4.24
+        },
+        "judge": null,
+        "verdict": "skip_human",
+        "deleted": false,
+        "dry_run": true
+      },
+      {
+        "ts": "2026-12-23T09:50:02.795910+00:00",
+        "id": 9896,
+        "link": "https://t.me/kompege/9896",
+        "source": "human",
+        "text": "",
+        "date": "2026-12-21T13:01:02+00:00",
+        "age_h": 44.8,
+        "engagement": {
+          "views": 424,
+          "forwards": 0,
+          "reactions": 0,
+          "score": 4.24
+        },
+        "judge": null,
+        "verdict": "skip_human",
+        "deleted": false,
+        "dry_run": true
+      },
+      {
+        "ts": "2026-12-23T09:50:02.795802+00:00",
+        "id": 9897,
+        "link": "https://t.me/kompege/9897",
+        "source": "mirror",
+        "text": "[ ](https://sun9-15.userapi.com/s/v1/ig2/83OMe7hbY9SuLG9pk2SFZY1yAbKlc528EVkpbITXVWZMRg4_FqWSjZNmYBcUElrO4pZQ3tXm5sLdUofL0Taa47zG.jpg?quality=95&as=32x18,48x27,72x41,108x62,160x91,240x137,360x206,480x",
+        "date": "2026-12-22T13:02:39+00:00",
+        "age_h": 20.8,
+        "engagement": {
+          "views": 340,
+          "forwards": 0,
+          "reactions": 0,
+          "score": 3.4
+        },
+        "judge": null,
+        "verdict": "skip_fresh",
+        "deleted": false,
+        "dry_run": true
+      },
+      {
+        "ts": "2026-12-23T09:50:02.795330+00:00",
+        "id": 9898,
+        "link": "https://t.me/kompege/9898",
+        "source": "human",
+        "text": "",
+        "date": "2026-12-22T13:02:41+00:00",
+        "age_h": 20.8,
+        "engagement": {
+          "views": 350,
+          "forwards": 1,
+          "reactions": 0,
+          "score": 6.5
+        },
+        "judge": null,
+        "verdict": "skip_human",
+        "deleted": false,
+        "dry_run": true
+      },
+      {
+        "ts": "2026-12-23T09:50:02.795237+00:00",
+        "id": 9899,
+        "link": "https://t.me/kompege/9899",
+        "source": "human",
+        "text": "",
+        "date": "2026-12-22T13:02:41+00:00",
+        "age_h": 20.8,
+        "engagement": {
+          "views": 357,
+          "forwards": 2,
+          "reactions": 0,
+          "score": 9.57
+        },
+        "judge": null,
+        "verdict": "skip_human",
+        "deleted": false,
+        "dry_run": true
+      },
+      {
+        "ts": "2026-12-23T09:50:02.795144+00:00",
+        "id": 9900,
+        "link": "https://t.me/kompege/9900",
+        "source": "human",
+        "text": "",
+        "date": "2026-12-22T13:02:41+00:00",
+        "age_h": 20.8,
+        "engagement": {
+          "views": 359,
+          "forwards": 1,
+          "reactions": 0,
+          "score": 6.59
+        },
+        "judge": null,
+        "verdict": "skip_human",
+        "deleted": false,
+        "dry_run": true
+      },
+      {
+        "ts": "2026-12-23T09:50:02.795053+00:00",
+        "id": 9901,
+        "link": "https://t.me/kompege/9901",
+        "source": "human",
+        "text": "",
+        "date": "2026-12-22T13:02:41+00:00",
+        "age_h": 20.8,
+        "engagement": {
+          "views": 360,
+          "forwards": 1,
+          "reactions": 0,
+          "score": 6.6
+        },
+        "judge": null,
+        "verdict": "skip_human",
+        "deleted": false,
+        "dry_run": true
+      },
+      {
+        "ts": "2026-12-23T09:50:02.794920+00:00",
+        "id": 9902,
+        "link": "https://t.me/kompege/9902",
+        "source": "human",
+        "text": "",
+        "date": "2026-12-22T13:02:42+00:00",
+        "age_h": 20.8,
+        "engagement": {
+          "views": 359,
+          "forwards": 1,
+          "reactions": 0,
+          "score": 6.59
+        },
+        "judge": null,
+        "verdict": "skip_human",
+        "deleted": false,
+        "dry_run": true
+      },
+      {
+        "ts": "2026-12-23T09:50:02.794440+00:00",
+        "id": 9903,
+        "link": "https://t.me/kompege/9903",
+        "source": "poster",
+        "text": "ФОРМУЛЫ + ОСНОВЫ ТАБЛИЦ для ЕГЭ!!  📺 [ ютуб](https://youtu.be/CAAzVjm1qwg) 💙 [вк](https://vk.com/video-168455540_456247105)  еще советую посмотреть стрим по основам таблиц для ЕГЭ, выше ссылки на вк и",
+        "date": "2026-12-22T13:45:18+00:00",
+        "age_h": 20.1,
+        "engagement": {
+          "views": 342,
+          "forwards": 5,
+          "reactions": 0,
+          "score": 18.42
+        },
+        "judge": null,
+        "verdict": "skip_fresh",
+        "deleted": false,
+        "dry_run": true
+      },
+      {
+        "ts": "2026-12-23T09:50:02.794212+00:00",
+        "id": 9906,
+        "link": "https://t.me/kompege/9906",
+        "source": "human",
+        "text": "**Съездил в лагерь — победил во ВсОШ** **по информатике** 😎   __Если вдруг вы ещё не слышали про Физтех, то вот вам крутой факт:__ это тот самый МФТИ, при котором уже много лет действует крупнейший и ",
+        "date": "2026-12-23T09:38:20+00:00",
+        "age_h": 0.2,
+        "engagement": {
+          "views": 60,
+          "forwards": 1,
+          "reactions": 1,
+          "score": 5.6
+        },
+        "judge": null,
+        "verdict": "skip_human",
+        "deleted": false,
+        "dry_run": true
+      },
+      {
+        "ts": "2026-12-23T09:50:02.793360+00:00",
+        "id": 9907,
+        "link": "https://t.me/kompege/9907",
+        "source": "mirror",
+        "text": "✏️ [/dev/inf Репетитор по информатике Рогов А.Ю.](https://vk.com/wall-121199610_3096): 🥽 Совместно с детьми начали новый проект — создание виртуальной и дополненной реальности. И у этого проекта есть ",
+        "date": "2026-12-23T09:48:11+00:00",
+        "age_h": 0.0,
+        "engagement": {
+          "views": 10,
+          "forwards": 1,
+          "reactions": 1,
+          "score": 5.1
+        },
+        "judge": null,
+        "verdict": "skip_fresh",
+        "deleted": false,
+        "dry_run": true
+      },
+      {
+        "ts": "2026-12-23T09:50:02.792407+00:00",
+        "id": 9908,
+        "link": "https://t.me/kompege/9908",
+        "source": "human",
+        "text": "",
+        "date": "2026-12-23T09:48:11+00:00",
+        "age_h": 0.0,
+        "engagement": {
+          "views": 8,
+          "forwards": 1,
+          "reactions": 0,
+          "score": 3.08
+        },
+        "judge": null,
+        "verdict": "skip_human",
+        "deleted": false,
+        "dry_run": true
+      },
+      {
+        "ts": "2026-12-23T09:50:02.790897+00:00",
+        "id": 9909,
+        "link": "https://t.me/kompege/9909",
+        "source": "human",
+        "text": "Сменная лицевая маска — гигиеничный бонус: она снимается и моется, что критично, если очками пользуются несколько человек. Силикон мягкий и эластичный, садится без люфтов. Плюс приятная мелочь: если к",
+        "date": "2026-12-23T09:48:12+00:00",
+        "age_h": 0.0,
+        "engagement": {
+          "views": 8,
+          "forwards": 0,
+          "reactions": 1,
+          "score": 2.08
+        },
+        "judge": null,
+        "verdict": "skip_human",
+        "deleted": false,
+        "dry_run": true
+      },
       {
         "ts": "2026-12-22T09:50:03.778423+00:00",
         "id": 9885,
@@ -63,203 +493,6 @@
           "reason": "Анонс вебинара с разбором Статграда, но есть ссылки на подписки, которые могут вести на платные материалы или рассылки."
         },
         "verdict": "delete_ad",
-        "deleted": false,
-        "dry_run": true
-      },
-      {
-        "ts": "2026-12-22T09:50:03.778036+00:00",
-        "id": 9887,
-        "link": "https://t.me/kompege/9887",
-        "source": "poster",
-        "text": "условие Фано💪  в карточках всё, что нужно знать из теории, чтобы уметь решать задание №4 из ЕГЭ!  сохраняйте и отправляйте одноклассникам🔥  [источник](https://t.me/iliiasagalov_100points/7287) / Твоё ",
-        "date": "2026-12-20T12:52:01+00:00",
-        "age_h": 45.0,
-        "engagement": {
-          "views": 481,
-          "forwards": 3,
-          "reactions": 0,
-          "score": 13.81,
-          "median": 9.19,
-          "ratio": 1.5
-        },
-        "judge": {
-          "usefulness": 0.8,
-          "hype": 0.2,
-          "flags": [],
-          "reason": "Полезный теоретический материал по конкретному заданию ЕГЭ, оформленный в виде карточек."
-        },
-        "verdict": "kept",
-        "deleted": false,
-        "dry_run": true
-      },
-      {
-        "ts": "2026-12-22T09:50:02.457126+00:00",
-        "id": 9888,
-        "link": "https://t.me/kompege/9888",
-        "source": "human",
-        "text": "",
-        "date": "2026-12-20T12:52:01+00:00",
-        "age_h": 45.0,
-        "engagement": {
-          "views": 474,
-          "forwards": 3,
-          "reactions": 0,
-          "score": 13.74
-        },
-        "judge": null,
-        "verdict": "skip_human",
-        "deleted": false,
-        "dry_run": true
-      },
-      {
-        "ts": "2026-12-22T09:50:02.457049+00:00",
-        "id": 9889,
-        "link": "https://t.me/kompege/9889",
-        "source": "human",
-        "text": "",
-        "date": "2026-12-20T12:52:01+00:00",
-        "age_h": 45.0,
-        "engagement": {
-          "views": 484,
-          "forwards": 3,
-          "reactions": 0,
-          "score": 13.84
-        },
-        "judge": null,
-        "verdict": "skip_human",
-        "deleted": false,
-        "dry_run": true
-      },
-      {
-        "ts": "2026-12-22T09:50:02.456970+00:00",
-        "id": 9890,
-        "link": "https://t.me/kompege/9890",
-        "source": "human",
-        "text": "",
-        "date": "2026-12-20T12:52:01+00:00",
-        "age_h": 45.0,
-        "engagement": {
-          "views": 487,
-          "forwards": 3,
-          "reactions": 0,
-          "score": 13.87
-        },
-        "judge": null,
-        "verdict": "skip_human",
-        "deleted": false,
-        "dry_run": true
-      },
-      {
-        "ts": "2026-12-22T09:50:02.456886+00:00",
-        "id": 9891,
-        "link": "https://t.me/kompege/9891",
-        "source": "human",
-        "text": "",
-        "date": "2026-12-20T12:52:01+00:00",
-        "age_h": 45.0,
-        "engagement": {
-          "views": 485,
-          "forwards": 3,
-          "reactions": 0,
-          "score": 13.85
-        },
-        "judge": null,
-        "verdict": "skip_human",
-        "deleted": false,
-        "dry_run": true
-      },
-      {
-        "ts": "2026-12-22T09:50:02.456777+00:00",
-        "id": 9892,
-        "link": "https://t.me/kompege/9892",
-        "source": "mirror",
-        "text": "✏️ [Информатика с Джобсом | ЕГЭ](https://vk.com/wall-184870282_27422): 🔥 ОГЭ по информатике с Леней и Денисом 🔥   ⠀ Это полноценный курс подготовки к ОГЭ по информатике на Stepik, который поможет подг",
-        "date": "2026-12-21T10:16:39+00:00",
-        "age_h": 23.6,
-        "engagement": {
-          "views": 364,
-          "forwards": 2,
-          "reactions": 1,
-          "score": 11.64
-        },
-        "judge": null,
-        "verdict": "skip_fresh",
-        "deleted": false,
-        "dry_run": true
-      },
-      {
-        "ts": "2026-12-22T09:50:02.456137+00:00",
-        "id": 9893,
-        "link": "https://t.me/kompege/9893",
-        "source": "mirror",
-        "text": "✏️ [PRO100 ЕГЭ Информатика](https://vk.com/wall-205997912_3747): Ходят слухи, что теперь станцию ЕГЭ можно открывать вот так.  Раньше можно было открывать её только во весь экран. Это было жутко неудо",
-        "date": "2026-12-21T11:24:42+00:00",
-        "age_h": 22.4,
-        "engagement": {
-          "views": 351,
-          "forwards": 1,
-          "reactions": 0,
-          "score": 6.51
-        },
-        "judge": null,
-        "verdict": "skip_fresh",
-        "deleted": false,
-        "dry_run": true
-      },
-      {
-        "ts": "2026-12-22T09:50:02.455910+00:00",
-        "id": 9894,
-        "link": "https://t.me/kompege/9894",
-        "source": "poster",
-        "text": "5/6/7 ДНЕЙ ПРОГИ из 20 ДО НГ 🌲🌲  оправляемся после пробного и обсуждаем важные вещи в егэ по инфе  💚списков есть готовые функции: длина, сумма, максимум и минимум работают в одну строчку, запоминаются",
-        "date": "2026-12-21T13:01:02+00:00",
-        "age_h": 20.8,
-        "engagement": {
-          "views": 300,
-          "forwards": 0,
-          "reactions": 0,
-          "score": 3.0
-        },
-        "judge": null,
-        "verdict": "skip_fresh",
-        "deleted": false,
-        "dry_run": true
-      },
-      {
-        "ts": "2026-12-22T09:50:02.453896+00:00",
-        "id": 9895,
-        "link": "https://t.me/kompege/9895",
-        "source": "human",
-        "text": "",
-        "date": "2026-12-21T13:01:02+00:00",
-        "age_h": 20.8,
-        "engagement": {
-          "views": 299,
-          "forwards": 0,
-          "reactions": 0,
-          "score": 2.99
-        },
-        "judge": null,
-        "verdict": "skip_human",
-        "deleted": false,
-        "dry_run": true
-      },
-      {
-        "ts": "2026-12-22T09:50:02.453070+00:00",
-        "id": 9896,
-        "link": "https://t.me/kompege/9896",
-        "source": "human",
-        "text": "",
-        "date": "2026-12-21T13:01:02+00:00",
-        "age_h": 20.8,
-        "engagement": {
-          "views": 300,
-          "forwards": 0,
-          "reactions": 0,
-          "score": 3.0
-        },
-        "judge": null,
-        "verdict": "skip_human",
         "deleted": false,
         "dry_run": true
       },
@@ -4414,263 +4647,196 @@
         "verdict": "skip_no_judge",
         "deleted": false,
         "dry_run": true
-      },
-      {
-        "ts": "2026-11-04T09:50:17.244247+00:00",
-        "id": 9706,
-        "link": "https://t.me/kompege/9706",
-        "source": "mirror",
-        "text": "[ ](https://sun9-62.userapi.com/s/v1/ig2/qvskQMpZOIeLCTjyUBjZsISdREHmzmNlgLSDApXu8Ar-RRIKBsvy6TBBzUam67-x-73rGLoW7oNiBaYLr56ZHpBj.jpg?quality=95&crop=0,0,1001,673&as=32x22,48x32,72x48,108x73,160x108,2",
-        "date": "2026-11-02T07:25:55+00:00",
-        "age_h": 50.4,
-        "engagement": {
-          "views": 421,
-          "forwards": 4,
-          "reactions": 1,
-          "score": 18.21
-        },
-        "judge": null,
-        "verdict": "skip_no_judge",
-        "deleted": false,
-        "dry_run": true
-      },
-      {
-        "ts": "2026-11-04T09:50:17.244113+00:00",
-        "id": 9708,
-        "link": "https://t.me/kompege/9708",
-        "source": "mirror",
-        "text": "✏️ [Соточка по русскому | ЕГЭ 2027 | РУССКИЙ ЯЗЫК](https://vk.com/wall-4968_51564): Котаны, вот такое у нас расписание открытых вебов в ноябре!   Вебы по пятницам в 17:00 (мск)!  Мы разберём ещё неско",
-        "date": "2026-11-02T09:08:08+00:00",
-        "age_h": 48.7,
-        "engagement": {
-          "views": 370,
-          "forwards": 2,
-          "reactions": 0,
-          "score": 9.7
-        },
-        "judge": null,
-        "verdict": "skip_no_judge",
-        "deleted": false,
-        "dry_run": true
-      },
-      {
-        "ts": "2026-11-04T09:50:17.244023+00:00",
-        "id": 9709,
-        "link": "https://t.me/kompege/9709",
-        "source": "mirror",
-        "text": "✏️ [ЕГЭ Информатика 2027 | Открытый курс](https://vk.com/wall-205865487_26522): Интересный вариант решения 8 задания от [Алексея Викторовича](https://vk.com/id13021680). Ваше мнение и замечания пишите",
-        "date": "2026-11-02T09:29:56+00:00",
-        "age_h": 48.3,
-        "engagement": {
-          "views": 395,
-          "forwards": 2,
-          "reactions": 0,
-          "score": 9.95
-        },
-        "judge": null,
-        "verdict": "skip_no_judge",
-        "deleted": false,
-        "dry_run": true
-      },
-      {
-        "ts": "2026-11-04T09:50:16.070034+00:00",
-        "id": 9707,
-        "link": "https://t.me/kompege/9707",
-        "source": "human",
-        "text": "",
-        "date": "2026-11-02T07:25:56+00:00",
-        "age_h": 50.4,
-        "engagement": {
-          "views": 380,
-          "forwards": 2,
-          "reactions": 0,
-          "score": 9.8
-        },
-        "judge": null,
-        "verdict": "skip_human",
-        "deleted": false,
-        "dry_run": true
-      },
-      {
-        "ts": "2026-11-03T09:50:06.794666+00:00",
-        "id": 9700,
-        "link": "https://t.me/kompege/9700",
-        "source": "poster",
-        "text": "Недавно мы с вами разобрали задание №22. Порешали задачки простые и сложные, с реального экзамена. Использовали формулы и функцию ВПР() для решения  Забирайте файлик с подробным разбором и двумя спосо",
-        "date": "2026-10-31T10:40:16+00:00",
-        "age_h": 71.2,
-        "engagement": {
-          "views": 508,
-          "forwards": 14,
-          "reactions": 1,
-          "score": 49.08,
-          "median": 13.08,
-          "ratio": 3.75
-        },
-        "judge": {
-          "usefulness": 0.7,
-          "hype": 0.1,
-          "flags": [],
-          "reason": "Пост предлагает файл с разбором задания №22, что является полезным бесплатным материалом."
-        },
-        "verdict": "kept",
-        "deleted": false,
-        "dry_run": true
-      },
-      {
-        "ts": "2026-11-03T09:50:06.794296+00:00",
-        "id": 9701,
-        "link": "https://t.me/kompege/9701",
-        "source": "mirror",
-        "text": "[ ](https://vk.com/video-184870282_456257322)✏️ [Информатика с Джобсом | ЕГЭ](https://vk.com/wall-184870282_27300): АНОНС СТРИМА  В это воскресенье в 15 МСК попрактикуемся в решении заданий 7 и 11 на ",
-        "date": "2026-10-31T14:17:41+00:00",
-        "age_h": 67.5,
-        "engagement": {
-          "views": 515,
-          "forwards": 7,
-          "reactions": 0,
-          "score": 26.15,
-          "median": 13.08,
-          "ratio": 2.0
-        },
-        "judge": {
-          "usefulness": 0.5,
-          "hype": 0.2,
-          "flags": [
-            "ad_funnel"
-          ],
-          "reason": "Анонс стрима по кодированию информации, но также содержит ссылку на платный годовой курс."
-        },
-        "verdict": "delete_ad",
-        "deleted": false,
-        "dry_run": true
-      },
-      {
-        "ts": "2026-11-01T09:50:07.366094+00:00",
-        "id": 9695,
-        "link": "https://t.me/kompege/9695",
-        "source": "poster",
-        "text": "Опубликовали проект расписания ЕГЭ! 🔥 Как и всегда, будет три периода: • Досрочный — с 19 марта по 19 апреля. • Основной — с 1 июня по 9 июля. • Дополнительный — с 3 по 24 сентября.  Расписание основн",
-        "date": "2026-10-29T10:26:01+00:00",
-        "age_h": 71.4,
-        "engagement": {
-          "views": 527,
-          "forwards": 0,
-          "reactions": 3,
-          "score": 11.27,
-          "median": 11.27,
-          "ratio": 1.0
-        },
-        "judge": {
-          "usefulness": 0.8,
-          "hype": 0.9,
-          "flags": [],
-          "reason": "Пост содержит важную новость о проекте расписания ЕГЭ, что является актуальной и полезной информацией для выпускников. Хайповость высокая из-за новостного характера."
-        },
-        "verdict": "kept",
-        "deleted": false,
-        "dry_run": true
-      },
-      {
-        "ts": "2026-11-01T09:50:06.159770+00:00",
-        "id": 9696,
-        "link": "https://t.me/kompege/9696",
-        "source": "human",
-        "text": "",
-        "date": "2026-10-29T10:26:01+00:00",
-        "age_h": 71.4,
-        "engagement": {
-          "views": 520,
-          "forwards": 0,
-          "reactions": 0,
-          "score": 5.2
-        },
-        "judge": null,
-        "verdict": "skip_human",
-        "deleted": false,
-        "dry_run": true
-      },
-      {
-        "ts": "2026-10-31T09:50:08.052806+00:00",
-        "id": 9692,
-        "link": "https://t.me/kompege/9692",
-        "source": "poster",
-        "text": "🔥 Разборы задач финала РуКод 2026 уже здесь!  Квантовая запутанность, гениальные мемы и межпланетные экспедиции — чего только не было на финале Чемпионата по алгоритмическому программированию РуКод 20",
-        "date": "2026-10-28T10:22:01+00:00",
-        "age_h": 71.5,
-        "engagement": {
-          "views": 464,
-          "forwards": 3,
-          "reactions": 0,
-          "score": 13.64,
-          "median": 13.23,
-          "ratio": 1.03
-        },
-        "judge": {
-          "usefulness": 0.6,
-          "hype": 0.5,
-          "flags": [],
-          "reason": "Публикация разборов задач с соревнования по программированию. Полезно для развития навыков, но не напрямую связано с форматом ЕГЭ по информатике. Средний хайп."
-        },
-        "verdict": "kept",
-        "deleted": false,
-        "dry_run": true
-      },
-      {
-        "ts": "2026-10-31T09:50:08.052580+00:00",
-        "id": 9694,
-        "link": "https://t.me/kompege/9694",
-        "source": "mirror",
-        "text": "✏️ [Соточка по русскому | ЕГЭ 2027 | РУССКИЙ ЯЗЫК](https://vk.com/wall-4968_51555): Котаны!  Завтра снова веб по итоговому сочинению!  Читаем жутенький рассказ - \"Вельд\" Р. Брэдбери (https://raybradbu",
-        "date": "2026-10-29T09:23:14+00:00",
-        "age_h": 48.4,
-        "engagement": {
-          "views": 423,
-          "forwards": 3,
-          "reactions": 0,
-          "score": 13.23,
-          "median": 13.23,
-          "ratio": 1.0
-        },
-        "judge": {
-          "usefulness": 0.1,
-          "hype": 0.1,
-          "flags": [
-            "off_topic_oge"
-          ],
-          "reason": "Пост про подготовку к итоговому сочинению по русскому языку для 2027 года, что не относится к ЕГЭ по информатике и является ОГЭ-специфичным контентом."
-        },
-        "verdict": "delete_ad",
-        "deleted": false,
-        "dry_run": true
-      },
-      {
-        "ts": "2026-10-31T09:50:06.398462+00:00",
-        "id": 9693,
-        "link": "https://t.me/kompege/9693",
-        "source": "human",
-        "text": "🤩🤩🤩🤩 дополнительные баллы к ЕГЭ — мечта многих 👍  Чтобы исполнить ее, запускаем [КАПЧУ](http://croc.global/31u?erid=2W5zFGanB61) — кейс-чемпионат, где ты решишь реальные ИТ-задачи компаний и сможешь з",
-        "date": "2026-10-28T13:59:58+00:00",
-        "age_h": 67.8,
-        "engagement": {
-          "views": 478,
-          "forwards": 8,
-          "reactions": 0,
-          "score": 28.78
-        },
-        "judge": null,
-        "verdict": "skip_human",
-        "deleted": false,
-        "dry_run": true
       }
     ]
   },
   "judge": {
     "stats": {
-      "kept": 234,
+      "kept": 238,
       "dropped": 209
     },
     "decisions": [
+      {
+        "ts": "2026-12-23T10:00:15.510898+00:00",
+        "stage": "vision",
+        "post": "kdrshov/5086",
+        "model": "google/gemini-2.5-flash-lite",
+        "n_images": 1,
+        "status": "ok",
+        "duration_s": 1.02,
+        "verdict": {
+          "personal_photo": false,
+          "educational": true,
+          "reason": "На картинке есть текст, относящийся к теме ЕГЭ по информатике."
+        },
+        "error": ""
+      },
+      {
+        "ts": "2026-12-23T10:00:13.141165+00:00",
+        "stage": "fill",
+        "channel": "pro100ege68",
+        "post_id": 1340,
+        "text": "Ходят слухи, что теперь станцию ЕГЭ можно открывать вот так.  Раньше можно было открывать её только во весь экран. Это было жутко неудобно.  А сейчас можно менять размер.  Это правда или нас дезинформ",
+        "usefulness": 0.5,
+        "hype": 0.4,
+        "flags": [],
+        "reason": "Вопрос про функционал станции ЕГЭ, актуально для тех, кто готовится и сталкивается с платформой.",
+        "action": "kept",
+        "blended": 0.389
+      },
+      {
+        "ts": "2026-12-23T10:00:13.141040+00:00",
+        "stage": "fill",
+        "channel": "infa_vikusya",
+        "post_id": 10642,
+        "text": "реши эту задачу №8 егэ по инфе и докажи, что ты не чистюлька гум",
+        "usefulness": 0.6,
+        "hype": 0.3,
+        "flags": [],
+        "reason": "Предлагает решить задачу №8, что полезно для практики.",
+        "action": "kept",
+        "blended": 0.4181
+      },
+      {
+        "ts": "2026-12-23T10:00:13.140909+00:00",
+        "stage": "fill",
+        "channel": "infa_vikusya",
+        "post_id": 10648,
+        "text": "попался старинный пк с пентиумом и 4гб озу на кегэ (крыловский единый гос экзамен)",
+        "usefulness": 0.1,
+        "hype": 0.1,
+        "flags": [
+          "no_substance"
+        ],
+        "reason": "Шутка про старый ПК, не имеет отношения к ЕГЭ.",
+        "action": "dropped",
+        "blended": 0.0
+      },
+      {
+        "ts": "2026-12-23T10:00:13.140782+00:00",
+        "stage": "fill",
+        "channel": "fsprussia",
+        "post_id": 2628,
+        "text": "09:30 — пишем код. 13:30 — ищем баг. 20:00 — команда ушла, баг остался на смене.",
+        "usefulness": 0.1,
+        "hype": 0.1,
+        "flags": [
+          "no_substance"
+        ],
+        "reason": "Шутка про программистов, не связанная с ЕГЭ.",
+        "action": "dropped",
+        "blended": 0.0
+      },
+      {
+        "ts": "2026-12-23T10:00:13.140621+00:00",
+        "stage": "fill",
+        "channel": "senya_infa",
+        "post_id": 4544,
+        "text": "**ТЫ НЕ СДАШЬ ЕГЭ!!!**  🤯 - чего??? в смысле…",
+        "usefulness": 0.1,
+        "hype": 0.3,
+        "flags": [
+          "no_substance"
+        ],
+        "reason": "Эмоциональный пост, не несущий практической пользы или информации.",
+        "action": "dropped",
+        "blended": 0.0
+      },
+      {
+        "ts": "2026-12-23T10:00:13.140469+00:00",
+        "stage": "fill",
+        "channel": "infa_vikusya",
+        "post_id": 10643,
+        "text": "№1 на егэ тоже вот отделить грязнулек от чистюлек видимо",
+        "usefulness": 0.1,
+        "hype": 0.1,
+        "flags": [
+          "no_substance"
+        ],
+        "reason": "Очень короткий пост, не содержащий конкретной информации или задачи.",
+        "action": "dropped",
+        "blended": 0.0
+      },
+      {
+        "ts": "2026-12-23T10:00:13.140273+00:00",
+        "stage": "fill",
+        "channel": "infa_vikusya",
+        "post_id": 10653,
+        "text": "**СКОЛЬКО учить ЕГЭ ИНФУ на 80+?? **  выше рассказываю прямую зависимость от старта подготовки и со временем подготовки, дальше уже чиллить становиться сложнее!!  еще больше видео для подготовки [есть",
+        "usefulness": 0.5,
+        "hype": 0.2,
+        "flags": [],
+        "reason": "Обсуждение времени подготовки к ЕГЭ, скорее мотивационный пост, чем практический совет.",
+        "action": "kept",
+        "blended": 0.4141
+      },
+      {
+        "ts": "2026-12-23T10:00:13.140154+00:00",
+        "stage": "fill",
+        "channel": "rucodefestival",
+        "post_id": 4291,
+        "text": "🔝** ** **Пять вопросов победителю финалов и суперфиналов РуКод 2025 и 2026**  Что отличает хорошую задачу от по-настоящему красивой? Какие алгоритмы чаще всего выручают на соревнованиях? И какую тему ",
+        "usefulness": 0.3,
+        "hype": 0.2,
+        "flags": [],
+        "reason": "Интервью с победителем олимпиад, интересно, но не напрямую связано с подготовкой к ЕГЭ.",
+        "action": "kept",
+        "blended": 0.3259
+      },
+      {
+        "ts": "2026-12-23T10:00:13.139990+00:00",
+        "stage": "fill",
+        "channel": "kdrshov",
+        "post_id": 5086,
+        "text": "**КАК ЗАБРАТЬ 50 БАЛЛОВ НА ЕГЭ С ПОМОЩЬЮ ШАБЛОНОВ? ****😎**  в 18:00 по мск встречаемся на открытом вебинаре!  Разберем, что такое шаблоны, как их применять в заданиях ЕГЭ по информатике и перестать ка",
+        "usefulness": 0.8,
+        "hype": 0.6,
+        "flags": [],
+        "reason": "Анонс бесплатного вебинара с разбором шаблонов для ЕГЭ, актуально и полезно.",
+        "action": "kept",
+        "blended": 0.6632
+      },
+      {
+        "ts": "2026-12-23T10:00:13.139846+00:00",
+        "stage": "fill",
+        "channel": "infa_vikusya",
+        "post_id": 10649,
+        "text": "**ФОРМУЛЫ + ОСНОВЫ ТАБЛИЦ для ЕГЭ!!**  📺 [ ютуб](https://youtu.be/CAAzVjm1qwg) 💙  [вк](https://vk.com/video-168455540_456247105)  еще советую посмотреть стрим по основам таблиц для ЕГЭ, выше ссылки на",
+        "usefulness": 0.7,
+        "hype": 0.3,
+        "flags": [],
+        "reason": "Полезный контент по таблицам для ЕГЭ с ссылками на видео.",
+        "action": "kept",
+        "blended": 0.6166
+      },
+      {
+        "ts": "2026-12-23T10:00:13.139684+00:00",
+        "stage": "fill",
+        "channel": "infa_vikusya",
+        "post_id": 10644,
+        "text": "**РАЗБОР ВСЕРОССИЙСКОЙ АПРОБАЦИИ 16.12.2026 ** 📺  [ютуб](https://youtu.be/RWKgd4PUlM0) 💙  [вк видео](https://vkvideo.ru/video-137331920_456253222) 📺  [рутуб](https://rutube.ru/video/f1a6b45f3bb2e2a89b",
+        "usefulness": 0.8,
+        "hype": 0.5,
+        "flags": [
+          "ad_funnel"
+        ],
+        "reason": "Разбор пробного ЕГЭ с ссылками на видео, но есть намек на скидки/акции.",
+        "action": "dropped",
+        "blended": 0.0
+      },
+      {
+        "ts": "2026-12-23T10:00:13.138825+00:00",
+        "stage": "fill",
+        "channel": "algo_easy",
+        "post_id": 327,
+        "text": "Всем привет, рюкзак, где вес = стоимости, может быть решен за O(S), при этом без сложного кода!   В файле есть перевод [оригинального блога на codeforces от Um_nik](https://codeforces.com/blog/entry/1",
+        "usefulness": 0.7,
+        "hype": 0.1,
+        "flags": [],
+        "reason": "Полезный материал по алгоритмам, но не напрямую связан с ЕГЭ. Ссылка на оригинальный блог.",
+        "action": "kept",
+        "blended": 0.64
+      },
       {
         "ts": "2026-12-22T10:00:16.495689+00:00",
         "stage": "fill",
@@ -4724,121 +4890,6 @@
           "no_substance"
         ],
         "reason": "Научная статья, не относящаяся к подготовке к ЕГЭ по информатике.",
-        "action": "dropped",
-        "blended": 0.0
-      },
-      {
-        "ts": "2026-12-22T10:00:16.495138+00:00",
-        "stage": "fill",
-        "channel": "pro100ege68",
-        "post_id": 1340,
-        "text": "Ходят слухи, что теперь станцию ЕГЭ можно открывать вот так.  Раньше можно было открывать её только во весь экран. Это было жутко неудобно.  А сейчас можно менять размер.  Это правда или нас дезинформ",
-        "usefulness": 0.7,
-        "hype": 0.4,
-        "flags": [],
-        "reason": "Актуальный вопрос по интерфейсу ЕГЭ, который может быть полезен для тех, кто сдавал пробники, и вызывает обсуждение.",
-        "action": "kept",
-        "blended": 0.5091
-      },
-      {
-        "ts": "2026-12-22T10:00:16.495020+00:00",
-        "stage": "fill",
-        "channel": "infa_vikusya",
-        "post_id": 10642,
-        "text": "реши эту задачу №8 егэ по инфе и докажи, что ты не чистюлька гум",
-        "usefulness": 0.5,
-        "hype": 0.2,
-        "flags": [],
-        "reason": "Призыв решить задачу №8, но сама задача не приведена, что снижает полезность.",
-        "action": "kept",
-        "blended": 0.3828
-      },
-      {
-        "ts": "2026-12-22T10:00:16.494944+00:00",
-        "stage": "fill",
-        "channel": "infa_vikusya",
-        "post_id": 10648,
-        "text": "попался старинный пк с пентиумом и 4гб озу на кегэ (крыловский единый гос экзамен)",
-        "usefulness": 0.1,
-        "hype": 0.1,
-        "flags": [
-          "no_substance"
-        ],
-        "reason": "Личный опыт автора, не несущий прямой пользы для учеников.",
-        "action": "dropped",
-        "blended": 0.0
-      },
-      {
-        "ts": "2026-12-22T10:00:16.494871+00:00",
-        "stage": "fill",
-        "channel": "fsprussia",
-        "post_id": 2628,
-        "text": "09:30 — пишем код. 13:30 — ищем баг. 20:00 — команда ушла, баг остался на смене.",
-        "usefulness": 0.1,
-        "hype": 0.1,
-        "flags": [
-          "no_substance"
-        ],
-        "reason": "Мем или шутка, не несущая прямой пользы для подготовки к ЕГЭ.",
-        "action": "dropped",
-        "blended": 0.0
-      },
-      {
-        "ts": "2026-12-22T10:00:16.494785+00:00",
-        "stage": "fill",
-        "channel": "infa_vikusya",
-        "post_id": 10643,
-        "text": "№1 на егэ тоже вот отделить грязнулек от чистюлек видимо",
-        "usefulness": 0.1,
-        "hype": 0.1,
-        "flags": [
-          "no_context",
-          "no_substance"
-        ],
-        "reason": "Очень короткий пост, непонятный без контекста, не несет явной пользы.",
-        "action": "dropped",
-        "blended": 0.0
-      },
-      {
-        "ts": "2026-12-22T10:00:16.494653+00:00",
-        "stage": "fill",
-        "channel": "kdrshov",
-        "post_id": 5086,
-        "text": "**КАК ЗАБРАТЬ 50 БАЛЛОВ НА ЕГЭ С ПОМОЩЬЮ ШАБЛОНОВ? ****😎**  в 18:00 по мск встречаемся на открытом вебинаре!  Разберем, что такое шаблоны, как их применять в заданиях ЕГЭ по информатике и перестать ка",
-        "usefulness": 0.8,
-        "hype": 0.6,
-        "flags": [
-          "ad_funnel"
-        ],
-        "reason": "Анонс открытого вебинара с полезной темой, но есть ссылка на 'кинескоп', что может быть платным ресурсом, и призыв к реакции.",
-        "action": "dropped",
-        "blended": 0.0
-      },
-      {
-        "ts": "2026-12-22T10:00:16.494173+00:00",
-        "stage": "fill",
-        "channel": "infa_vikusya",
-        "post_id": 10649,
-        "text": "**ФОРМУЛЫ + ОСНОВЫ ТАБЛИЦ для ЕГЭ!!**  📺 [ ютуб](https://youtu.be/CAAzVjm1qwg) 💙  [вк](https://vk.com/video-168455540_456247105)  еще советую посмотреть стрим по основам таблиц для ЕГЭ, выше ссылки на",
-        "usefulness": 0.7,
-        "hype": 0.3,
-        "flags": [],
-        "reason": "Полезный разбор основ таблиц с ссылками на видео, без платных предложений.",
-        "action": "kept",
-        "blended": 0.6688
-      },
-      {
-        "ts": "2026-12-22T10:00:16.493376+00:00",
-        "stage": "fill",
-        "channel": "infa_vikusya",
-        "post_id": 10644,
-        "text": "**РАЗБОР ВСЕРОССИЙСКОЙ АПРОБАЦИИ 16.12.2026 ** 📺  [ютуб](https://youtu.be/RWKgd4PUlM0) 💙  [вк видео](https://vkvideo.ru/video-137331920_456253222) 📺  [рутуб](https://rutube.ru/video/f1a6b45f3bb2e2a89b",
-        "usefulness": 0.8,
-        "hype": 0.5,
-        "flags": [
-          "ad_funnel"
-        ],
-        "reason": "Полезный разбор апробации с ссылками на видео, но есть намек на платные услуги ('низкие цены до 22 декабря').",
         "action": "dropped",
         "blended": 0.0
       },
@@ -4925,21 +4976,6 @@
         "reason": "Пост не несет пользы для подготовки к ЕГЭ, это личное мнение автора.",
         "action": "dropped",
         "blended": 0.0
-      },
-      {
-        "ts": "2026-12-20T10:00:33.039953+00:00",
-        "stage": "vision",
-        "post": "iliiasagalov_100points/7287",
-        "model": "google/gemini-2.5-flash-lite",
-        "n_images": 4,
-        "status": "ok",
-        "duration_s": 1.52,
-        "verdict": {
-          "personal_photo": false,
-          "educational": true,
-          "reason": "Картинки содержат учебный материал по теме \"условие Фано\" для подготовки к ЕГЭ по информатике."
-        },
-        "error": ""
       },
       {
         "ts": "2026-12-20T10:00:30.117109+00:00",
@@ -7348,60 +7384,6 @@
         "reason": "Теория по циклам с параметром, полезная для нескольких заданий ЕГЭ.",
         "action": "kept",
         "blended": 0.4702
-      },
-      {
-        "ts": "2026-11-01T10:00:18.163828+00:00",
-        "stage": "fill",
-        "channel": "fpmi_mipt",
-        "post_id": 1099,
-        "text": "📣 **Математика за пределами учебников**  Андрей Михайлович Райгородский, директор Физтех-школы прикладной математики и информатики МФТИ, **посетил Тихоокеанский государственный университет** в Хабаров",
-        "usefulness": 0.3,
-        "hype": 0.2,
-        "flags": [],
-        "reason": "Информация о встрече по математике, косвенно связанная с ИТ, но не про ЕГЭ.",
-        "action": "kept",
-        "blended": 0.2521
-      },
-      {
-        "ts": "2026-11-01T10:00:18.163719+00:00",
-        "stage": "fill",
-        "channel": "infa_vikusya",
-        "post_id": 10370,
-        "text": "тыквенный спас отмечаем прямо на стриме 🎃🎃  [**— БОТ ДЛЯ КОДОВОГО СЛОВА**](https://t.me/umsopenweek_bot?start=hw-lanskaya)",
-        "usefulness": 0.0,
-        "hype": 0.1,
-        "flags": [
-          "no_context"
-        ],
-        "reason": "Локальная акция с ботом для кодового слова, непонятно вне контекста канала.",
-        "action": "dropped",
-        "blended": 0.0
-      },
-      {
-        "ts": "2026-11-01T10:00:18.163620+00:00",
-        "stage": "fill",
-        "channel": "informatik_bu",
-        "post_id": 7652,
-        "text": "Код для задач на теории игр многим ребятам в начале обучения кажется страшным.😱  Рекурсия сама по себе непростая, а тут еще и не совсем ясно, как __«под капотом»__ происходят вычисления.  Разобрал для",
-        "usefulness": 0.7,
-        "hype": 0.2,
-        "flags": [],
-        "reason": "Разбор сложной части кода для теории игр, полезно для понимания.",
-        "action": "kept",
-        "blended": 0.4853
-      },
-      {
-        "ts": "2026-11-01T10:00:18.163522+00:00",
-        "stage": "fill",
-        "channel": "sofaavibe",
-        "post_id": 7619,
-        "text": "специальность успеха, слава и богатства – **управление в технических системах (27.03.04) ****💅**  инженерная специальность на стыке информатики, программирования и робототехники: имба для большинства ",
-        "usefulness": 0.3,
-        "hype": 0.2,
-        "flags": [],
-        "reason": "Информация о специальности, не напрямую связанная с подготовкой к ЕГЭ по информатике.",
-        "action": "kept",
-        "blended": 0.3162
       }
     ]
   }
