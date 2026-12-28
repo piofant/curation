@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-27T10:05:18.279257+00:00",
+  "generated_at": "2026-12-28T10:05:01.888355+00:00",
   "stats": {
     "total_items": 157,
     "channels_count": 19,
-    "avg_score": 0.6243,
-    "max_score": 2.5696,
+    "avg_score": 0.6232,
+    "max_score": 2.5526,
     "min_score": 0.0941
   },
   "thresholds": {
@@ -18,40 +18,6 @@
     "V": 0.1
   },
   "items": [
-    {
-      "id": "iliiasagalov_100points_7322",
-      "channel": "iliiasagalov_100points",
-      "post_id": 7322,
-      "score": 2.5696,
-      "tertile": "top",
-      "components": {
-        "Q": {
-          "raw": 0.33,
-          "norm": 0.4853,
-          "weighted": 0.1941
-        },
-        "F": {
-          "raw": 13,
-          "norm": 0.1646,
-          "weighted": 0.0494
-        },
-        "R": {
-          "raw_days_ago": 0,
-          "norm": 1.0,
-          "weighted": 0.2
-        },
-        "V": {
-          "raw": 1168,
-          "norm": 0.1951,
-          "weighted": 0.0195
-        }
-      },
-      "text": "**ПОЛЕЗНЫЙ ДРОПЧИК**\n\nПока вы [выполняете своё обещание](https://t.me/iliiasagalov_100points/7310), ловите ссылочку на супер полезные ролики 👇🏻\n\n💪 [**Основы Python для экзамена**](https://rutube.ru/plst/1311330/?utm_source=chatgpt.com)**⁠**\n\n__Сохраняйте, чтобы на каникулах после мандариновой комы вернуться к подготовке)__\n\nДо экза всё меньше времени, а баллов хотелось бы побольше))",
-      "link": "https://t.me/iliiasagalov_100points/7322",
-      "date": "2026-12-24T11:23:40+00:00",
-      "reason": "Очень свежий пост (сегодня/вчера) | Высокая вовлечённость (много репостов) | Много просмотров | Активно репостят",
-      "keyword": "python"
-    },
     {
       "id": "algo_easy_331",
       "channel": "algo_easy",
@@ -254,6 +220,40 @@
       "link": "https://t.me/profimatika_Inf/6019",
       "date": "2026-11-27T15:01:59+00:00",
       "reason": "Свежий пост (недавно опубликован) | Высокая вовлечённость (много репостов) | Много просмотров",
+      "keyword": "ЕГЭ"
+    },
+    {
+      "id": "senya_infa_4556",
+      "channel": "senya_infa",
+      "post_id": 4556,
+      "score": 2.3983,
+      "tertile": "top",
+      "components": {
+        "Q": {
+          "raw": 0.2,
+          "norm": 0.2941,
+          "weighted": 0.1176
+        },
+        "F": {
+          "raw": 7,
+          "norm": 0.0886,
+          "weighted": 0.0266
+        },
+        "R": {
+          "raw_days_ago": 1,
+          "norm": 0.6667,
+          "weighted": 0.1333
+        },
+        "V": {
+          "raw": 1598,
+          "norm": 0.267,
+          "weighted": 0.0267
+        }
+      },
+      "text": "**ВСЕ типы 9 и 17 ЕГЭ 🏴‍☠️**\n\nНачинаем через 5 минут\n\n📱 **Трансляция: **[**СМОТРЕТЬ**](https://youtube.com/live/PJBJUnHsw-4?feature=share)",
+      "link": "https://t.me/senya_infa/4556",
+      "date": "2026-12-26T14:35:07+00:00",
+      "reason": "Очень свежий пост (сегодня/вчера) | Хорошая вовлечённость | Много просмотров",
       "keyword": "ЕГЭ"
     },
     {
