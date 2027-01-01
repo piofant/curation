@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-31T10:05:01.772459+00:00",
+  "generated_at": "2027-01-01T10:05:05.020215+00:00",
   "stats": {
-    "total_items": 155,
+    "total_items": 154,
     "channels_count": 19,
-    "avg_score": 0.5983,
-    "max_score": 2.435,
+    "avg_score": 0.5864,
+    "max_score": 2.4141,
     "min_score": 0.0941
   },
   "thresholds": {
-    "tertile_top_min": 0.3717,
+    "tertile_top_min": 0.3702,
     "tertile_mid_min": 0.2848
   },
   "weights": {
@@ -18,40 +18,6 @@
     "V": 0.1
   },
   "items": [
-    {
-      "id": "infa_vikusya_10679",
-      "channel": "infa_vikusya",
-      "post_id": 10679,
-      "score": 2.435,
-      "tertile": "top",
-      "components": {
-        "Q": {
-          "raw": 0.66,
-          "norm": 0.9706,
-          "weighted": 0.3882
-        },
-        "F": {
-          "raw": 56,
-          "norm": 0.7089,
-          "weighted": 0.2127
-        },
-        "R": {
-          "raw_days_ago": 0,
-          "norm": 1.0,
-          "weighted": 0.2
-        },
-        "V": {
-          "raw": 3024,
-          "norm": 0.5052,
-          "weighted": 0.0505
-        }
-      },
-      "text": "**ШПОРА ДЛЯ №23 ЕГЭ **\n\nты бы точно MOG решить этот номер, если бы давно забрал себе этот файлик!! \n\nкроме основых траекторий, там есть еще код для задачи с 2ой системой счисления. коды не учим, а только чувствуем их 🤌🏻\n\nответ к задаче выше (пролистните парочку постов вверх) 1375 если что \n\n💬 [Виктория Ланская](https://t.me/infa_vikusya) | 💙 [Мой канал в ВК](https://vk.com/im/channels/-237040922)",
-      "link": "https://t.me/infa_vikusya/10679",
-      "date": "2026-12-28T12:32:33+00:00",
-      "reason": "Очень свежий пост (сегодня/вчера) | Высокая вовлечённость (много репостов) | Много просмотров | Активно репостят",
-      "keyword": "ЕГЭ"
-    },
     {
       "id": "infa_vikusya_10653",
       "channel": "infa_vikusya",
@@ -1757,7 +1723,7 @@
       "channel": "informatik_bu",
       "post_id": 7576,
       "score": 0.3702,
-      "tertile": "mid",
+      "tertile": "top",
       "components": {
         "Q": {
           "raw": 0.17,
